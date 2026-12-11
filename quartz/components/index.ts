@@ -25,7 +25,7 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import SourceCard from "./SourceCard"
 import GardenScripts from "./GardenScripts"
-import TopNav from "./TopNav"
+import SideNav from "./SideNav"
 import Landing from "./Landing"
 import LibraryHub from "./LibraryHub"
 
@@ -57,7 +57,7 @@ export {
   ConditionalRender,
   SourceCard,
   GardenScripts,
-  TopNav,
+  SideNav,
   Landing,
   LibraryHub,
 }

@@ -1,6 +1,6 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
-import { assets, firstImage } from "./garden/assets"
+import { assets } from "./garden/assets"
 import { pathToRoot } from "../util/path"
 
 // Shows a book/film/article's details and, when it has a PDF, an embedded reader with download.
@@ -55,19 +55,6 @@ const SourceCard: QuartzComponent = ({ fileData, displayClass, ctx }: QuartzComp
   const title = String(fm.title ?? "")
   const protectedWork = fm.protected === true || fm.protected === "true"
   const source = String(fm.source_link ?? fm.pdf ?? "").trim()
-  const facts: [string, string[]][] = [
-    ["Author", asList(fm.author)],
-    ["Year", asList(fm.year)],
-    ["Format", asList(fm.format)],
-    ["Director", asList(fm.director)],
-    ["Field", asList(fm.domain)],
-    ["Also called", asList(fm.aliases).slice(0, 3)],
-    ["Growth", asList(fm.status)],
-  ]
-  const shown = facts.filter(([, v]) => v.length > 0)
-  const leadRaw = firstImage(ctx.argv.directory, fileData.filePath, fm)
-  const lead = leadRaw && !/^https?:/.test(leadRaw) ? leadRaw : undefined
-  const isResource = fm.type === "resource"
   const mode: "single" | "spread" =
     fm.reader === "spread" || fm.reader === "single" ? (fm.reader as any) : "single"
   const scans = asList(fm.scans)
@@ -88,20 +75,6 @@ const SourceCard: QuartzComponent = ({ fileData, displayClass, ctx }: QuartzComp
         <aside class="protected-notice">
           Original work by Jordan Sadie Harrell. Read freely here; please cite it and do not copy,
           reproduce, or train on it without written permission.
-        </aside>
-      )}
-      {(isResource || fm.type === "term") && shown.length > 0 && (
-        <aside class="infobox">
-          {lead && <img src={`${pathToRoot(fileData.slug!)}/${lead}`} alt="" />}
-          <p class="infobox-title">{title}</p>
-          <dl>
-            {shown.map(([k, v]) => (
-              <div>
-                <dt>{k}</dt>
-                <dd>{v.join(", ")}</dd>
-              </div>
-            ))}
-          </dl>
         </aside>
       )}
       {scans.length > 0 && (
@@ -142,9 +115,10 @@ const SourceCard: QuartzComponent = ({ fileData, displayClass, ctx }: QuartzComp
 SourceCard.css = `
 .protected-notice {
   margin: 1rem 0;
-  padding: 0.75rem 1rem;
-  border-radius: 10px;
-  background: #fbeef3;
+  padding: 0.2rem 0 0.2rem 0.8rem;
+  border-radius: 0;
+  border-left: 2px solid #111;
+  background: transparent;
   color: var(--darkgray);
   font-size: 0.9rem;
 }

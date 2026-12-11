@@ -51,7 +51,10 @@ document.addEventListener("mouseover", (e) => {
   hint().classList.remove("on")
   if (!t) return
   const { clientX, clientY } = e
-  hintTimer = window.setTimeout(() => window.showHint(t.dataset.hint!, clientX, clientY), 900)
+  hintTimer = window.setTimeout(
+    () => window.showHint(t.dataset.hint!, clientX, clientY),
+    Number(t.dataset.hintDelay ?? 900),
+  )
 })
 document.addEventListener("mousemove", (e) => {
   if (hintEl?.classList.contains("on")) placeHint(e.clientX, e.clientY)

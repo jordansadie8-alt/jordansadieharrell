@@ -1,22 +1,15 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
-// One clean column. No side columns: navigation lives in the top bar,
-// and the graph and "what links here" sit at the foot of each page.
+// Wikipedia-like: a fixed left column for navigation, one scrolling middle.
+// No right column and no per-page graph: the mind map is the home page.
 const notIndex = (page: any) => page.fileData.slug !== "index"
 
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [Component.TopNav()],
+  header: [],
   afterBody: [
     Component.ConditionalRender({ component: Component.Backlinks(), condition: notIndex }),
-    Component.ConditionalRender({
-      component: Component.Graph({
-        localGraph: { depth: 2, showTags: false },
-        globalGraph: { showTags: false },
-      }),
-      condition: (p) => notIndex(p) && p.fileData.slug !== "Map" && p.fileData.slug !== "Library",
-    }),
     Component.GardenScripts(),
   ],
   footer: Component.Footer({
@@ -62,12 +55,30 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     mapGraph,
   ],
-  left: [],
+  left: [
+    Component.SideNav(),
+    Component.Search(),
+    Component.Explorer({
+      title: "Everything",
+      folderDefaultState: "collapsed",
+      filterFn: (node) =>
+        !["tags", "Seeds", "98_Public_Assets", "templates", "Map", "index"].includes(node.slugSegment),
+    }),
+  ],
   right: [],
 }
 
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.ArticleTitle(), Component.ContentMeta()],
-  left: [],
+  left: [
+    Component.SideNav(),
+    Component.Search(),
+    Component.Explorer({
+      title: "Everything",
+      folderDefaultState: "collapsed",
+      filterFn: (node) =>
+        !["tags", "Seeds", "98_Public_Assets", "templates", "Map", "index"].includes(node.slugSegment),
+    }),
+  ],
   right: [],
 }
