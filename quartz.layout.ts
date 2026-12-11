@@ -5,64 +5,87 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [Component.GardenScripts()],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      Substack: "https://jordansadie.substack.com",
+      TikTok: "https://www.tiktok.com/@jordansadieee",
+      LinkedIn: "https://www.linkedin.com/in/jordan-sadie-harrell/",
     },
   }),
 }
+
+const explorer = Component.Explorer({
+  title: "Wander",
+  folderDefaultState: "collapsed",
+  filterFn: (node) =>
+    !["tags", "seeds", "98_public_assets", "98-public-assets"].includes(
+      node.slugSegment.toLowerCase(),
+    ),
+})
+
+const mapGraph = Component.ConditionalRender({
+  component: Component.Graph({
+    localGraph: {
+      depth: -1,
+      scale: 0.9,
+      repelForce: 0.6,
+      centerForce: 0.25,
+      linkDistance: 40,
+      fontSize: 0.5,
+      opacityScale: 2,
+      showTags: false,
+      enableRadial: false,
+    },
+  }),
+  condition: (page) => page.fileData.slug?.toLowerCase() === "map",
+})
+
+const graph = Component.Graph({
+  localGraph: { depth: 2, showTags: false, scale: 1.05 },
+  globalGraph: { showTags: false, enableRadial: true },
+})
 
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ConditionalRender({
-      component: Component.Breadcrumbs(),
+      component: Component.Breadcrumbs({ rootName: "Home" }),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ArticleTitle(),
-    Component.ContentMeta(),
+    Component.ConditionalRender({
+      component: Component.ArticleTitle(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.ContentMeta({ showReadingTime: true }),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
     Component.TagList(),
+    Component.SourceCard(),
+    mapGraph,
   ],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-        { Component: Component.ReaderMode() },
-      ],
-    }),
-    Component.Explorer(),
+    Component.Search(),
+    explorer,
   ],
-  right: [
-    Component.Graph(),
-    Component.DesktopOnly(Component.TableOfContents()),
-    Component.Backlinks(),
-  ],
+  right: [graph, Component.DesktopOnly(Component.TableOfContents()), Component.Backlinks()],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
+  beforeBody: [
+    Component.Breadcrumbs({ rootName: "Home" }),
+    Component.ArticleTitle(),
+    Component.ContentMeta(),
+  ],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
-    Component.Flex({
-      components: [
-        {
-          Component: Component.Search(),
-          grow: true,
-        },
-        { Component: Component.Darkmode() },
-      ],
-    }),
-    Component.Explorer(),
+    Component.Search(),
+    explorer,
   ],
-  right: [],
+  right: [graph],
 }
