@@ -6,7 +6,7 @@ domain:
   - Ethics
   - Mysticism
   - High Performance
-status: seed
+status: budding
 aliases:
   - Synergeia
   - Co-operation with Grace
@@ -33,7 +33,7 @@ The theological concept that human agency and Divine Grace are not competing for
 * **The Paradox of Agency:** St. Paul articulates this dynamic in 1 Corinthians 15:10: "I labored more abundantly than they all... yet not I, but the grace of God which was with me." This establishes the formula: Maximum Human Effort + Maximum Divine Reliance.
 * **The Psychological Shift:** Embracing synergy removes performance pressure. The individual realizes they are not the Source, but the Instrument. If the Instrument is blunt or tired, the Master Craftsman can still effect great work, provided the Instrument remains in His hand.
 
-## Signs / markers
+## Signs and markers
 
 - **Restful Activity:** Working diligently without underlying anxiety. "Running and not growing weary" (Isaiah 40).
     
@@ -57,7 +57,6 @@ The theological concept that human agency and Divine Grace are not competing for
 - **Opposite:** **Quietism:** The error of passivity—sitting back and doing _nothing_, expecting God to do it all. Synergy requires active co-operation ("work out your salvation").
     
 - **Related-but-not-the-same:** **Pantheism:** Believing the human _is_ God. Synergy maintains the distinction: You are the wire; God is the electricity.
-
 
 ## Diagram
 
@@ -97,7 +96,7 @@ graph TD
 
 _(Note: The diagram contrasts the depletion of the self-reliant "Battery" model with the sustainable flow of the "Conduit" model)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] St. Paul (The Apostle)
 > 
@@ -144,7 +143,7 @@ _(Note: The diagram contrasts the depletion of the self-reliant "Battery" model 
 - **[[The "Seventh Mansion"]]** — (St. Teresa of Avila) The state where Divine Synergy becomes the permanent condition of the soul.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -159,7 +158,7 @@ Discernment:
 
 This lens serves as a diagnostic for Ego-Depletion. If one is exhausted, the question becomes: What represents the power source? Is one running on "Self" (finite) or "Spirit" (infinite)? Burnout is often identified as a symptom of Functional Atheism; acting as if God does not exist or will not assist.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Patristic Source:** _[Selected Writings (St. Maximus the Confessor)](https://ia902307.us.archive.org/13/items/Elijah_Elisha/On%20the%20Cosmic%20Mystery%20of%20Jesus%20Christ_%20St.%20Maximus%20the%20Confessor.pdf)_ — *The primary theologian of "Synergy" (two wills, human and divine, working in harmony).*
     

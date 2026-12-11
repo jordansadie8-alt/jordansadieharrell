@@ -5,7 +5,7 @@ domain:
   - Psychology
   - Tech Ethics
   - Cybernetics
-status: seed
+status: budding
 aliases:
   - The Eyeball Economy
   - Cognitive Capitalism
@@ -25,7 +25,7 @@ sources:
 ## Definition
 A system where human attention, not money or goods, is the scarcest and most valuable commodity. In this economy, products are designed not to be "useful," but to be "captivating," competing aggressively to harvest the limited hours of focus a human being possesses.
 
-## Meaning (expanded)
+## Meaning, expanded
 Coined by [Nobel laureate Herbert Simon](https://en.wikipedia.org/wiki/Herbert_A._Simon), the concept relies on the principle that "a wealth of information creates a poverty of attention." Because digital content is effectively infinite but human time is strictly finite, platforms are locked in a zero-sum arms race.
 
 * **The Extraction:** To win, platforms must deploy increasingly aggressive psychological tactics (variable rewards, outrage, sexual stimuli) to "frack" for attention.
@@ -34,7 +34,7 @@ Coined by [Nobel laureate Herbert Simon](https://en.wikipedia.org/wiki/Herbert_A
 
 _(Note: In the chart above, the descending line represents **Available Human Attention**, and the ascending line represents **Content Demand**)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Growth Hacker (The Engineer):
 > **Optimization over Ethics.** The Growth Hacker's metric is "Time on Site" or "Daily Active Users." They tweak the colour of buttons, the timing of notifications, and the speed of the scroll to maximize these numbers. They do not ask *why* the user is scrolling, only *that* they are scrolling.
@@ -62,7 +62,7 @@ _(Note: In the chart above, the descending line represents **Available Human Att
 4. **The Investment (The Lock-in):** The user posts, comments, or curates their profile. This "labor" increases their psychological commitment to the platform, making it harder to leave.
     
 
-## Signs / markers
+## Signs and markers
 
 - **The "Free" Trap:** If a service is free, the user is not the customer; they are the product being sold.
     
@@ -73,7 +73,7 @@ _(Note: In the chart above, the descending line represents **Available Human Att
 - **Erosion of Deep Work:** The inability to sit with a complex task for more than 15 minutes without seeking a digital distraction.
     
 
-## Examples  
+## Examples
 
 - **Netflix vs. Sleep:** The CEO of Netflix famously stated that their biggest competitor is not HBO, but "sleep." This frames the business goal as biological colonization.
     
@@ -100,7 +100,7 @@ _(Note: In the chart above, the descending line represents **Available Human Att
 - **[[Dopamine Fasting]]** — A behavioral protocol to reset the brain's reward sensitivity.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -109,7 +109,7 @@ _(Note: In the chart above, the descending line represents **Available Human Att
 
 **Discernment:** Jesus identifies the "eye" (attention) as the gateway to the inner person. In the Attention Economy, there is a coordinated, industrial effort to make the eye "bad"; distracted, lustful, envious, and anxious. Protecting one's attention is not merely a productivity hack; it is a spiritual necessity. One cannot serve two masters, and one cannot give attention to the Screen and the Spirit simultaneously.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Origin Concept:** _[Designing Organizations for an Information-Rich World (Herbert Simon)](https://gwern.net/doc/design/1971-simon.pdf)_ — _The 1971 paper that coined the term "Attention Economy."_
     

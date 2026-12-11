@@ -15,6 +15,8 @@ tags:
 source_link:
 owned: true
 priority: medium
+aliases:
+  - "The Dream (Le Rêve)"
 ---
 
 # The Dream (Le Rêve)
@@ -34,19 +36,19 @@ priority: medium
 - "She lived in the legend, she walked in the miracle."
 - "All is dream; and when the dream is gone, the earth is gone."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** This is the ultimate case study in **"Bovarism of the Spirit."** Like Emma Bovary, Angélique reads books and expects life to match them. But instead of romance novels, she reads Lives of the Saints.
 - **Psychological Insight:** Zola analyzes **Sublimation**. He shows how sexual awakening in a repressed environment morphs into religious ecstasy. The "Prince" and "Jesus" become indistinguishable in her psyche.
 - **Feminine Breakdown:** The ending is a physiological breakdown caused by *happiness*. Her body, conditioned for longing (asceticism), collapses under the weight of possession (marriage).
 
-## Related dictionary terms
+## Related terms
 - [[Naturalism]]
 - [[Hagiography]]
 - [[Sublimation]]
 - [[Psychosomatic]]
 - [[Fatalism]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 This text is essential for the **"Critical Observer"** because it deconstructs the "Saintly Woman" archetype. Zola treats sanctity as a **psychological phenomenon** rather than a spiritual fact.
 
@@ -56,3 +58,4 @@ It allows you to discuss **"The Danger of Idealism."** Angélique is a "Strong W
 - **Archetype:** *The Glass Saint.* Beautiful, transparent, perfect, but shatters if you touch her.
 - **Real World:** *Bernadette Soubirous* (Lourdes) – the peasant girl whose vision consumed her life (Zola actually wrote about her too).
 - **Fictional:** *Ophelia* (Hamlet) – if she had been raised by nuns instead of a court; *Beth March* (Little Women) – the "too good for this world" trope, but analyzed scientifically.
+%%

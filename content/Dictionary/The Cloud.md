@@ -6,7 +6,7 @@ domain:
   - Psychology
   - Sociology
   - Theology
-status: seed
+status: budding
 aliases:
   - The Enclosed Garden
   - The Walled Garden
@@ -32,7 +32,7 @@ Historically, a **Cloister** (from the Latin *claustrum*, "enclosure") is a cove
 * **The Psychological Function (Containment):** It provides **containment**. Without a cloister (a rigid boundary), the self "leaks" out into the world (distraction), and the world floods into the self (anxiety). The cloister declares, "Here, the rules of the market do not apply."
 * **Digital Cloistering:** In the information age, "cloistering" becomes the act of curating one's digital environment—blocking ads, using "dumb" phones, and establishing "offline zones"—to create a digital space where human attention is not strip-mined for profit.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The University Quad
 > **The Trait:** *Town vs. Gown*
@@ -46,7 +46,7 @@ Historically, a **Cloister** (from the Latin *claustrum*, "enclosure") is a cove
 > **The Trait:** *Secular Sanctity*
 > **The Analysis:** The studio is a secular cloister where the artist retreats to wrestle with the muse. Access is strictly restricted; the phone is often banned. It is a space where the artist is "Monk" and the work is "Prayer."
 
-## Signs & Markers
+## Signs and markers
 * **The Threshold:** A clear, physical demarcation between "The World" and "The Space." One feels a distinct shift in atmosphere, lighting, or acoustics upon entering.
 * **Silence as Default:** In the cloister, noise is the exception, not the rule. Communication is intentional, not accidental.
 * **Centering:** The space is organized around a central value (a garden, an altar, a desk), rather than a distraction (a TV, a billboard).
@@ -56,13 +56,13 @@ Historically, a **Cloister** (from the Latin *claustrum*, "enclosure") is a cove
 * **Opposite: [[The Feed]]** — Social media feeds are "anti-cloisters." They are infinite, noisy, porous streets where everyone is yelling, and there are no walls to separate the trivial from the profound.
 * **Nuance: [[The Bunker]]** — A bunker is built out of *fear* to keep enemies out. A cloister is built out of *love* to keep peace in.
 
-## Related Terms
+## Related terms
 * **[[Hortus Conclusus]]** — "Enclosed Garden"; a biblical metaphor for the virgin soul or the church, protected from the wilderness.
 * **[[Temenos]]** — A Greek term for a piece of land cut off and dedicated to a god. The sacred precinct.
 * **[[Deep Work]]** — The high-value activity that happens inside the cloister.
 * **[[Rule of Life]]** — The schedule that governs the time inside the cloister.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"A garden enclosed Is my sister, my spouse, A spring shut up, A fountain sealed."* — **Song of Solomon 4:12**
     * *Exegesis:* The bride is described as a "Cloister" (*Gan Na'ul* - Locked Garden). She is not public property; she is private, holy ground.
@@ -71,7 +71,7 @@ Historically, a **Cloister** (from the Latin *claustrum*, "enclosure") is a cove
 **Theological Synthesis:**
 The Bible validates the necessity of **Separation**. Holiness (*Kadosh*) literally means "set apart." One cannot be holy if one is "common" (accessible to everyone and everything at all times). The Cloister is the architectural expression of Holiness—a place set apart for the encounter with the Divine.
 
-## Sources & Lineage
+## Sources and lineage
 * **Philosophy of Space:** *[The Poetics of Space (Gaston Bachelard) - PDF](https://sites.evergreen.edu/wp-content/uploads/sites/88/2015/05/Gaston-Bachelard-the-Poetics-of-Space.pdf)* — Analyzes how physical spaces (corners, nests, shells) protect the dreamer and allow for the integration of the self.
 
 ## Notes

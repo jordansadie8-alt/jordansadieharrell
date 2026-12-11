@@ -5,7 +5,7 @@ domain:
   - Phenomenology
   - Tech Ethics
   - Philosophy of Mind
-status: seed
+status: budding
 aliases:
   - Data Dualism
   - Cybernetic Disembodiment
@@ -75,7 +75,7 @@ graph TD
 
 _(Note: The illustration visualizes the Gnostic split, showing the movement away from the perceived limitations of biology toward the idealized projection of data)._
 
-## Signs / markers
+## Signs and markers
 
 - **Sensory Dissociation (Bio-Apathy):** A pattern of ignoring basic biological signals (thirst, posture strain, need for sleep) because the cognitive engagement with the screen is prioritized over physical well-being.
     
@@ -84,7 +84,7 @@ _(Note: The illustration visualizes the Gnostic split, showing the movement away
 - **"Zoom Dysmorphia":** A documented psychological phenomenon where individuals experience shock, disgust, or anxiety upon seeing their un-filtered, un-curated reflection in a mirror or on a webcam, after prolonged exposure to idealized digital images.
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **The Metaverse and VR:** Often framed as the ultimate Gnostic aspiration; creating environments where humans exist as pure will and aesthetic projection, unencumbered by physical laws or bodily limitations.
     
@@ -93,7 +93,7 @@ _(Note: The illustration visualizes the Gnostic split, showing the movement away
 - **Mind Uploading ([[Transhumanism]]):** The theoretical concept that a human consciousness could be scanned, translated into code, and transferred onto a non-biological substrate (silicon), effectively discarding the body entirely while preserving the "self."
     
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Theoretical Source:** _[How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics (N. Katherine Hayles)](https://monoskop.org/images/5/50/Hayles_N_Katherine_How_We_Became_Posthuman_Virtual_Bodies_in_Cybernetics_Literature_and_Informatics.pdf)_ — _Traces how information lost its body, arguing that the erasure of embodiment is a core feature of cybernetics._
     
@@ -121,7 +121,7 @@ _(Note: The illustration visualizes the Gnostic split, showing the movement away
 - **[[Posthumanism]]** — A philosophical perspective that questions the definition of "human," often blurring the lines between biology and technology.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 

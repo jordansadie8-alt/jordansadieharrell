@@ -27,19 +27,19 @@ priority: medium
 - "We try to be formed by God, but Mariette... she is being consumed by Him."
 - "Feelings are not facts. You must detach yourself from the sweetness of prayer."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** The book uses a clinical, almost detached tone to describe wild mystical events. This "framing" forces the reader to act as the judge. Is this a miracle or a breakdown?
 - **Teleology of Pain:** Mariette views her pain not as something to be cured (medical model) but as a gift to be cherished (sacrificial model).
 - **Sociology of Envy:** It dissects how a closed community handles an "outlier." Mariette represents the chaos of direct connection to God, which threatens the established hierarchy of the institution.
 
-## Related dictionary terms
+## Related terms
 - [[Stigmata]]
 - [[Mysticism]]
 - [[Psychosomatic]]
 - [[Asceticism]]
 - [[Religious Hysteria]]
 
-### Write about it (Brand & Personal Fit)
+%% private: Write about it (Brand & Personal Fit)
 **Why this makes sense for my brand:**
 This book is a case study in **ambiguity**. If your brand explores the "Intellectual Siren" or the complexities of faith, Mariette is a key figure. She is terrifyingly vulnerable yet undeniably powerful because she possesses something the others don't: direct contact with the Divine.
 
@@ -49,3 +49,4 @@ It allows you to talk about the **"Psychology of the Saints"**—how distinct th
 - **Archetype:** *The Mystic Victim.* The vessel so full of light it cracks.
 - **Real World:** *St. Catherine of Siena* (starving herself for God); *Simone Weil* (mystic philosopher).
 - **Fictional:** *Bess McNeill* in *Breaking the Waves* (radical, misunderstood goodness).
+%%

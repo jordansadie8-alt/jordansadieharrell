@@ -6,7 +6,7 @@ domain:
   - Theology
   - Evolutionary Psychology
   - Science
-status: seed
+status: budding
 aliases:
   - Materialism
   - Determinism
@@ -35,7 +35,7 @@ Often described as "Realism with the gloves off," Naturalism moves beyond depict
 * **The Deterministic Equation:** Behavior is often viewed as the sum of three factors, formulated by Hippolyte Taine:
     $$\text{Behavior} = \text{Race (Heredity)} + \text{Milieu (Environment)} + \text{Moment (Time)}$$
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Nana (Émile Zola)
 > **The Trait:** *The Golden Fly*
@@ -58,7 +58,7 @@ Naturalist stories typically follow a specific trajectory of **Entropy**:
 3.  **The Degeneration (Entropy):** Under the pressure of Instinct vs. Environment, the character breaks down. The "civilized" mask falls off, revealing the animal underneath (e.g., *Lord of the Flies*).
 4.  **The Cessation:** The story ends not with redemption, but with death or resignation. The organism ceases to function.
 
-## Signs & Markers
+## Signs and markers
 * **"It's just biology":** The reduction of behavior to wiring (e.g., "Men are wired to cheat").
 * **Focus on the Grotesque:** A fascination with bodily fluids, disease, decay, and the "ugly" side of life, viewed as more "real" or "honest" than the beautiful side.
 * **Systemic Pessimism:** The belief that "The System" is always stronger than "The Individual."
@@ -73,7 +73,7 @@ Naturalist stories typically follow a specific trajectory of **Entropy**:
 * **Opposite: [[Supernaturalism]]** — The belief that Nature is real, but that Grace can interrupt and elevate it (The Incarnation).
 * **Nuance: [[Realism]]** — Realism depicts the "what" (middle-class life/manners); Naturalism explains the "why" (scientific causes/drives).
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"For I know that in me (that is, in my flesh) nothing good dwells; for to will is present with me, but how to perform what is good I do not find."* — **Romans 7:18**
 * *"The natural man does not receive the things of the Spirit of God, for they are foolishness to him..."* — **1 Corinthians 2:14**
@@ -83,7 +83,7 @@ Christian theology often agrees with Naturalism’s **diagnosis** but rejects it
 * **Agreement:** St. Paul admits that "The Flesh" (Naturalism/Sarx) is a slave to sin and heredity ("In Adam all die"). Humans *are* naturally broken machines.
 * **Disagreement:** Naturalism says "This is all there is." The Gospel says "You must be born again." The Christian acknowledges the "Human Beast" but believes it can be tamed and transfigured by the Spirit.
 
-## Sources & Lineage
+## Sources and lineage
 * **Foundational Manifesto:** *[The Experimental Novel (Émile Zola)](https://www.gutenberg.org/ebooks/57619)* — Zola argues that novelists should operate like doctors, diagnosing social ills scientifically.
 * **Theological Critique:** *[Miracles (C.S. Lewis)](https://www.amazon.com/Miracles-C-S-Lewis/dp/0060652951)* — Specifically the chapter "The Cardinal Difficulty of Naturalism," where Lewis argues that if strict Naturalism is true, we cannot trust our own reasoning faculties.
 * **Literary Example:** **[[La Regenta]]** — A study in how the "environment" (Vetusta) devours the individual.

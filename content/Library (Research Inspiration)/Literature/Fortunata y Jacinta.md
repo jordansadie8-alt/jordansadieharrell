@@ -30,10 +30,6 @@ priority: medium
 - **The "Juanito" Problem (Class Tourism):** Juanito Santa Cruz represents the "Vagrant Sovereign." He moves fluidly between the high class (Jacinta) and the low class (Fortunata), exploiting the stability of the former and the vitality of the latter. He is the parasite that feeds on both Order and Chaos.
 - **Maternal Legitimacy:** The central question of the book: Who is the "real" mother? The one who provides the genetic material (Biology) or the one who provides the social standing and love (Culture)? Galdós suggests a mystical exchange occurs at the end.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Biblical Parallels
@@ -54,19 +50,19 @@ priority: medium
 - **The "Idea" (*La Pícara Idea*):** Fortunata develops a specific delusion/conviction: "I am the real wife because I have the son." This "Idea" is her attempt to reclaim **Agency**. In a world that denies her legal rights, she claims "Natural Rights." It is a desperate, beautiful, theological rebellion against the Civil Code.
 - **The "Angel in the House":** Jacinta is the cultural ideal of the 19th-century woman (The Angel). But Galdós shows the melancholy behind the mask. Her sterility is the symbol of a class that has become too refined, too interior, and too disconnected from the "raw" sources of life.
 
-## Notes / takeaways
+## Notes and takeaways
 - **The Exchange:** The ending is crucial. Fortunata, on her deathbed, gives the child to Jacinta. It is an act of **Kenosis** (self-emptying) and **Transference**. The "Whore" saves the "Angel." The "Angel" honors the "Whore." They realize they are not enemies, but victims of the same man (Juanito) and the same system.
 - **Urban Determinism:** Galdós details the staircases of Madrid. The physical act of climbing stairs (up to the poor attics) or staying on the main floor (the rich apartments) defines the characters' psychology. The architecture enforces the class structure.
 - **Maximilian Rubín:** The man Fortunata marries. He is weak, sickly, and rational. He represents "Reason" without "Potency." Fortunata cannot respect him because her nature demands vitality. It is a critique of a society that marries "Life" to "Weakness" for the sake of propriety.
 
-## Related dictionary terms
+## Related terms
 - **[[Dialectic]]** — The tension between the two women that drives the plot.
 - **[[Biological Determinism]]** — The force that drives Fortunata.
 - **[[Class Consciousness]]** — The invisible wall between the two women.
 - **[[The Hagar Archetype]]** — The biblical prefiguration of Fortunata.
 - **[[Natural Law]]** — The code Fortunata follows vs. the Civil Law Jacinta follows.
 
-### Character Archetypes
+### Character archetypes
 - **Fortunata (The Primal Mother):** She represents **Raw Life**. She is chaotic, illiterate, and morally confusing, but she possesses the "Divine Spark" of creation. She is the "Earth."
 - **Jacinta (The Sterile Queen):** She represents **Social Order**. She is kind, charitable, and perfect, but she is ontologically empty until she receives the gift from Fortunata. She is the "Architecture."
 - **Juanito Santa Cruz (The Tourist):** He represents the **"Vagrant Sovereign."** He tours the lower classes for pleasure but retreats to the upper classes for safety. He is the villain because he refuses to accept the consequences of his actions (the child).

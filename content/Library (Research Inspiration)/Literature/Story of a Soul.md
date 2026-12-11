@@ -27,19 +27,19 @@ priority: medium
 - "Miss no single opportunity of making some small sacrifice, here by a smiling look, there by a kindly word."
 - "To pick up a pin for love can convert a soul."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Thérèse frames her life as a "romance" or a "flower garden," but the reality was tuberculosis, depression, and darkness. The *frame* kept her sane.
 - **Psychological Insight:** A study in **Sublimation**. She sublimated every irritation and pain into an act of love.
 - **Feminine Breakdown:** Her "trial of faith" at the end of her life—she stared into the void of atheism and chose to believe anyway.
 
-## Related dictionary terms
+## Related terms
 - [[The Little Way]]
 - [[Spiritual Childhood]]
 - [[Kenosis]]
 - [[Asceticism]]
 - [[Doctor of the Church]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 It validates the **"Domestic Interface."** It argues that you don't need a "platform" to have a "teleology."
 Thérèse is the **"Sniper Saint"**—she looks harmless (flowers, cute photos) but her theology is lethal to the ego. Use her to discuss the **"Paradox of Power"** (power in powerlessness).
@@ -48,3 +48,4 @@ Thérèse is the **"Sniper Saint"**—she looks harmless (flowers, cute photos) 
 - **Archetype:** *The Iron Butterfly.* Fragile appearance, unbreakable will.
 - **Real World:** *Mother Teresa* (named after her; shared the focus on small acts).
 - **Fictional:** *Beth March* (Little Women) – but with the intellectual depth of a theologian.
+%%

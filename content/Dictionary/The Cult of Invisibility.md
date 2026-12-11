@@ -6,7 +6,7 @@ domain:
   - Cybernetics
   - Sociology of Technology
   - Information Design
-status: seed
+status: budding
 aliases:
   - Seamlessness
   - Ambient Computing
@@ -34,7 +34,7 @@ sources: []
     * *The Promise:* You don't need to be an engineer to use the tool.
     * *The Cost:* You lose the ability to repair, critique, or understand the tool. You transition from an active **Operator** to a passive **Consumer**.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Apple (The High Priests)
 > **The Trait:** *Hermetic Sealing*
@@ -48,7 +48,7 @@ sources: []
 > **The Trait:** *Gamified Labor*
 > **The Analysis:** The Uber interface shows a car moving on a map (gamification) but deliberately hides the "wage calculation," "labor conditions," and "algorithm management" that dictates the driver's life. The seamlessness of the "Order Ride" button renders the human cost of the transaction invisible.
 
-## Signs & Markers
+## Signs and markers
 * **"It Just Works":** The marketing slogan that signals the removal of user control.
 * **The Disappearance of the "Save" Button:** Modern apps save "magically" to the cloud. While convenient, it removes the user's specific consent to commit data to storage, blurring the line between "drafting" and "publishing."
 * **Ambient/Voice Computing:** (Alexa/Siri). The interface is invisible (no screen), which means the data collection is also invisible. You cannot see what the device is "seeing."
@@ -59,7 +59,7 @@ sources: []
 * **Opposite: [[The Right to Repair]]** — The political movement demanding the visibility of the mechanism and the right to open the box.
 * **Nuance: [[Minimalism]]** — Minimalism is an aesthetic reduction (removing decoration); Invisibility is a functional obscuration (removing access).
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"For nothing is secret that will not be revealed, nor anything hidden that will not be known and come to light."* — **Luke 8:17**
 * *"But all things that are exposed are made manifest by the light, for whatever makes manifest is light."* — **Ephesians 5:13**
@@ -68,7 +68,7 @@ sources: []
 * **Apokalypsis (Unveiling):** The Biblical narrative is one of Revelation—literally "unveiling." God calls for light, truth, and seeing things "face to face."
 * **Occult vs. Light:** The Cult of Invisibility aligns with the mechanics of the **Occult** (that which is hidden). It warns against systems that demand trust without offering transparency. A "faith" in technology that hides its works is a form of idolatry.
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Design Theory:** *[The Computer for the 21st Century (Mark Weiser) - PDF](https://www.lri.fr/~mbl/Stanford/CS477/papers/Weiser-SciAm.pdf)* — The founding text of Ubiquitous/Invisible Computing.
 * **Critical Theory:** *[The Black Box Society (Frank Pasquale) - PDF](https://raley.english.ucsb.edu/wp-content/Engl800/Pasquale-blackbox.pdf)* — Essential reading on the legal and social consequences of invisible algorithms.
 * **Philosophical Critique:** *[Shop Class as Soulcraft (Matthew Crawford) - PDF Excerpt](https://www.thenewatlantis.com/docLib/20090526_TNA13Crawford2009.pdf)* — Argues that "hiding the engine" alienates us from our own agency and reality, creating a "learned helplessness."

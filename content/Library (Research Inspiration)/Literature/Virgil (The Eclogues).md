@@ -36,13 +36,13 @@ priority: high
 - **The Reality of Exile (Eclogue I):** "We flee our country; Tityrus, thou, at ease in the shadow, teachest the woods to resound the name of the fair Amaryllis."
 - **The Divine Presence:** "Jove is the beginning, ye Muses: all things are full of Jove." (Eclogue III).
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** The "Pastoral" is the ultimate **Interface Frame**. Virgil uses shepherds to critique the Emperor. It teaches how to speak truth to power by "encoding" the message in art.
 - **Theology:** Eclogue IV was so influential that in the Middle Ages, Virgil was considered a "virtuous pagan" or almost-prophet (which is why Dante chose him as a guide in *The Inferno*). This text is the bridge between Athens/Rome and Jerusalem.
 - **Psychology of the "Shadow":** In Eclogue I, the "shadow" of the beech tree is a place of safety and song. In modern psychology, we often seek "shade" (distraction/comfort) while others (Meliboeus) face the scorching sun of reality.
 - **Nature as Mirror:** The "Pathetic Fallacy"—nature weeping when Daphnis dies. The environment is an extension of the soul.
 
-## Related dictionary terms
+## Related terms
 - **[[Arcadia]]** — The imaginary landscape of pastoral perfection; a psychological retreat.
 - **[[Golden Age]]** — The theological concept of a pre-Fall or post-Redemption paradise.
 - **[[Messianic Prophecy]]** — The prediction of a Savior.

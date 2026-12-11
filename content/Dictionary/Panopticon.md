@@ -6,7 +6,7 @@ domain:
   - Philosophy
   - Criminology
   - Government
-status: seed
+status: budding
 aliases:
   - Surveillance State
   - The Inspector's Lodge
@@ -45,12 +45,12 @@ For your brand, this is the enemy of **True Interiority**. You cannot have a "Pr
 
 **[Jeremy Bentham’s ‘perfect’ prison | The Panopticon](https://www.youtube.com/watch?v=uO4hJVYEJ6I)**
 
-## Signs / markers
+## Signs and markers
 -   **Self-Censorship:** The feeling of "I shouldn't search for this" or "I shouldn't post this" because it might look bad to a future employer/government.
 -   **The "Nothing to Hide" Argument:** The primary defense of the Panopticon subject ("If you aren't doing anything wrong, why do you care?"). This collapses the distinction between *Privacy* and *Secrecy*.
 -   **Gamified Compliance:** Apps that reward you for sharing location data or health data (e.g., Insurance trackers in cars).
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **China’s Social Credit System:** The literalization of the Panopticon. Cameras and financial data combine to assign a "Citizen Score." If the score drops, you cannot buy plane tickets.
 -   **Amazon Warehouses:** Workers are tracked by wristbands/scanners that measure "Time Off Task." The algorithm is the invisible foreman.
 -   **Ring Doorbells:** A distributed Panopticon where neighbors surveil neighbors, often feeding footage directly to police departments.
@@ -67,7 +67,7 @@ For your brand, this is the enemy of **True Interiority**. You cannot have a "Pr
 -   **[[Data Double]]** — The digital version of you that the system watches.
 -   **[[Sousveillance]]** — "Watching from below" (citizens filming police).
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"O Lord, You have searched me and known me... You understand my thought afar off."* — **Psalm 139:1-2**
 * *"Where can I go from Your Spirit? Or where can I flee from Your presence?"* — **Psalm 139:7**
@@ -78,7 +78,7 @@ The Bible presents a **Divine Panopticon** (God sees everything).
 * **The Terror:** For the sinner, it is judgment.
 * **The idolatry:** The State/Tech tries to usurp God’s attribute of Omniscience. When Google tries to "know your thoughts afar off," it is playing God. The Christian resists the State’s claim to total knowledge.
 
-## Sources / lineage
+## Sources and lineage
 -   **Foundational Text (The Architecture):** *[Panopticon: or, The Inspection-House (Jeremy Bentham)](https://nissenbaum.tech.cornell.edu/papers/panopticon.pdf)* — *Bentham’s original letters proposing the design as a "humane" way to reform prisoners.*
 -   **Philosophical Expansion:** *[Discipline and Punish: The Birth of the Prison (Michel Foucault)](https://monoskop.org/images/4/43/Foucault_Michel_Discipline_and_Punish_The_Birth_of_the_Prison_1977_1995.pdf)* — *The essential text. Chapter 3 ("Panopticism") explains how this moved from prisons to schools, hospitals, and factories.*
 -   **Modern Tech Critique:** *[The Age of Surveillance Capitalism (Shoshana Zuboff)](https://raggeduniversity.co.uk/wp-content/uploads/2024/08/1_x_Shoshana-Zuboff-The-Age-of-Surveillance-Capitalism_-The-Fight-for-a-Human-Future-at-the-New-Frontier-of-Power-PublicAffairs-Books-2019.pdf)* — *The definitive book on how Big Tech monetizes human behavior prediction.*

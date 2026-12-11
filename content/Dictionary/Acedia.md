@@ -6,8 +6,9 @@ domain:
   - Asceticism
   - Literature
   - Sociology
-status: seed
+status: budding
 aliases:
+  - Aciedia
   - The Noonday Demon
   - Spiritual Sloth
   - Listlessness
@@ -21,7 +22,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 From the Greek *akēdia* ("lack of care"), it is a state of spiritual listlessness, restlessness, and apathy that makes the necessary tasks of one's life and vocation seem repulsive or impossible. It is not merely "laziness" (doing nothing), but a frantic activity or distraction undertaken to avoid the difficult work of the soul.
 
 **Acedia** is the "entropy" of the interior life. The Desert Fathers called it the **"Noonday Demon"** because it attacked monks in the heat of the day (mid-life), making the hours seem to stretch endlessly and their cell (their duty) seem like a prison.
@@ -30,7 +31,7 @@ From the Greek *akēdia* ("lack of care"), it is a state of spiritual listlessne
 * **The Modern Mutation:** Today, Acedia manifests as **Distraction**. We doomscroll, we binge-watch, we overwork—not because we are engaged, but because we are avoiding the silence where God speaks. We are "busy" to avoid being "present."
 * **The Interface:** Acedia is the glitch where the user refuses to interact with the interface of their own life, constantly trying to "swipe left" on reality.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Desert Monk (Evagrius Ponticus)
 > **The Trait:** *The Window Gazer.*
@@ -47,12 +48,12 @@ From the Greek *akēdia* ("lack of care"), it is a state of spiritual listlessne
 > **The Analysis:** Doing the bare minimum not out of a strategic choice for balance, but out of a cynical disconnection from the purpose of the work. It is the "graying out" of vocation.
 > **Lesson:** Work without love is the breeding ground of Acedia.
 
-## Signs / markers
+## Signs and markers
 -   **Restlessness:** The inability to settle. Moving furniture, changing apps, changing jobs, seeking novelty.
 -   **Aversion to Ritual:** A specific disgust for the things that usually bring life (prayer, reading, exercise).
 -   **"The Grass is Greener":** The conviction that one's current circumstances are the *cause* of the unhappiness, rather than one's internal state.
 
-## Examples 
+## Examples
 -   **Netflix Bingeing:** Watching 12 episodes in a row is rarely an act of enjoyment; it is an act of anesthesia (Acedia). It is "killing time" because time feels like a burden.
 -   **The "Mid-Life Crisis":** Often a secular term for Acedia. The realization that "this is it" leads to a frantic attempt to escape the vocation of marriage/career through a sports car or an affair.
 -   **Information Hoarding:** Collecting books or tabs in a browser without reading them. It simulates the *feeling* of work without the *labor* of engagement.
@@ -68,7 +69,7 @@ From the Greek *akēdia* ("lack of care"), it is a state of spiritual listlessne
 -   **[[Stability]]** — The Benedictine vow taken specifically to combat Acedia (forcing the monk to stay).
 -   **[[Dark Night of the Soul]]** — Acedia feels like darkness, but it is a darkness of *our own making*, whereas the Dark Night is a purification sent by God.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"I know your works, that you are neither cold nor hot. I could wish you were cold or hot. So then, because you are lukewarm... I will vomit you out of My mouth."* — **Revelation 3:15-16**
 * *"The desire of the lazy man kills him, For his hands refuse to labor."* — **Proverbs 21:25**
@@ -76,7 +77,7 @@ From the Greek *akēdia* ("lack of care"), it is a state of spiritual listlessne
 **Discernment:**
 The Bible treats Acedia (sloth/lukewarmness) as a dangerous spiritual state because it is **insulating**. A "cold" sinner knows they are lost; a "hot" saint knows they are found. The person with Acedia is indifferent. It warns that you must "stir up" the gift of God (2 Timothy 1:6) because the fire naturally dies down if not tended.
 
-## Sources / lineage
+## Sources and lineage
 -   **Patristic Source:** *[The Praktikos (Evagrius Ponticus)](https://www.amazon.com/Praktikos-Chapters-Prayer-Cistercian-Studies/dp/0879079045)* — *The first clinical diagnosis of Acedia in the 4th century.*
 -   **Modern Masterpiece:** *[Acedia & Me (Kathleen Norris)](https://salempress.com/Media/SalemPress/samples/mla2009_pgs-1.pdf)* — *A memoir comparing the ancient demon to modern depression and marriage.*
 -   **Philosophical Source:** *Josef Pieper:* On Hope — Defines Acedia as a sadness regarding the divine good; the refusal to be great.

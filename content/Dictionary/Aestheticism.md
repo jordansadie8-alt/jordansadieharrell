@@ -6,7 +6,7 @@ domain:
   - Theology
   - Literature
   - Psychology
-status: seed
+status: budding
 aliases:
   - Art for Art's Sake
   - L'art pour l'art
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 An intellectual and artistic movement (peaking in the late 19th century) which argued that art exists solely for the sake of its own beauty and perfection, divorced from any moral, political, or didactic purpose (*l'art pour l'art*). In a broader psychological sense, it is the tendency to judge life, people, and ethics by the standard of "beauty" or "interestingness" rather than "goodness" or "truth."
 
 **Aestheticism** is the "Religion of Beauty." It arose as a rebellion against the drab, industrial utilitarianism of the Victorian era, which demanded that everything be "useful" or "moral." The Aesthete argues that experience itself, refined, curated, and intense, is the goal of life.
@@ -35,7 +35,7 @@ An intellectual and artistic movement (peaking in the late 19th century) which a
 ![[day-dreams.jpgLarge 2.jpg]]
 ![[260c1c6f6ca8355ee2c9c21b1ce4a0619e3cccce 1.jpg]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Gilbert Osmond (The Portrait of a Lady)
 > **The Trait:** *The Dead Collector.*
@@ -67,12 +67,12 @@ An intellectual and artistic movement (peaking in the late 19th century) which a
 
 **4. The Choice (Void or Altar):** The Aesthete hits the wall. They either descend into nihilism (nothing matters but sensation) or they ascend to Theology (realizing that Beauty is a *transcendental* that points to God).
 
-## Signs / markers
+## Signs and markers
 -   **"The Vibe":** Prioritizing the "vibe" or "aesthetic" of a relationship/church/job over its substance or truth.
 -   **Curated Vulnerability:** Sharing pain only when it can be framed poetically or beautifully. (The "Tragic Heroine" pose).
 -   **Moral Flexibility:** Forgiving toxic behavior in people because they are "charming," "brilliant," or "stylish," while judging kind people for being "cringe" or "basic."
 
-## Examples 
+## Examples
 -   **Instagram Christianity:** Accounts that post beautiful pictures of open Bibles and coffee (aesthetic) but engage in no theological rigour.
 -   **"Dark Academia":** A subculture fetishizing the *aesthetic* of study (tweed, old books, coffee) often without the *discipline* of actual learning.
 -   **Apple’s "Walled Garden":** A technological aestheticism. The device is beautiful and seamless (high aesthetic), but you lose control/freedom (low agency). The beauty seduces you into submission.
@@ -88,7 +88,7 @@ An intellectual and artistic movement (peaking in the late 19th century) which a
 -   **[[Beauty (Transcendental)]]** — The theological view that Beauty, Truth, and Goodness are one.
 -   **[[Camp]]** — (Sontag) The love of the unnatural, of artifice and exaggeration; a sub-branch of aestheticism.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Woe to you... for you are like whitewashed tombs which indeed appear beautiful outwardly, but inside are full of dead men’s bones."* — **Matthew 23:27**
 * *"One thing I have desired of the Lord... To behold the beauty of the Lord, And to inquire in His temple."* — **Psalm 27:4**
@@ -97,7 +97,7 @@ An intellectual and artistic movement (peaking in the late 19th century) which a
 - The Bible validates Beauty as a desire of the soul (Psalm 27)—we are made to crave the Beatific Vision. However, it harshly condemns **[[Surface Aestheticism]]** (Whitewashed Tombs).
 - You must ensure her external order (beauty/excellence) matches her internal order (holiness). Beauty must be the *bloom* of the root, not the *paint* on the coffin.
 
-## Sources / lineage
+## Sources and lineage
 -   **Foundational Text:** *[The Renaissance (Walter Pater)](http://olivia-moy.squarespace.com/s/PATER-The-Renaissance.pdf)* — *The conclusion of this book is the manifesto of Aestheticism.*
 -   **Literary Critique:** *[The Picture of Dorian Gray (Oscar Wilde)](https://web.seducoahuila.gob.mx/biblioweb/upload/the_picture_of_dorian_gray.pdf)* — *A cautionary tale written by the prince of Aesthetes.*
 -   **Theological Balance:** *[The Glory of the Lord: A Theological Aesthetics (Hans Urs von Balthasar)](https://www.researchgate.net/profile/Michael-Waldstein/publication/329328135_An_introduction_to_von_Balthasar's_The_Glory_Lord/links/5c01b7e845851523d15622af/An-introduction-to-von-Balthasars-The-Glory-Lord.pdf)* — *Argues that Beauty is the first way we encounter God, before Truth or Goodness.*

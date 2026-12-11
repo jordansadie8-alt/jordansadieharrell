@@ -6,7 +6,7 @@ domain:
   - Decision Theory
   - Asceticism
   - Cybernetics
-status: seed
+status: budding
 aliases:
   - The Boyd Cycle
   - Observe-Orient-Decide-Act
@@ -38,7 +38,7 @@ The OODA Loop is the "Operating System" of **Agency** under pressure. While orig
 
 ![[OODA.Boyd.svg]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] John Boyd (The Fighter Pilot)
 > **The Trait:** *The 40-Second Boyd*
@@ -75,7 +75,7 @@ The formation of a plan.
 The execution.
 * *Result:* You speak quietly. This action creates *new data* (The boss stops yelling, or yells louder), which feeds back into **Observe**, starting the loop again immediately.
 
-## Signs & Markers
+## Signs and markers
 * **"Tempo":** The rhythm of action. High-agency people have a high tempo; they iterate quickly without rushing.
 * **Confusion in the Enemy:** When you move faster than the opposition (or the temptation), they become disoriented and erratic.
 * **Decisiveness:** The refusal to get stuck in "Analysis Paralysis" (looping endlessly between Observe and Orient without Deciding).
@@ -90,13 +90,13 @@ The execution.
 * **Opposite: Bureaucracy** — A system designed to slow the OODA Loop down to zero (infinite Observation/Orientation, zero Action).
 * **Nuance: [[Agile]]** — A project management methodology; OODA is the underlying *cognitive* science behind it.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"Be sober, be vigilant; because your adversary the devil walks about like a roaring lion, seeking whom he may devour."* — **1 Peter 5:8**
     * *Interpretation:* Constant **Observation**. The enemy is mobile and active; the Christian must maintain a high-tempo loop of vigilance.
 * *"Do not be conformed to this world, but be transformed by the renewing of your mind..."* — **Romans 12:2**
     * *Interpretation:* "Renewing the mind" is the sanctification of the **Orient** phase. You stop seeing the world through the "World's" data (fear, status) and start seeing it through God's data (eternity, grace).
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Source:** *[Certain to Win](https://ethz.ch/content/dam/ethz/special-interest/mtec/chair-of-entrepreneurial-risks-dam/documents/Certain_to_Win_Boyd_conflict_manoeuver.pdf)* — The collected briefings of John Boyd.
 * **Biography:** *[Boyd: The Fighter Pilot Who Changed the Art of War (Robert Coram)](https://www.raf.mod.uk/what-we-do/centre-for-air-and-space-power-studies/aspr/apr-vol17-iss3-review1-pdf/)* — Essential reading on how a maverick thinker built this model.

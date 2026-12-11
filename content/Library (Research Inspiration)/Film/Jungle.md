@@ -79,13 +79,13 @@ The group splits not because of the terrain, but because they cannot reconcile t
 * **The Evaluation of Risk:** The group committed the **Sunk Cost Fallacy**. Even as Karl showed signs of instability and Marcus showed signs of physical failure, they pressed on because they had already invested time and ego.
 * **Radical Self-Reliance:** Yossi’s survival depended on **Stoic philosophy**, reducing the world to immediate micro-goals ("Walk to that tree") rather than contemplating the whole journey.
 
-### Related Dictionary Terms
+### Related terms
 * [[Naturalism]] — The literary movement depicting nature as an indifferent force.
 * [[Abjection]] — *(Kristeva)* The horror of that which threatens the border of the "Self" (e.g., open wounds).
 * [[The Real]] — *(Lacanian)* That which resists symbolization. The jungle cannot be negotiated with.
 * [[Limit Experience]] — *(Foucault)* An experience that shatters the subject to reconstruct it.
 
-## Why Watch 
+## Why Watch
 Watch this not for the "adventure," but for the **demystification**. Most survival films frame the protagonist as a conqueror of elements (*The Revenant*). *Jungle* frames the protagonist as a victim who survives merely by refusing to die. 
 
 It is a humbling, terrifying, and visually tactile masterclass in the fragility of the human animal. It serves as a potent reminder that civilization is a thin veneer over a biological cage.

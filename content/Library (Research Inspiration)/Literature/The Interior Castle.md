@@ -27,19 +27,19 @@ priority: medium
 - "Humility is truth."
 - "Let nothing disturb you, let nothing frighten you... God alone suffices."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** The "Diamond Castle" metaphor. She frames the soul as a vast, beautiful space, countering the "worm/sinner" narrative.
 - **Psychological Insight:** Her distinction between "melancholy" (depression) and "dark night" (spiritual growth) is clinically relevant.
 - **Sociology of Gender:** She wrote this under the scrutiny of the Inquisition, using "I'm just a silly woman" as a rhetorical shield to teach profound theology.
 
-## Related dictionary terms
+## Related terms
 - [[Contemplation]]
 - [[Mystical Union]]
 - [[Self-Knowledge]]
 - [[The Inquisition]]
 - [[Ecstasy]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 This *is* the brand manual for **"Interiority."**
 If you want to talk about **"Soul Architecture"** or **"Spiritual Psychology,"** this is the source code.
@@ -49,3 +49,4 @@ Teresa is the archetype of the **"Executive Mystic"**—she ran a business (foun
 - **Archetype:** *The Spiritual General.*
 - **Real World:** *St. Teresa of Avila.*
 - **Fictional:** *Galadriel* (Lord of the Rings) – immense power, deep vision, ancient wisdom.
+%%

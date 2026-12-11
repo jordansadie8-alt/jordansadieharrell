@@ -30,10 +30,6 @@ priority: medium
 - **The "Somnambulant" Crime:** Thérèse does not commit the crime in a rage; she does it almost while sleepwalking. She sees the drops fall and does not stop them. This raises profound theological questions about **Free Will** vs. **Psychological Determinism**.
 - **The Mask of Respectability:** The Desqueyroux family is willing to commit perjury to save Thérèse from prison, not out of mercy, but to save the family name. Mauriac exposes the "virtue" of the bourgeoisie as merely a sophisticated form of pride.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Biblical Parallels
@@ -53,19 +49,19 @@ priority: medium
 - **François Mauriac (The Catholic Dissenter):** Mauriac was a devout Catholic influenced by **Jansenism**—a theological movement emphasizing original sin, human depravity, and the necessity of divine grace. He was criticized by the Church for depicting such "dark" characters, but he argued that to understand Redemption, one must look unflinchingly at the "misery of man without God."
 - **The Narrative Structure (The Confession that Never Was):** The novel begins *after* the acquittal. The bulk of the text is Thérèse's internal monologue on the train, preparing a confession for her husband. When she arrives, he refuses to listen. The tragedy is that the **Logos** (Word/Truth) is rejected by the World (Bernard).
 
-## Notes / takeaways
+## Notes and takeaways
 - **The Dissociative Continuum:** Mauriac portrays the poisoning not as a singular evil decision, but as a "slope" she slipped down. It questions the line between "thought" and "action." How many people *think* about removing an obstacle, but lack the opportunity? Thérèse had the opportunity.
 - **Sociology of Land:** The true god of this region is Property. Marriages are arranged to merge land parcels. Thérèse is essentially a property asset that malfunctioned. Her intelligence made her a liability to the estate.
 - **The Ambiguity of the End:** Bernard releases Thérèse into the crowds of Paris, not to free her, but to hide her. She disappears into the anonymity of the city. Mauriac leaves the teleology open: Is Paris a new life, or just a larger, colder form of solitude?
 
-## Related dictionary terms
+## Related terms
 - **[[Jansenism]]** — The view of human nature as totally depraved without specific grace.
 - **[[Existential Ennui]]** — The crushing boredom that leads to sin (Acedia).
 - **[[Incommunicability]]** — The philosophical problem of the "Other."
 - **[[Determinism]]** — The force of biology and environment on the will.
 - **[[The Shadow Self]]** — Thérèse acts out the darkness the family represses.
 
-### Character Archetypes
+### Character archetypes
 - **Thérèse Desqueyroux (The Lucid Sinner):** She represents the **Tormented Intellect**. She is smarter than everyone around her, which is her curse. She sees the emptiness of their rituals and hates them for it. She is a "Saint" in potentiality because she seeks Truth, but a "Demon" in actuality because she lacks Love.
 - **Bernard Desqueyroux (The Philistine):** He represents the **Body without Spirit**. He is obsessed with food, hunting, and reputation. He is "safe" but metaphysically dead. He cannot be poisoned because he has no soul to kill; he is only a stomach and a name.
 - **Anne (The Simpleton):** She represents **Ignorant Bliss**. She finds happiness easily because she does not ask questions. She highlights Thérèse's tragedy: Intelligence often precludes simple happiness.

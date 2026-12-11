@@ -28,12 +28,12 @@ To learn how to dismantle the "myths" we build around biological and technical s
 - "My point is that illness is not a metaphor, and that the most truthful way of regarding illness—and the healthiest way of being ill—is one most purified of, most resistant to, metaphoric thinking."
 - "Nothing is more punitive than to give a disease a meaning—that meaning being invariably a moralistic one."
 
-## Notes / takeaways
+## Notes and takeaways
 - **For Atlas Agency (AI Ethics):** Use Sontag’s logic to audit "AI Hype." When a founder says their AI is "hallucinating" (biological metaphor), correct them: "No, it is making a statistical error." Metaphors allow companies to evade liability. We must force **Legibility**.
 - **For Spiritual Intellect:** Sontag warns against "magical thinking" in biology. I must warn against "magical thinking" in algorithms. We attribute agency to the algorithm ("The Algo hates me") just as pagans attributed agency to the plague.
 - **For Femininity:** Note how TB was "feminized" (the pale, dying, romantic waif) while Cancer is often "masculinized" (the war, the invasion).
 
-## Related dictionary terms
+## Related terms
 - [[Pseudo-Logos]] (Metaphor is often a pseudo-logos, obscuring the truth).
 - [[Legibility]] (Sontag demands the disease be legible as biology, not mythology).
 - [[Frame Control]] (Sontag refuses to accept the "Cancer Victim" frame).
@@ -41,7 +41,7 @@ To learn how to dismantle the "myths" we build around biological and technical s
 
 ---
 
-## Brand Alignment: Why this makes sense for Jordan
+%% private: Brand Alignment: Why this makes sense for Jordan
 
 **1. The "Atlas" Connection (Linguistic Precision)**
 You are a "Public Translator." Sontag argues that sloppy language kills people (by shaming them away from treatment). You argue that sloppy language in Tech kills democracy (by obscuring how surveillance works).
@@ -55,6 +55,8 @@ Sontag is a materialist—she wants to strip away the spiritual meaning of illne
 * *The Tension:* You agree with Sontag that *machines* have no soul, but you disagree that *humans* are just biology. Use her to strip the "soul" out of AI, so you can preserve the soul for humans.
 
 ---
+
+%%
 
 ## Archetypes & Character Embodiments
 

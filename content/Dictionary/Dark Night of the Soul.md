@@ -6,7 +6,7 @@ domain:
   - Psychology
   - Asceticism
   - Literature
-status: seed
+status: budding
 aliases:
   - Noche Oscura
   - Spiritual Dryness
@@ -21,7 +21,7 @@ related:
 sources: []
 ---
 
-## Definition  
+## Definition
 A term coined by St. John of the Cross describing a crisis of spiritual transition where the believer feels completely abandoned by God, losing all sense of spiritual comfort, light, or pleasure. It is not a punishment, but a **passive purification** designed to strip the soul of its attachment to "spiritual candy" (feelings) so it can learn to love God for Himself alone.
 
 **The Dark Night of the Soul** is the weaning process of the spirit. In the early stages of faith, God often grants "sensible consolations," warm feelings, easy prayers, and a clear sense of purpose, to encourage the beginner. But eventually, God withdraws these sensory props to force the soul to grow.
@@ -30,7 +30,7 @@ A term coined by St. John of the Cross describing a crisis of spiritual transiti
 * **The Logic:** You cannot unite with the Infinite if you are still addicted to the Finite. The Dark Night burns away the ego’s desire to "possess" spiritual experiences.
 * **Psychological Shift:** It moves the center of identity from "I experience God" (Ego-centric spirituality) to "God experiences me" (Theo-centric spirituality).
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] St. John of the Cross (The Prisoner Poet)
 > **The Trait:** *Lyrical Endurance.*
@@ -63,12 +63,12 @@ A deeper, more terrifying phase. The intellect, memory, and will are purged. The
 ### 3. The Dawn (The Integration)
 The darkness does not necessarily "lift" like a curtain, but the eyes adjust. The soul realizes it is calm. It no longer needs "feelings" to be obedient. It enters **Mystical Union**.
 
-## Signs / markers
+## Signs and markers
 -   **Dryness without Distraction:** You find no pleasure in the things of God (prayer/church), but you also find no pleasure in the things of the world. If you were just "backsliding," you would enjoy the world again. In the Dark Night, *nothing* tastes good.
 -   **Anxiety of Loss:** A deep fear that you have lost the path or offended God, despite trying your best.
 -   **Inability to Meditate:** The discursive mind (thinking in steps) jams. You can't "think" your way to God anymore.
 
-## Examples 
+## Examples
 -   **The "Valley of Despair" in Creativity:** The phase in a project where the initial excitement is gone, the result looks terrible, and you want to quit. The only way out is through.
 -   **The "Void" in Grief:** The numbness that follows a tragedy, where the world feels paper-thin and God feels absent.
 -   **Mid-Life Crisis:** Often a secular version of the Dark Night—the realization that the "first half" accomplishments (career, money) are empty, forcing a search for deeper meaning.
@@ -83,7 +83,7 @@ The darkness does not necessarily "lift" like a curtain, but the eyes adjust. Th
 -   **Desolation** — Ignatian term for the feeling of distance from God.
 -   **[[Desert Fathers]]** — The original practitioners of this asceticism.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"My God, My God, why have You forsaken Me?"* — **Psalm 22:1 / Matthew 27:46**
 * *"I wait for the Lord, my soul waits, And in His word I do hope."* — **Psalm 130:5**
@@ -91,7 +91,7 @@ The darkness does not necessarily "lift" like a curtain, but the eyes adjust. Th
 **Discernment:**
 The supreme example of the Dark Night is **Jesus on the Cross**. At the moment of His greatest obedience (Union), He felt the greatest abandonment ("Why have You forsaken me?"). This validates the experience for every believer: feeling abandoned is not a sign of sin; it can be a sign of Sonship.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[The Dark Night of the Soul (St. John of the Cross)](https://basilica.ca/documents/2016/10/St.%20John%20of%20the%20Cross-Dark%20night%20of%20the%20soul.pdf)* — *The manual for this experience.*
 -   **Modern Commentary:** *[The Impact of God (Iain Matthew)](https://www.teresianum.net/wp-content/uploads/2015/11/Matthew-libro-2015-presentazione.pdf)* — *The best accessible guide to John’s theology.*
 -   **Literary Exploration:** *[The Power and the Glory (Graham Greene)](https://jra.jacksonms.gov/virtual-library/RLHsyK/276038/the-power_and-the-glory.pdf)* — *The Whiskey Priest lives in a perpetual Dark Night, thinking he is damned while acting as a saint.*

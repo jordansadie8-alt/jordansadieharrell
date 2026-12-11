@@ -96,10 +96,9 @@ The Hotel Manager suggests, "If you encounter any problems you cannot resolve yo
     * *The Cynical Interpretation:* He left her waiting and ran away.
     * *The Realist Interpretation:* Both choices are monstrous outcomes of a broken system.
 
-
 *The Hotel functions as a [[Panopticon]]; a surveillance state where sexual function and relationship status are monitored daily to ensure utility.*
 
-### Related Dictionary Terms
+### Related terms
 * [[Absurdism]] — The philosophy that the search for meaning is inherently in conflict with the meaningless universe.
 * [[The Panopticon]] — A system of control where the few watch the many; the Hotel monitors intimacy.
 * [[Social Engineering]] — The film depicts a society where human behavior is strictly engineered for "utility."

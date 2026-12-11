@@ -6,7 +6,7 @@ domain:
   - Cognitive Psychology
   - Desert Fathers
   - Ethics
-status: seed
+status: budding
 aliases:
   - Assaultive Thoughts
   - The Eight Evil Thoughts
@@ -19,8 +19,8 @@ related:
   - "[[Nepsis]]"
 sources: []
 ---
- 
-## Definition 
+
+## Definition
 A term from the Desert Fathers (specifically Evagrius Ponticus) referring not just to "thoughts," but to specific, intrusive, and assaultive thought-patterns that disrupt the mind's focus and drag the will away from God and reality. They are the psychological precursors to action; the "seeds" that, if entertained, grow into passions and sins.
 
 **Logismoi** (Greek: *logismos*) is the technical vocabulary for **Spiritual Warfare**. The Desert Fathers realized that sin doesn't start with an action (murder, adultery); it starts with a "suggestion" in the mind.
@@ -29,7 +29,7 @@ A term from the Desert Fathers (specifically Evagrius Ponticus) referring not ju
 * **The Classification:** Evagrius classified 8 primary Logismoi (which Pope Gregory later condensed into the 7 Deadly Sins): Gluttony, Lust, Avarice, Sadness, Anger, Acedia, Vainglory, and Pride.
 * **The Brand Connection:** For the **"Intellectual Siren,"** understanding Logismoi is critical for **Agency**. You cannot control your actions if you cannot curate your thoughts. The "Strong Woman" is one who recognizes a *logismos* immediately and dismisses it before it takes root.
  
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] St. Anthony of the Desert
 > **The Trait:** *The Watchman.*
@@ -60,12 +60,12 @@ You agree with the thought. You adopt it as your own desire. (e.g., "I *need* th
 ### 4. Captivity (*[[Aichmalosia]]*)
 The thought now drives *you*. You are obsessed. You scroll car sites for 4 hours instead of working. You have lost your **Agency**.
 
-## Signs / markers
+## Signs and markers
 -   **Repetitive Loops:** The same thought playing like a broken record.
 -   **Emotional Spike:** A sudden rush of anger, lust, or despair that seems disproportionate to the immediate reality.
 -   **Justification:** The mind working overtime to explain why this specific bad idea is actually "justice" or "self-care."
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **Imposter Syndrome:** A *logismos* of **[[Vainglory]]** (ironically). It is an obsession with how one is perceived. The thought "I am a fraud" is an attack on identity designed to paralyze work.
 -   **The "Reply Guy" Impulse:** Reading a tweet and feeling a burning need to correct the stranger. This is a *logismos* of **Anger/Pride**. The "Strong" move is to recognize the impulse and delete the draft.
 -   **Targeted Ads:** Algorithms are designed to inject *Logismoi* (Suggestions) into your feed. They bypass the "Watchman" to trigger the stage of "Coupling" immediately.
@@ -78,10 +78,10 @@ The thought now drives *you*. You are obsessed. You scroll car sites for 4 hours
 ## Related terms
 -   **[[Metacognition]]** — The secular skill required to spot Logismoi.
 -   **[[Custody of the Eyes]]** — A tactic to reduce the input of visual Logismoi.
--   **[[Aciedia]]** — One of the "Big Eight" Logismoi (the thought that "God is not here").
+-   **[[Acedia]]** — One of the "Big Eight" Logismoi (the thought that "God is not here").
 -   **[[The Passion]]** — The end result of unchecked Logismoi.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Casting down arguments and every high thing that exalts itself against the knowledge of God, bringing every thought into captivity to the obedience of Christ."* — **2 Corinthians 10:5**
     * *Translation:* This is active warfare. You capture the thought before it captures you.
@@ -91,7 +91,7 @@ The thought now drives *you*. You are obsessed. You scroll car sites for 4 hours
 **Discernment:**
 This lens warns against **Mental Passivity**. You cannot just "let your mind wander." A wandering mind goes to bad places. You must "gird up the loins of your mind" (1 Peter 1:13)—be ready for action.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source/Eastern Orthodox Classic:** *[The Praktikos (Evagrius Ponticus)](https://nirakara.org/Resources/u14C51/242128/EvagriusPonticusThePraktikosAmpChaptersOnPrayer.pdf)* — *The taxonomy of the 8 evil thoughts.*
 -   **Modern Application:** *[Thoughts Matter (Mary Margaret Funk)](http://www.ldysinger.com/@books1/Funk/thoughts.pdf)* — *A guide to applying Desert Father psychology to modern life.*
 

@@ -36,12 +36,12 @@ priority: high
 - "There is no valid evidence to suppose that either type of pornography is an incitement to action; rather are they substitute gratifications."
 - "If we make death unmentionable in polite society, 'not before the children', we almost ensure the continuation of the 'horror comic.' No censorship has ever been really effective."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Gorer reframes "Horror" not as a genre of entertainment, but as a symptom of **Repression**. We consume violence because we are starved of the reality of mortality.
 - **Sociological Insight:** The shift from "Community Mourning" (a shared social event) to "Private Grief" (a shameful secret). He argues that this privatization isolates the individual, leading to mental health crises that didn't exist when mourning was a public duty.
 - **Anthropological Lens:** Gorer treats 1950s England/America like a Trobriand island. He observes the "Rules of Seemliness"; the specific words you cannot say in front of specific people. He identifies "Death" as the new "Four Letter Word."
 
-## Related dictionary terms
+## Related terms
 - [[Thanatos]]
 - [[The Denial of Death]] (Ernest Becker's later work which builds on this)
 - [[Sublimation]]

@@ -1,7 +1,7 @@
 ---
 type: term
 domain: [Jungian Psychology, Literature, Film Noir]
-status: seed
+status: budding
 aliases: [The Dark Triad Woman, The Predatory Siren, The Black Widow]
 related: [The Intellectual Siren, Hypergamy, Dark Patterns]
 sources: [Robert Greene, Proverbs 5, Carl Jung]
@@ -30,7 +30,7 @@ The **Femme Fatale** is a staple of noir cinema, literature, and mythology becau
 
 _(Note: The diagram illustrates the "Predatory Cycle," where desire is used as the entry point for extraction)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Phyllis Dietrichson (Double Indemnity) **The Trait:** _The Cold Calculation._ 
 > **The Analysis:** The definitive Noir Femme Fatale. She seduces an insurance salesman not for love, but to manipulate him into murdering her husband for the payout. She uses her sexuality as currency to purchase a crime she doesn't want to commit herself. **Lesson:** The Femme Fatale outsources risk while privatizing the reward.
@@ -52,7 +52,7 @@ _(Note: The diagram illustrates the "Predatory Cycle," where desire is used as t
 4. **The Fall (The Discard):** When the target is drained or no longer useful, they are abandoned. The Femme Fatale survives to find a new host; the target is left with the consequences.
     
 
-## Signs / markers
+## Signs and markers
 
 - **Transactional Intimacy:** Affection is doled out as a reward for compliance and withdrawn as punishment.
     
@@ -61,7 +61,7 @@ _(Note: The diagram illustrates the "Predatory Cycle," where desire is used as t
 - **Victim/Savior Complex:** She presents herself as a "damsel" who has been mistreated by a cruel world, triggering the target's "White Knight" instinct to save (and fund) her.
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **"Dark Femininity" Trends:** Social media content teaching women to use psychological manipulation ("love bombing," "mirroring") to get expensive gifts or obsession from men.
     
@@ -88,7 +88,7 @@ _(Note: The diagram illustrates the "Predatory Cycle," where desire is used as t
 - **[[Eros and Thanatos]]** — Freud's concept of the drive for Sex (Eros) and the drive for Death (Thanatos); the Femme Fatale embodies the intersection of both.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -99,7 +99,7 @@ _(Note: The diagram illustrates the "Predatory Cycle," where desire is used as t
 
 **Discernment:** The Wisdom literature creates a sharp binary between **Lady Wisdom** (who builds the house) and the **Strange Woman** (who destroys it). The "Strange Woman" (Femme Fatale) is not defined just by sexual immorality, but by _entrapment_. She hunts for the "precious life" (Proverbs 6:26). The warning is that her allure is a camouflage for a slaughterhouse.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Film Theory:** _[Notes on Film Noir (Paul Schrader)](https://intelligentagent.com/noir/Schrader.pdf)_ — _Analyzes the sociological rise of the deadly woman in post-war cinema._
     

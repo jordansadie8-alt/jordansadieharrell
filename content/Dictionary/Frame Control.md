@@ -5,7 +5,7 @@ domain:
   - Negotiation
   - Social Dynamics
   - Game Theory
-status: seed
+status: budding
 aliases:
   - Reality Distortion Field
   - Emotional Stability
@@ -71,7 +71,7 @@ graph TD
 
 _(Note: The diagram illustrates the "Frame Collision," where non-reactivity leads to frame dominance)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Steve Jobs **The Trait:** _The Reality Distortion Field._
 > **The Analysis:** Jobs was famous for his ability to convince engineers that impossible deadlines or technical feats were achievable. His internal conviction was so potent that it overrode the logic and doubts of those around him. He did not accept the "objective" reality; he imposed his subjective reality until it became objective. **Lesson:** Reality is malleable to the person with the strongest conviction.
@@ -93,7 +93,7 @@ _(Note: The diagram illustrates the "Frame Collision," where non-reactivity lead
 4. **The Absorption (The Shift):** Realizing the subject is immovable, the other party's frame cracks. They begin to seek the subject's validation or approval. The reality has been defined by the subject.
     
 
-## Signs / markers
+## Signs and markers
 
 - **Non-Reactivity:** The defining marker. When tested, insulted, or praised, the emotional baseline remains steady. The individual is anchored in their own estimation of value, not the external environment's.
     
@@ -129,7 +129,7 @@ _(Note: The diagram illustrates the "Frame Collision," where non-reactivity lead
 - **[[Trustworthy UX]]** — In design, setting a clear frame for the user so they feel guided rather than confused.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -138,7 +138,7 @@ _(Note: The diagram illustrates the "Frame Collision," where non-reactivity lead
 
 **Discernment:** This interaction serves as the ultimate theological example of Frame Control. Pilate attempts to impose a political reality based on fear and hierarchy. Jesus counters with a Kingdom reality based on divine sovereignty. Because Jesus does not need Pilate's validation to know who He is, Pilate loses his psychological leverage. For the believer, Frame Control is not a psychological trick, but a spiritual grounding in the Word of God over the opinions of the world.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Methodology:** _[Pitch Anything (Oren Klaff)](https://ww2.jacksonms.gov/libweb/J0Wuzd/271008/pitch-anything__by-oren-klaff.pdf)_ — _The seminal text on "Frame Control" in a business context, defining types like the Power Frame, Time Frame, and Analyst Frame._
     

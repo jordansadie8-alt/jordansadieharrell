@@ -5,7 +5,7 @@ domain:
   - Cognitive Psychology
   - Spiritual Warfare
   - Epistemology
-status: seed
+status: budding
 aliases:
   - The First Assault
   - The Suggestion
@@ -35,7 +35,7 @@ Prosvoli is the first step in the linear progression of sin (or habit formation)
 4.  **Aichmalosia (Captivity):** The thought takes over the mind; you are dragged along by it against your better judgment. *Example: Driving to the store on autopilot.*
 5.  **Pathos (Passion):** The thought becomes a solidified habit or addiction. The fortress is occupied.
 
-## Signs & Markers
+## Signs and markers
 * **Suddenness:** The thought appears out of nowhere, unrelated to the current context.
 * **Alien Nature:** The thought feels "not like me" or ego-dystonic (e.g., a loving mother suddenly having a thought about dropping her baby). This is classic *Prosvoli*.
 * **Repetition:** The thought buzzes like a fly; it is annoying rather than enticing at first.
@@ -50,14 +50,14 @@ Prosvoli is the first step in the linear progression of sin (or habit formation)
 * **Opposite: [[Consent]]** — The moment you say "Yes" to the image.
 * **Nuance: [[Impulse]]** — An impulse often involves a bodily urge (hunger, adrenaline); Prosvoli is specifically a *cognitive* image or suggestion.
 
-## Biblical Lens
+## Biblical lens
 **Scripture:**
 * *"The prince of this world comes, and has nothing in Me."* — **John 14:30**
     * *Exegesis:* Jesus experienced the *Prosvoli* of the enemy (the temptation in the desert), but the thoughts found no "hooks" or "purchase" in Him. The arrows struck the shield and fell off.
 * *"Above all, taking the shield of faith with which you will be able to quench all the fiery darts of the wicked one."* — **Ephesians 6:16**
     * *Exegesis:* The "fiery darts" are *Prosvoli*. The shield stops them before they burn the flesh (the heart).
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Source:** *[The Philokalia, Vol 1 (St. Hesychios the Priest) - PDF](https://cdn.subsplash.com/documents/9XTSHD/_source/a83abf6d-e08b-4f71-90e4-71bb9c2bc5f6/document.pdf)* — See "On Watchfulness and Holiness," where he details the method of cutting off the "provocation" instantly.
 * **Primary Source:** *[The Ladder of Divine Ascent (Step 15) - PDF](https://assumption-church.squarespace.com/s/Ladder-Study-V-Step-15.pdf)* — St. John Climacus outlines the detailed stages of logismoi, defining the "Assault" (Prosvoli) as innocent.
 * **Modern Parallel:** *[Intrusive Thoughts in OCD - Clinical Article](https://dash.harvard.edu/bitstreams/7312037c-9a62-6bd4-e053-0100007fdf3b/download)* — Modern psychology confirms the ascetic view: intrusive thoughts are "ego-dystonic" (not you) and should be treated with non-engagement.

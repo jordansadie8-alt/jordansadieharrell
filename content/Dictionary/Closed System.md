@@ -6,7 +6,7 @@ domain:
   - Theology
   - Sociology
   - Psychology
-status: seed
+status: budding
 aliases:
   - The Immanent Frame
   - Entropy Machine
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 In physics, a physical system that does not exchange any matter with its surroundings (and in a *truly* isolated system, no energy either), meaning it is destined to degrade into disorder (entropy) over time. Theologically, it describes a worldview or lifestyle that cuts itself off from transcendent sources (Grace/God), relying entirely on internal resources (Willpower/Ego) to survive.
 
 **The Closed System** is the mathematical definition of **Hopelessness**.
@@ -65,7 +65,7 @@ style D fill:#ffebee,stroke:#c62828
 style F fill:#e8f5e9,stroke:#2e7d32
 ```
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Sisyphus (Greek Myth)
 > **The Trait:** *The Eternal Grind.*
@@ -95,12 +95,12 @@ Disorder begins to increase. Mistakes happen. Energy levels drop. Because the sy
 ### 4. The Collapse (The Equilibrium)
 The internal battery hits 0%. The system reaches equilibrium with the dust. This is **Burnout** or **Despair**.
 
-## Signs / markers
+## Signs and markers
 -   **Scarcity Mindset:** The belief that "there isn't enough" (time, love, money). In a Closed System, this is true (resources are finite). In an Open System, it is false.
 -   **Defensiveness:** A Closed System must protect its boundaries at all costs. Criticism is seen as an invasion.
 -   **Exhaustion:** Not the "good tired" of a workout, but the "deep tired" of a battery that won't hold a charge.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **"Hustle Culture":** The belief that you can out-work your need for rest. It treats the human body as a machine that can run indefinitely without maintenance (grace).
 -   **Echo Chambers:** A "Closed System" of information. You only hear what you already believe. Intellectual entropy sets in, and the mind becomes radicalized and stupid.
 -   **The "Immanent Frame" (Secularism):** A society that organizes itself as if God does not exist. It creates high anxiety because *we* have to be the gods, and we aren't qualified for the job.
@@ -116,14 +116,14 @@ The internal battery hits 0%. The system reaches equilibrium with the dust. This
 -   **[[Divine Energy]]** — The external fuel source that breaks the Closed System.
 -   **[[Zero-Sum Game]]** — The economic logic of a Closed System.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Unless the Lord builds the house, They labor in vain who build it."* — **Psalm 127:1**
     * *Translation:* You can build a house in a Closed System, but it is "vain" (empty/futile). The energy input (labor) does not yield the outcome (home) without the external Variable (The Lord).
 * *"I am the vine, you are the branches... without Me you can do nothing."* — **John 15:5**
     * *Translation:* A branch cut off from the vine becomes a Closed System. It has sap for a few hours, then it withers.
 
-## Sources / lineage
+## Sources and lineage
 -   **Scientific Source:** *[The Second Law of Thermodynamics](https://www.sfu.ca/~mbahrami/ENSC%20388/Notes/Second%20Law%20of%20Thermodynamics.pdf)* — *The physics proving that isolation leads to disorder.*
 -   **Philosophical Source:** *[A Secular Age (Charles Taylor)](http://flte.fr/wp-content/uploads/2017/11/Taylor-A-secular-Age-summary.pdf)* — *The concept of the "Immanent Frame" (living inside a closed box).*
 -   **Theological Source:** *[The Weight of Glory (C.S. Lewis)](https://www.doxaweb.com/assets/weight_of_glory.pdf)* — *Argues that we are locked in a prison of our own making until we let the "Fresh Air" (God) in.*

@@ -6,7 +6,7 @@ domain:
   - History of Science
   - Theology
   - Psychology
-status: seed
+status: budding
 aliases:
   - Heliocentrism
   - Paradigm Shift
@@ -34,7 +34,7 @@ Copernicus proved that we are merely a planet orbiting a star. We are not the ce
 
 ![[Copernicus-and-Whittich.webp]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Nicolaus Copernicus (The Hesitant Disruptor)
 > **The Trait:** *Quiet Radicalism.*
@@ -70,12 +70,12 @@ The old model breaks under the weight of the anomalies. The individual realizes,
 ### 4. The Revolution (Heliocentrism)
 The new model is accepted. The Sun (God/Truth) is placed at the center. Everything falls into a simpler, more elegant order. Life makes sense again, but the Ego is humbled.
 
-## Signs / markers
+## Signs and markers
 -   **Simplicity:** The new model explains things more simply than the old complex lies. (Heliocentrism eliminated the messy "epicycles" of Ptolemy).
 -   **Resistance:** The Ego fights the shift violently. It feels like death to admit you aren't the main character.
 -   **Awe:** A sense of vastness. Once you aren't the center, the universe gets much bigger and more interesting.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **Parenting:** The birth of a child is a Copernican Revolution for the parent. Suddenly, your life orbits this new creature. You are no longer the protagonist of your own day.
 -   **Darwinism:** Another scientific revolution that displaced humans from being "separate" from nature to being "part" of the biological web.
 -   **The iPhone Moment:** Tech analysts often speak of moments that shift the center of the industry (e.g., from PC-centric to Mobile-centric).
@@ -91,7 +91,7 @@ The new model is accepted. The Sun (God/Truth) is placed at the center. Everythi
 -   **Humility** — The moral virtue derived from this shift.
 -   **[[Metanoia]]** — The spiritual equivalent.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"When I consider Your heavens, the work of Your fingers, The moon and the stars, which You have ordained, What is man that You are mindful of him?"* — **Psalm 8:3-4**
 * *"He is before all things, and in Him all things consist."* — **Colossians 1:17**
@@ -99,7 +99,7 @@ The new model is accepted. The Sun (God/Truth) is placed at the center. Everythi
 **Discernment:**
 The Bible is inherently **Heliocentric** (Son-centric). It views Christ as the "Sun of Righteousness" around whom history, creation, and the church revolve. Any theology that places Man at the center (Humanism) is a regression to the "Ptolemaic" error. It tries to force the Sun to orbit the Earth.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[On the Revolutions of the Heavenly Spheres (Nicolaus Copernicus)](https://www.geo.utexas.edu/courses/302d/Fall_2011/Full%20text%20-%20Nicholas%20Copernicus,%20_De%20Revolutionibus%20(On%20the%20Revolutions),_%201.pdf)* — *The book that moved the world.*
 -   **Philosophical Source:** *[Critique of Pure Reason (Immanuel Kant)](https://lawblogsa.files.wordpress.com/2012/12/critique-pure-reason-kant.pdf)* — *Where Kant proposes his own "Copernican Revolution" in epistemology.*
 -   **Historical Analysis:** *[The Structure of Scientific Revolutions (Thomas Kuhn)](https://www.lri.fr/~mbl/Stanford/CS477/papers/Kuhn-SSR-2ndEd.pdf)* — *The definitive book on how paradigms shift.*

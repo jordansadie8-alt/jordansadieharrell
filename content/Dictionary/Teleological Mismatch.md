@@ -5,7 +5,7 @@ domain:
   - AI Ethics
   - Systems Design
   - Virtue Ethics
-status: seed
+status: budding
 aliases:
   - Conflicting Ends
   - The Comfort Trap
@@ -29,7 +29,7 @@ Every system has a *telos* (end goal).
 
 **The Conflict:** When you use a tool designed to eliminate struggle to perform a task that *requires* struggle for growth, a mismatch occurs. You are trying to build muscle while riding an escalator. The technology views the "process" as waste to be eliminated; the soul views the "process" as the location of formation.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The AI Prayer Writer
 > **The Trait:** *Efficiency vs. Communion*
@@ -43,7 +43,7 @@ Every system has a *telos* (end goal).
 > **The Trait:** *Total Comfort*
 > **The Analysis:** The humans in the film *WALL-E* live in a state of perfect technological success. Every need is met instantly; friction is zero. The result is total physical and spiritual atrophy. They have "succeeded" technologically but failed anthropologically.
 
-## Signs & Markers
+## Signs and markers
 * **Skill Atrophy:** The rapid loss of basic human capabilities (spelling, navigation, memorization, handwriting, social courage) because a machine has assumed those burdens.
 * **The "Boredom" Panic:** The inability to stand in line for 2 minutes without a screen. The "Comfort" telos has trained the brain to view *any* friction or silence as a system error rather than a space for thought.
 * **Hollow Victory:** Accomplishing a creative task (like writing a book or painting) via AI and feeling no sense of pride or catharsis, because the struggle was bypassed.
@@ -58,7 +58,7 @@ Every system has a *telos* (end goal).
 * **Opposite: [[Asceticism]]** — The intentional introduction of friction/suffering to build character.
 * **Nuance: [[Luddism]]** — Luddism rejects the tool entirely; Teleological Mismatch critiques the *misapplication* of the tool to domains that require friction.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"And not only that, but we also glory in tribulations, knowing that tribulation produces perseverance; and perseverance, character; and character, hope."* — **Romans 5:3-4 (NKJV)**
 
@@ -66,7 +66,7 @@ Every system has a *telos* (end goal).
 * **Tribulation as Feature:** Christianity views suffering and resistance as the primary engines of character growth.
 * **The "Anti-Tribulation" Machine:** Modern technology functions as a theology of "Anti-Tribulation." It sells the idea that a life without obstacles is the ideal life. If Romans 5 is true, then a life of total technological ease is a life of spiritual stagnation. We must intentionally inject friction back into our lives to preserve our humanity.
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Philosophical Source:** *[The Abolition of Man (C.S. Lewis) - PDF](https://www.basicincome.com/bp/files/The_Abolition_of_Man-C_S_Lewis.pdf)* — Lewis argues that humanity's "conquest of nature" (technology) will eventually turn into nature's conquest of man, leading to "Men without Chests" (atrophy of virtue).
 * **Virtue Ethics:** *[Technology and the Virtues (Shannon Vallor) - PDF Summary](https://ia600402.us.archive.org/28/items/technology-and-the-virtues/vdoc.pub_technology-and-the-virtues-a-philosophical-guide-to-a-future-worth-wanting.pdf)* — Vallor explores how "technomoral virtues" (patience, honesty, empathy) are threatened by systems designed for speed and opacity.
 * **Cognitive Science:** *[The Glass Cage: Automation and Us (Nicholas Carr) - PDF Excerpt](https://cdn.bookey.app/files/pdf/book/en/the-glass-cage.pdf)* — Carr details the "substitution myth"—the idea that labor-saving devices merely substitute for human labor without altering the human. In reality, they alter us deeply by removing the friction required for mastery.

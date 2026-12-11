@@ -27,19 +27,19 @@ priority: medium
 - "If we had a keen vision and feeling of all ordinary human life, it would be like hearing the grass grow and the squirrel's heart beat, and we should die of that roar which lies on the other side of silence."
 - "She was a woman who could not afford to make a small mistake."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Eliot acts as the **"Omniscient Psychologist."** She pauses the action to explain the neural pathways of her characters' decisions. She shows that "Character is Destiny," but also that "Circumstance is the Mold."
 - **Psychological Insight:** **Rosamond Vincy** is a masterclass in **"Passive Aggression"** and narcissism. She destroys Lydgate’s ambition without ever raising her voice, simply by being an immovable object of social propriety.
 - **Feminine Breakdown:** Dorothea’s realization in Rome—the collapse of her "Intellectual Idol" (Casaubon). She realizes she has married a footnote, not a man.
 
-## Related dictionary terms
+## Related terms
 - [[Meliorism]]
 - [[Provincialism]]
 - [[Egoism]]
 - [[Social Determinism]]
 - [[Vocation]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 This is the **"Magnum Opus of Empathy."** It fits the **"Intellectual Siren"** brand because it combines massive brainpower (Eliot was the smartest person in the Victorian era) with massive heart.
 
@@ -51,3 +51,4 @@ It offers a **"Dual Archetype"** study:
 - **Archetype:** *The Stifled Saint.* The woman built for epic poetry who is forced to live in a novel of manners.
 - **Real World:** *George Eliot herself* (a brilliant woman who defied social norms to live with her partner); *Florence Nightingale* (before she found her war).
 - **Fictional:** *Elizabeth Bennett* (if she were more serious and less lucky); *Isabel Archer* (Portrait of a Lady) – the direct literary descendant of Dorothea.
+%%

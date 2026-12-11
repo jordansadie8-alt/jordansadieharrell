@@ -6,7 +6,7 @@ domain:
   - Neuroscience
   - Theology
   - Epistemology
-status: seed
+status: budding
 aliases:
   - Thinking about Thinking
   - Self-Regulation
@@ -21,7 +21,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 The cognitive process of monitoring, evaluating, and regulating one's own thinking. Often described as "thinking about thinking" or "knowing about knowing," it is the mental ability to step outside the immediate stream of consciousness to act as an administrator or editor of one's own mind.
 
 **Metacognition** is the "Admin Access" to the human soul. Most people live entirely in "First-Order Thinking" (reacting to stimuli, feeling emotions, executing habits). Metacognition is "Second-Order Thinking" (asking: *Why am I feeling this? Is this thought true? Is this strategy working?*).
@@ -30,7 +30,7 @@ You cannot be "Strong" if you are merely reactive. Metacognition creates a "gap"
 * **The Mechanism:** It splits the self into two: the **Subject** (who experiences) and the **Object** (who observes).
 * **The Theological Link:** In Christian tradition, this is **Watchfulness** (*Nepsis*). It is the guard standing at the gate of the heart, inspecting every thought to see if it obeys Christ or the Ego.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Stoic Emperor (Marcus Aurelius)
 > **The Trait:** *The Inner Citadel.*
@@ -61,12 +61,12 @@ The intervention. The mind adjusts the behavior based on the monitoring. (e.g., 
 ### 4. Evaluating (The Debrief)
 After the fact, the mind reviews the performance to update the mental model. *Why did I fail? What worked?* This is how **Wisdom** is synthesized from Experience.
 
-## Signs / markers
+## Signs and markers
 -   **"Why did I just do that?":** The instinct to interrogate one's own behavior rather than defend it.
 -   **Epistemic Humility:** Knowing exactly what you *don't* know. (Low metacognition leads to the **Dunning-Kruger Effect**—being too incompetent to know you are incompetent).
 -   **The "Pause":** The micro-second hesitation before responding to an insult or a crisis.
 
-## Examples 
+## Examples
 -   **Debugging Code:** The ultimate metacognitive act. You cannot fix a bug by writing more code; you must step back and analyze the *logic* of the code. You have to think about how the computer is thinking.
 -   **Cognitive Behavioral Therapy (CBT):** Essentially "training wheels for metacognition." It teaches patients to catch "Automatic Negative Thoughts" (ANTs) and dispute them.
 -   **"Reading the Room":** Social metacognition—monitoring not just your own thoughts, but your impact on the thoughts of others.
@@ -82,7 +82,7 @@ After the fact, the mind reviews the performance to update the mental model. *Wh
 -   **[[Second-Order Thinking]]** — Thinking about the consequences of your thinking.
 -   **[[Conscience]]** — The moral application of metacognition.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Examine yourselves as to whether you are in the faith. Test yourselves."* — **2 Corinthians 13:5**
 * *"Let us search out and examine our ways, And turn back to the Lord."* — **Lamentations 3:40**
@@ -91,7 +91,7 @@ After the fact, the mind reviews the performance to update the mental model. *Wh
 **Discernment:**
 The Bible commands Metacognition. It assumes you are prone to drift and self-deception ("The heart is deceitful above all things"). Therefore, you must establish a "Watcher" (Take Heed). Without this, you are a "Double-Minded man, unstable in all his ways" (James 1:8).
 
-## Sources / lineage
+## Sources and lineage
 -   **Scientific Origin:** *John Flavell (1979)* — *Psychologist who coined the term to explain how children learn to learn.*
 -   **Popular Science:** *[Thinking, Fast and Slow (Daniel Kahneman)](https://stenzelclinical.com/wp-content/uploads/2021/12/Kahneman-Thinking-Fast-Slow.pdf)* — *System 1 is non-metacognitive; System 2 is metacognitive.*
 -   **Spiritual Classic:** *[The Spiritual Exercises (St. Ignatius)](https://www.documentacatholicaomnia.eu/03d/1491-1556,_Ignatius_Loyola,_Spiritual_Exercises,_EN.pdf)* — *A manual for developing spiritual metacognition.*

@@ -5,7 +5,7 @@ domain:
   - Theology
   - Psychology
   - Architecture
-status: seed
+status: budding
 aliases:
   - The Threshold
   - Betwixt and Between
@@ -31,8 +31,7 @@ From the Latin *limen* ("threshold"), it is the quality of ambiguity or disorien
 ![[20250503-2025-05-03-0034-3 3.jpg]]
 <div style="text-align: center; colour: #888; font-size: 0.8em; margin-top: 3px;"> Threshold Study. Original photography by Jordan Sadie Harrell. </div>
 
-
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Jonah in the Whale
 > **The Trait:** *The Gestational Tomb.*
@@ -49,7 +48,7 @@ From the Latin *limen* ("threshold"), it is the quality of ambiguity or disorien
 > **The Analysis:** The day between Good Friday (Death) and Easter Sunday (Resurrection). God is dead in the tomb. The disciples are in hiding. It is the day of absolute uncertainty.
 > **Lesson:** Most of our lives are spent on "Saturday"—waiting for the resurrection that hasn't happened yet.
 
-## Signs / markers
+## Signs and markers
 -   **Disorientation:** A feeling of brain fog or "unreality." The old rules don't apply, but new rules haven't been written.
 -   **Communitas:** Turner noted that people in liminal states (soldiers in boot camp, monks in a monastery) form intense, egalitarian bonds because they have been stripped of their social status.
 -   **Vulnerability:** Without a "role" to protect you, you are hypersensitive.
@@ -70,14 +69,14 @@ From the Latin *limen* ("threshold"), it is the quality of ambiguity or disorien
 -   **[[Via Negativa]]** — The theological "Way of Unknowing," which is a liminal way of thinking.
 -   **[[Kairos]]** — "God's Time" (The Moment), which often breaks into "Chronos" (Clock Time) during liminal experiences.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"By faith Abraham obeyed when he was called to go out to the place which he would receive as an inheritance. And he went out, not knowing where he was going."* — **Hebrews 11:8**
     * *Interpretation:* The call of God is almost always a call *into* liminality—leaving the known (Ur) for the unknown (The Promise).
 * *"Yea, though I walk through the valley of the shadow of death..."* — **Psalm 23:4**
     * *Interpretation:* The "Valley" is the liminal space. You don't build a house there; you walk *through* it.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Anthropological Source:** *[The Ritual Process: Structure and Anti-Structure (Victor Turner)](https://www.amazon.com/Ritual-Process-Structure-Anti-Structure-Foundations/dp/0202011909)* — *The seminal text that defined Liminality for the modern world.*
 -   **Theological Source:** *[The Way of Transition (William Bridges)](https://www.amazon.com/Way-Transition-Embracing-Changes-Life/dp/0738205260)* — *Applies the concept to personal psychology and change.*
 -   **Literary Source:** *[The Magic Mountain (Thomas Mann)](https://www.amazon.com/Magic-Mountain-Thomas-Mann/dp/0679772871)* — *A novel set entirely in a sanitarium (a liminal space) where time and status dissolve.*

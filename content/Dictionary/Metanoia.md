@@ -5,7 +5,7 @@ domain:
   - Epistemology
   - Psychology
   - System Dynamics
-status: seed
+status: budding
 aliases:
   - Repentance
   - Paradigm Shift
@@ -19,8 +19,8 @@ related:
   - "[[Nous]]"
 sources: []
 ---
- 
-## Definition  
+
+## Definition
 From the Greek *meta* ("after" or "beyond") and *nous* ("mind"), literally meaning "a change of mind" or "a shift in mental perspective." Unlike the modern concept of "repentance" (often reduced to emotional regret or shame), **Metanoia** is a radical restructuring of one's worldview and intellectual orientation toward reality.
 
 **Metanoia** is the "Software Update" for the soul. It is the moment you realize your current map of reality does not match the territory.
@@ -28,7 +28,7 @@ From the Greek *meta* ("after" or "beyond") and *nous* ("mind"), literally meani
 * **The System Override:** In a **Closed System**, you solve problems using the same logic that created them. *Metanoia* is the act of stepping *outside* that logic to adopt a new operating system (The Kingdom of God).
 * **The Precursor:** You cannot run the **[[Initialization Sequence for Grace]]** without Metanoia. You have to admit the old system is broken before you will install the new one.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] St. Paul (The Road to Damascus)
 > **The Trait:** *The Total Reformat.*
@@ -59,12 +59,12 @@ The snap. You see it. "I am not the victim; I am the villain." Or, "I am not the
 ### 4. The Walk (The Fruit)
 The behavior changes automatically because the belief has changed. You don't "try" to walk North; you simply stop walking South.
 
-## Signs / markers
+## Signs and markers
 -   **"I was wrong":** The three hardest words for the Ego to say. Metanoia makes them easy because the Ego is no longer being defended.
 -   **Curiosity replacing Defensiveness:** Instead of defending the old behavior, the person is curious about why they did it.
 -   **Sudden Clarity:** The "Fog of War" lifts. The solution seems obvious, whereas before it seemed impossible.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **The "Pivot" (Startups):** When a founder realizes the product isn't working, they don't just work harder; they Pivot. They change the fundamental thesis of the company. That is corporate Metanoia.
 -   **"Red Pilled" (The Matrix):** A secular metaphor for Metanoia. Taking the pill doesn't change the world; it changes your *vision* of the world. You can never go back to the "Steak" (Ignorance).
 -   **Forgiveness:** To forgive someone requires Metanoia regarding justice. You shift from "They owe me" to "God has paid it."

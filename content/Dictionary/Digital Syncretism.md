@@ -5,7 +5,7 @@ domain:
   - Tech Ethics
   - Sociology
   - Media Ecology
-status: seed
+status: budding
 aliases:
   - Algo-Idolatry
   - Algorithmic Divination
@@ -31,7 +31,7 @@ Historically, **syncretism** referred to the blending of conflicting religious b
 * **The Validation Trap:** "Anointing" or spiritual fruitfulness is conflated with "Virality." The hidden logic is that if God were truly in it, the algorithm would boost it. Conversely, low engagement is interpreted as a spiritual "closed door" or lack of favor.
 * **The Liturgical Shift:** The smartphone replaces the prayer book. The "Morning Scroll" becomes the primary act of centering the self, shaping the user's emotional and spiritual posture before they engage with scripture or prayer.
 
-## Signs / markers
+## Signs and markers
 
 - **The Morning Scroll:** The reflex to check notifications for validation immediately upon waking, effectively prioritizing the digital "voice" over the spiritual or internal voice.
     
@@ -40,7 +40,7 @@ Historically, **syncretism** referred to the blending of conflicting religious b
 - **Truth Relativism:** The willingness to adjust theological or moral stances to align with what is currently trending or acceptable within the digital tribe, sacrificing permanence for relevance.
     
 
-## Examples 
+## Examples
 
 - **"Manifesting" Trends:** The rebranding of prayer as a "hack" or "technology" to trick the universe/algorithm into delivering material desires, stripping the practice of submission to a higher will.
     
@@ -75,7 +75,7 @@ graph TD
 
 _(Note: The diagram illustrates the "Syncretic Error," where mathematical outputs from the Algorithm are conflated with and mistaken for spiritual discernment)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Modern Pagan (The Manifestor)
 > 
@@ -118,7 +118,7 @@ _(Note: The diagram illustrates the "Syncretic Error," where mathematical output
     
 - **Related-but-not-the-same:** **[[Techno-Animism]]** (The belief that technology itself possesses a soul or spirit; Syncretism is blending _user_ spirituality _with_ the tech).
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -129,7 +129,7 @@ Discernment:
 
 The biblical narrative warns strictly against a "both/and" lifestyle (syncretism). The Israelites were condemned not always for abandoning Yahweh entirely, but for worshipping Him alongside the idols of the culture. In the digital age, the warning applies to claiming to follow Truth while letting an engagement algorithm dictate values, self-worth, and anxiety levels. The algorithm is designed for addiction (bondage); the Spirit is designed for freedom.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Sociological Foundation:** _[Technopoly: The Surrender of Culture to Technology (Neil Postman)](https://interesi.wordpress.com/wp-content/uploads/2017/10/technopoly.pdf)_ — _Argues that technology becomes the new religion, demanding total devotion and shaping the definition of truth._
     

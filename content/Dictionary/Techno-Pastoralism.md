@@ -5,7 +5,7 @@ domain:
   - Future of Work
   - Lifestyle Design
   - Urban Planning
-status: seed
+status: budding
 aliases:
   - Neo-Agrarianism
   - High-Tech/High-Touch
@@ -27,7 +27,7 @@ Classic Pastoralism (as celebrated by Virgil) offers beauty but lacks global inf
 * **The Anti-City:** It critiques the modern city ("The Pod") not as a center of culture, but as a "human feedlot"—a place of noise, processed food, and disconnection from biological rhythms.
 * **The Synthesis:** It is not Luddism (smashing the machine). It is using the machine to maintain intellectual dominance while returning the body to its natural habitat (sunlight, soil, community).
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Benedictine Monk
 > **The Trait:** *Ora et Labora (Pray and Work)*
@@ -41,7 +41,7 @@ Classic Pastoralism (as celebrated by Virgil) offers beauty but lacks global inf
 > **The Trait:** *Reality Hunger*
 > **The Analysis:** Modern tech elites buying large ranches or farms are often driven by a subconscious reaction to the "weightlessness" of digital work. The screen creates a hunger for "The Real"—for things that fight back (weather, livestock, crops). Physical labor becomes the necessary counterbalance to abstract labor.
 
-## Signs & Markers
+## Signs and markers
 * **The "Starlink & Chickens" Aesthetic:** The visual juxtaposition of cutting-edge connectivity hardware (Starlink) mounted on rustic, agricultural structures.
 * **Bio-Regionalism:** A lifestyle where one's information diet is global (Twitter/X, Research), but one's nutritional diet is hyper-local (neighbors' eggs, local seasonal meat).
 * **The "Zoom Mullet":** Business professional on the screen (blazer/shirt); barefoot and grounded on the floor.
@@ -56,7 +56,7 @@ Classic Pastoralism (as celebrated by Virgil) offers beauty but lacks global inf
 * **Opposite: [[Primitivism]]** — The rejection of technology entirely (e.g., the Amish or Kaczynski). Techno-Pastoralism embraces the laptop but rejects the office.
 * **Nuance: [[Digital Nomadism]]** — Nomadism emphasizes *movement* and lack of attachment. Techno-Pastoralism emphasizes *place*, roots, and stewardship of a specific piece of land.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"Then the LORD God took the man and put him in the garden of Eden to tend and keep it."* — **Genesis 2:15**
 
@@ -64,7 +64,7 @@ Classic Pastoralism (as celebrated by Virgil) offers beauty but lacks global inf
 * **Garden vs. City:** In Scripture, the Garden is the place of encounter and provision. The City (Babel, Sodom) is often depicted as the seat of rebellion, confusion, and human arrogance.
 * **The Mandate:** Techno-Pastoralism aligns with the Creation Mandate (Dominion). It uses human ingenuity (tools/tech) to *cultivate* the garden, rather than using tools to *pave over* it. It recognizes that man was made for the soil ("Adam" from "Adamah" - earth).
 
-## Sources & Lineage
+## Sources and lineage
 * **Philosophical Foundation:** *[The Unsettling of America (Wendell Berry) - PDF Excerpt](https://kyl.neocities.org/books/[SOC%20BER]%20the%20unsettling%20of%20america.pdf)* — Berry argues that culture is inseparable from agriculture, and that the industrial separation of the two destroys both.
 * **Classical Root:** *[The Eclogues (Virgil) - PDF](https://archive.org/download/ecloguesofvirgil00vi/ecloguesofvirgil00vi.pdf)* — Roman poetry that idealized the rural life (*Otium*) as the space for philosophy and art, away from the corruption of Rome (*Negotium*).
 * **Modern Theory:** *[The Technium (Kevin Kelly) - Blog/PDF](https://kk.org/wp-content/uploads/2010/06/THE-TECHNIUM-AND-THE-7TH-KINGDOM-OF-LIFE-_-Edge.pdf)* — Kelly explores how technology is a natural force that can be guided. Techno-pastoralism is the "guided" version where the Technium serves the Biosphere.

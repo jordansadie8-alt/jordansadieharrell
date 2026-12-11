@@ -35,19 +35,19 @@ priority: high
 - "To interpret is to impoverish, to deplete the world—in order to set up a shadow world of 'meanings.'"
 - "Camp is a certain mode of aestheticism. It is one way of seeing the world as an aesthetic phenomenon. That is, not in terms of beauty, but in terms of the degree of artifice, of stylization."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Sontag frames Interpretation as a **filter** or a **layer of grime** that obscures the artwork. She calls for "transparence"—seeing the thing as it is. This connects to your interest in **"The Cult of Invisibility"**: interpretation acts like a bad UI that hides the machinery of the art.
 - **Psychological Insight:** She diagnoses the modern obsession with "meaning" as a refusal to deal with sensory immediacy. We interpret because we are afraid of the raw power of the image or the text.
 - **Sociology of Taste:** Especially in "Notes on 'Camp'," she maps out how "taste" is a form of intelligence. The Aesthete and the Intellectual are not enemies; they are the same person using different organs.
 
-## Related dictionary terms
+## Related terms
 - [[Hermeneutics]]
 - [[Aestheticism]]
 - [[Formalism]]
 - [[Camp]]
 - [[Sensibility]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 This book is the "Source Code" for the **Critical Observer**. It teaches you how to look at something without immediately trying to "fix" it or "solve" it with a theory.
 
@@ -57,3 +57,4 @@ For the **"Intellectual Theology"** aspect of your brand, this is the necessary 
 - **Archetype:** *The High Priestess of the Mind.* Sontag is the woman who made thinking sexy, dangerous, and essential. She refused to be "nice" or "nurturing" in her writing; she was surgical.
 - **Real World:** *Susan Sontag* (obviously), *Joan Didion* (the cool, detached observer), *Camille Paglia* (the bombastic heir to Sontag's provocation).
 - **Fictional:** *Hedda Gabler* (if she had written essays instead of playing with pistols); *Irene Adler* (the woman who outwits Holmes by being an artist, not just a criminal).
+%%

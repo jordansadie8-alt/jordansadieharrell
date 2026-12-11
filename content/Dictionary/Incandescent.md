@@ -6,7 +6,7 @@ domain:
   - Aesthetics
   - Leadership
   - Theology
-status: seed
+status: budding
 aliases:
   - The Glow
   - White Hot
@@ -21,7 +21,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 From the Latin *incandescere* ("to glow white"), referring to the emission of visible light from a body caused by its high temperature. Theologically, it describes a soul that has become so conductive of **Divine Energy** that the friction of the Spirit passing through the human nature creates a visible, radiant "glow" (Holiness) without consuming the person.
 
 **Incandescence** is the physics of Holiness. It explains how a human being (finite, carbon-based) can bear the weight of God (infinite, fire-based).
@@ -33,7 +33,7 @@ From the Latin *incandescere* ("to glow white"), referring to the emission of vi
 
 ![[67e839ea082c75e2a46a596f7f122a5193ff740657419fd2a354aabfc9b271a2.webp]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Moses (Exodus 34)
 > **The Trait:** *The Residual Glow.*
@@ -63,12 +63,12 @@ God increases the flow of **Divine Energy**. This often feels like intense press
 ### 4. The Light (The Outcome)
 The person stops fighting the current and simply lets it flow. They become a source of warmth and illumination to everyone around them.
 
-## Signs / markers
+## Signs and markers
 -   **Attraction:** People are drawn to the person without knowing why. "Moths to a flame."
 -   **Clarity:** Incandescent people dispel confusion. Just being in the room with them makes problems seem solvable.
 -   **Heat:** They have a "warm" presence, distinct from the "cold" brilliance of pure intellect.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **"The It Factor":** In Hollywood, this is a secular corruption of Incandescence. It is charisma that seems to generate its own light.
 -   **The "Glowing" Bride:** The cultural archetype that a woman in love shines. This is a biological shadow of the spiritual reality—love increases the energetic flow.
 -   **Neon vs. Incandescent:** Neon is gas-based and flashy (advertising). Incandescent is solid-state and steady (home). The "Intellectual Siren" seeks Incandescence, not Neon.
@@ -84,14 +84,14 @@ The person stops fighting the current and simply lets it flow. They become a sou
 -   **[[Uncreated Light]]** — The theological name for the glow.
 -   **[[Halo]]** — The artistic notation for Incandescence.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"You are the light of the world. A city that is set on a hill cannot be hidden."* — **Matthew 5:14**
 * *"Those who are wise shall shine Like the brightness of the firmament..."* — **Daniel 12:3**
 * *"For our God is a consuming fire."* — **Hebrews 12:29**
     * *Translation:* To be united with Him is to catch fire.
 
-## Sources / lineage
+## Sources and lineage
 -   **Patristic Source:** *[The Homilies of St. Macarius](https://www.amazon.com/Pseudo-Macarius-Homilies-Classics-Spirituality/dp/0809133121)* — *Speaks of the "fire of grace" penetrating the heart.*
 -   **Literary Source:** *[The weight of Glory (C.S. Lewis)](https://www.amazon.com/Weight-Glory-C-S-Lewis/dp/0060653205)* — *Speculates that we will one day be "united with the beauty we see," becoming light ourselves.*
 

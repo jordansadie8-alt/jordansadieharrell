@@ -6,7 +6,7 @@ domain:
   - Theology
   - Literature
   - Horror Theory
-status: seed
+status: budding
 aliases:
   - The Abject
   - Border Horror
@@ -22,7 +22,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 A concept introduced by Julia Kristeva to describe the visceral reaction of horror and revulsion to that which threatens the boundaries of the "Self" (e.g., corpses, open wounds, bodily fluids). It is neither "Subject" (Me) nor "Object" (That), but the "Abject" (That which was me, but must be cast off for me to survive).
 
 **Abjection** is the mechanism by which the human subject establishes identity by expelling what is "impure." To say "I am this," I must forcefully say "I am not that."
@@ -49,7 +49,7 @@ A concept introduced by Julia Kristeva to describe the visceral reaction of horr
 
 </div>
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Leper (Biblical/Historical)
 > **The Trait:** *The Living Death.*
@@ -66,12 +66,12 @@ A concept introduced by Julia Kristeva to describe the visceral reaction of horr
 > **The Analysis:** "Out, damned spot!" Lady Macbeth perceives a physical stain of blood that cannot be washed away. The moral guilt (internal) manifests as physical filth (external). She attempts to abject her own guilt through the ritual of washing, but because the abjection is spiritual, the physical ritual fails.
 > **Lesson:** The "Stain" is often an internal reality projected onto the skin.
 
-## Signs / markers
+## Signs and markers
 -   **Nausea:** The physiological refusal of the body to accept something. Gagging is the body saying, "This shall not enter."
 -   **Fascination:** The inability to look away from a car crash or a wound. The Abject is magnetic because it touches the "Real"—the raw truth of existence before civilization sanitized it.
 -   **Hyper-Cleanliness:** An obsessive need to sterilize the environment is often a defense mechanism against the fear of abjection (the fear that chaos will seep in).
 
-## Examples 
+## Examples
 -   **Food Waste:** A pristine apple is an "Object" of desire. A rotting apple, soft and leaking, is "Abject." It is the same matter, but it has lost its form and boundary.
 -   **The "Uncanny Valley" in AI:** When a robot looks 99% human but moves slightly wrong, we feel revulsion. It threatens the border of "Human" vs. "Machine." It is an abject imitation of life.
 -   **Hoarding:** The hoarder lives inside the abject. They refuse to "cast off" waste. The distinction between "Valuable Possession" and "Trash" dissolves, and the subject is eventually consumed by their own refuse.
@@ -87,7 +87,7 @@ A concept introduced by Julia Kristeva to describe the visceral reaction of horr
 -   **[[Taboo]]** — Cultural laws designed to manage the abject (dietary laws, burial rites).
 -   **[[Entropy]]** — The physical force that turns structured systems into abject chaos.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"As a dog returns to his own vomit, So a fool repeats his folly."* — **Proverbs 26:11**
     * *Interpretation:* The image of consuming what was expelled (vomit) is the ultimate picture of degradation. It is the refusal to progress; it is a return to the undifferentiated mess.
@@ -96,7 +96,7 @@ A concept introduced by Julia Kristeva to describe the visceral reaction of horr
 * *"Who will deliver me from this body of death?"* — **Romans 7:24**
     * *The Dualism:* Paul expresses the horror of the spiritual self being trapped in a biological vessel that is subject to decay and "lawlessness."
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[Powers of Horror: An Essay on Abjection (Julia Kristeva)](https://www.thing.net/~rdom/ucsd/Zombies/Powers%20of%20Horror.pdf)* — *The foundational text linking psychoanalysis to the concept of horror.*
 -   **Anthropological Source:** *[Purity and Danger (Mary Douglas)](https://monoskop.org/images/7/7d/Douglas_Mary_Purity_and_Danger_An_Analysis_of_Concepts_of_Pollution_and_Taboo_2001.pdf)* — *Analyzes how societies use "dirt" (matter out of place) to define social order.*
 -   **Philosophical Source:** *[The Accursed Share (Georges Bataille)](https://www.filosofiadeldebito.it/wordpress/wp-content/uploads/2017/05/1988_Bataille-The-Accursed-Share_Essay-on-General-Economy.pdf)* — *Discusses "waste" and "excess" as fundamental to human economics and eroticism.*

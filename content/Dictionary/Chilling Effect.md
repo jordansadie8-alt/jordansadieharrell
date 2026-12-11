@@ -6,7 +6,7 @@ domain:
   - Free Speech Theory
   - Psychology
   - Internet Studies
-status: seed
+status: budding
 aliases:
   - Self-Censorship
   - Soft Censorship
@@ -33,12 +33,12 @@ A legal and sociological term describing a situation where legitimate speech or 
 * **The Mechanism (Risk Assessment):** The human brain engages in a rapid cost-benefit analysis: *Is this comment worth a lawsuit? Is this opinion worth my employment?* When the potential cost is high or the outcome is unpredictable, the speech acts are abandoned.
 * **The Sociological Impact:** Over time, this creates a homogenized public discourse where only consensus-approved ideas are voiced. The "edges" of thought are eroded not by law, but by caution.
 
-## Signs / markers
+## Signs and markers
 * **Algospeak:** The linguistic phenomenon where users adopt code words (e.g., "unalive" instead of "dead", "seggs" instead of "sex") to avoid triggering automated content moderation systems.
 * **The "Disclaimer" Preface:** The increasing prevalence of speakers starting sentences with defensive caveats like "I know this might sound bad, but..." or "I'm not an X, but..."—a posture anticipating attack.
 * **Preference Falsification:** A divergence between private opinion (what is thought) and public opinion (what is said). When this gap widens, society becomes unstable, as the "public consensus" is an illusion.
 
-## Examples (culture / tech / daily life)
+## Examples
 * **Libel Tourism:** The practice of wealthy individuals suing writers in jurisdictions with weak free speech protections (historically the UK). Even if the writer is likely to win, the exorbitant cost of defense chills future reporting on the wealthy.
 * **The Snowden Effect:** Following the 2013 leaks about NSA surveillance, empirical studies showed a statistically significant drop in Google searches for "sensitive" terms (like "terrorism," "socialism," or "nuclear") because users felt they were being watched.
 * **HR & Corporate Slack:** The phenomenon of employees refusing to discuss wages, unionization, or ethics on internal communication platforms because of the awareness that "Admin is watching" (see: **[[Panopticon]]**).
@@ -49,7 +49,7 @@ A legal and sociological term describing a situation where legitimate speech or 
 * **Opposite:** **Provocation:** Speech that is designed specifically to cross lines and elicit a reaction; the provocateur ignores the chill.
 * **Related-but-not-the-same:** **Prior Restraint:** A legal term where the government stops speech *before* it happens (e.g., an injunction or seizing a printing press). The Chilling Effect also stops speech before it happens, but the suppression is self-imposed.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Whistleblower (The Exception)
 > **The Trait:** *High Risk Tolerance.*
@@ -79,7 +79,7 @@ A legal and sociological term describing a situation where legitimate speech or 
 * **Shadowbanning** — A technical method of chilling; the user is allowed to speak, but the platform ensures the speech reaches no audience, removing the incentive to speak.
 * **[[Compliance Psychology]]** — The study of why humans obey vague rules and authority figures.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"The fear of man brings a snare, But whoever trusts in the Lord shall be safe."* — **Proverbs 29:25**
 * *"Do not be afraid of their faces, For I am with you to deliver you,’ says the Lord."* — **Jeremiah 1:8**
@@ -87,7 +87,7 @@ A legal and sociological term describing a situation where legitimate speech or 
 **Discernment:**
 The Bible identifies the Chilling Effect as **"The Fear of Man."** It views self-censorship not merely as political prudence but often as a spiritual failing—placing the fear of social consequence above the obligation to truth. The Prophets are archetypal figures of "Anti-Chill"; they were defined by their refusal to moderate their message despite the "freezing" temperature of their environment (threats from kings, social isolation).
 
-## Sources / lineage
+## Sources and lineage
 * **Legal Origin:** *[Wieman v. Updegraff (1952)](https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2025/03/Wieman-v.-Updegraff.pdf)* — *US Supreme Court case where Justice Felix Frankfurter coined the term regarding loyalty oaths for teachers, stating such oaths have an "unmistakable tendency to chill that free play of the spirit which all teachers ought especially to cultivate and practice."*
 * **Sociological Theory:** *[The Spiral of Silence: Public Opinion - Our Social Skin (Elisabeth Noelle-Neumann)](https://vnecas.wordpress.com/wp-content/uploads/2010/03/spiral_of_silence.pdf)* — *The seminal text on how perceived social pressure forces conformity and silence.*
 * **Modern Critique:** *[So You've Been Publicly Shamed (Jon Ronson)](https://williamwolff.org/wp-content/uploads/2015/08/ronson-2015.pdf)* — *Explores the "Democratization of Justice" (social media mobs) and how it creates a massive chilling effect on ordinary citizens.*

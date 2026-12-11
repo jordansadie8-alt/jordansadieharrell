@@ -27,19 +27,19 @@ priority: medium
 - "Sin is not only stealing or lying... Sin is for one man to walk over the life of another and to remain indifferent."
 - "Trample! It was to be trampled on by men that I was born into this world."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Endō frames the "Fumie" (stepping on the icon) not as a rejection of Christ, but as an *act* of Christ (sacrificing one's pride to save others). This is a **re-framing** of the highest order.
 - **Psychological Insight:** The psychology of **Cognitive Dissonance** in the believer.
 - **Sociology of Persecution:** How a state system systematically dismantles an ideology not by killing, but by inducing shame.
 
-## Related dictionary terms
+## Related terms
 - [[Theodicy]]
 - [[Apostasy]]
 - [[Inculturation]]
 - [[Divine Silence]]
 - [[Kenosis]]
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 Even without a female lead, this is essential for the **"Intellectual Siren"** because it deals with **High-Stakes Theology.** It is for the "Critical Observer" who is not afraid of the dark side of faith. It serves as a counter-point to "triumphant" narratives.
 
@@ -47,3 +47,4 @@ Even without a female lead, this is essential for the **"Intellectual Siren"** b
 - **Archetype:** *The Broken Priest.* The leader who loses his badge but finds his heart.
 - **Real World:** *Graham Greene* (novelist of the whiskey priest).
 - **Fictional:** *Scobie* (The Heart of the Matter) – damned by pity.
+%%

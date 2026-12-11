@@ -5,7 +5,7 @@ domain:
   - Mysticism
   - Psychology
   - Leadership
-status: seed
+status: budding
 aliases:
   - Self-Emptying
   - The Pouring Out
@@ -19,7 +19,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 From the Greek *kenóō* ("to empty"), referring to the act of emptying oneself of ego, will, and self-reliance to become entirely receptive to the Divine Will. It creates a vacuum in the soul that draws in God as the power source.
 
 **Kenosis** is the strategic embrace of limitation. In the "World's" economy, you are useful only when you are full (full of energy, money, answers). In the **Kingdom** economy, you are most useful when you are empty.
@@ -33,12 +33,12 @@ From the Greek *kenóō* ("to empty"), referring to the act of emptying oneself 
 
 ![[2785223-XUXTFJKV-7.jpg]]
 
-## Signs / markers
+## Signs and markers
 -   **Peace in Chaos:** The person isn't frantic to "fix" everything because they know they aren't the Savior.
 -   **Transparency:** They don't hide their weakness or tiredness. They treat their limitations as facts, not sins.
 -   **Fluidity:** They move easily between "leading" and "following," "speaking" and "listening." They don't have to defend a fortress of Ego.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Gideon (Judges 7)
 > **The Trait:** *Strategic Reduction.*
@@ -54,7 +54,7 @@ From the Greek *kenóō* ("to empty"), referring to the act of emptying oneself 
 > **The Trait:** *The Joyful Decrease.*
 > **The Analysis:** "He must increase, but I must decrease." John understood that his job was to be the window, not the view. If the window is too "full" of itself (stained glass), you can't see the sun. He emptied himself of followers and fame to become transparent.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **"Letting Go" of the Outcome:** In a negotiation or a creative project, the moment you stop trying to *force* a result and simply offer your best work, the breakthrough often happens. You emptied the "need for control."
 -   **The "Zero Draft":** Writers often freeze up trying to be perfect. A "Zero Draft" is an act of Kenosis—you write garbage just to empty the mind, trusting that the good stuff will flow in behind it.
 -   **Parenting:** The moment a parent realizes, "I cannot control my child's future," and surrenders them to God. The anxiety vanishes, and they become a better parent because they are operating from Love, not Fear.
@@ -70,12 +70,12 @@ From the Greek *kenóō* ("to empty"), referring to the act of emptying oneself 
 -   **[[Divine Synergy]]** — The result of Kenosis (God working through you).
 -   **[[Poor in Spirit]]** — The beatitude that corresponds to Kenosis.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"But we have this treasure in earthen vessels, that the excellence of the power may be of God and not of us."* — **2 Corinthians 4:7**
     * *Translation:* You are a clay pot (fragile, common, limited). The Treasure (God's power) is inside. If you were a steel vault, people would praise the vault. Because you are clay, they praise the Treasure.
 * *"I can of Myself do nothing... I do not seek My own will but the will of the Father who sent Me."* — **John 5:30**
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Theological Source:** *[Philippians 2:5-11](https://www.biblegateway.com/passage/?search=Philippians+2%3A5-11&version=NKJV)* — *The "Carmen Christi" (Hymn of Christ) describing his self-emptying.*
 -   **Mystical Source:** *[St. John of the Cross](https://www.amazon.com/Dark-Night-Soul-John-Cross/dp/0486426939)* — *Describes the "Dark Night" as a forced Kenosis, where God empties you of spiritual pleasure so you can learn to love Him for Himself.*

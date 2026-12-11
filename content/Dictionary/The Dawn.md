@@ -6,7 +6,7 @@ domain:
   - Theology
   - Jungian Psychology
   - Literature
-status: seed
+status: budding
 aliases:
   - The Unitive State
   - Spiritual Resurrection
@@ -31,7 +31,7 @@ sources: []
 * **The Physics of Light:** St. John of the Cross describes the Dark Night as "blinding light"—God is so bright He appears dark to weak human eyes. The Dawn occurs when the soul's spiritual vision has finally adjusted to the brightness. The light hasn't changed; the *capacity* to receive it has.
 * **Psychological Integration:** Carl Jung defines this as **Individuation**. The Shadow (the rejected parts of self) has been faced during the Night and integrated. The individual is no longer fighting their own nature; they have become a unified force.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Gandalf the White (The Lord of the Rings)
 > **The Trait:** *The Transfigured Return*
@@ -59,7 +59,7 @@ The subject begins to engage with the world again, but the "taste" of things is 
 ### 3. The Deployment (The Mission)
 The energy that was previously consumed by internal conflict (repression, neurosis, doubt) is now released for external action (**Indefatigable Agency**). The subject stops wrestling *with* God and starts working *alongside* God.
 
-## Signs & Markers
+## Signs and markers
 * **Loss of Anxiety:** The defining marker. The desperate need to "fix" reality or "prove" the self is gone.
 * **Simplicity of Speech:** A tendency to speak less, but with greater weight. The need to over-explain or justify oneself disappears because the internal judge has been silenced.
 * **Compassion without Enmeshment:** The ability to be present with others' pain without being destroyed by it, because one knows the way out of the labyrinth.
@@ -74,7 +74,7 @@ The energy that was previously consumed by internal conflict (repression, neuros
 * **Opposite: [[Bitterness]]** — Emerging from suffering with a grudge or a victim complex. The Dawn emerges with **Gratitude**.
 * **Nuance: [[Manic Episode]]** — A burst of high energy and "happiness" that is unstable. The Dawn is defined by **Stability** and **Peace**, not necessarily high emotion.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"His anger is but for a moment, His favor is for life; Weeping may endure for a night, But joy comes in the morning."* — **Psalm 30:5**
 * *"The path of the just is like the shining sun, That shines ever brighter unto the perfect day."* — **Proverbs 4:18**
@@ -83,7 +83,7 @@ The energy that was previously consumed by internal conflict (repression, neuros
 **Theological Synthesis:**
 The Bible promises a morning, but it is a *different* day than the one that ended. The "Joy" of the morning is not giddy; it is the joy of **Victory**. The believer is made a "pillar"—immovable, structural, and supporting the weight of the temple. They "go out no more" because they have become the Temple itself.
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Mystical Source:** *[The Living Flame of Love (St. John of the Cross) - PDF](https://www.stjosephsbrackenridge.com/uploads/3/7/8/4/37843139/living_flame_of_love_by_st_john_of_the_cross.pdf)* — Describes the state of the soul after the Night, burning with a gentle, non-consuming fire.
 * **Psychological Framework:** *[Memories, Dreams, Reflections (Carl Jung) - PDF Excerpt](https://antilogicalism.com/wp-content/uploads/2017/07/memories-dreams-reflections.pdf)* — Jung’s account of his own confrontation with the unconscious and his subsequent integration/individuation.
 * **Literary Parallel:** *[The Divine Comedy: Paradiso (Dante) - PDF](https://pinkmonkey.com/dl/library1/book0627.pdf)* — The depiction of the unified will moving "like a wheel whose motion nothing jars."

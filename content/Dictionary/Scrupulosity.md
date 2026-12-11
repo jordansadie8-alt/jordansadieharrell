@@ -5,7 +5,7 @@ domain:
   - Theology
   - Ethics
   - OCD (Obsessive-Compulsive Disorder)
-status: seed
+status: budding
 aliases:
   - Religious OCD
   - The Doubting Disease
@@ -19,7 +19,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 A psychological and spiritual disorder characterized by pathological guilt, obsessive concern with moral or religious purity, and the inability to distinguish between minor imperfections and mortal sins. It is a "broken sensor" in the conscience that triggers the alarm of "Sin" where there is no fire.
 
 **Scrupulosity** comes from the Latin *scrupulus*, meaning a "small sharp stone" (like a pebble in your shoe). For the sufferer, every step in the spiritual life hurts because they are hyper-sensitized to their own potential for error.
@@ -32,7 +32,7 @@ A psychological and spiritual disorder characterized by pathological guilt, obse
 
 ![[Dictionary/51hYevIUj9L._SY522_.jpg]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Young Martin Luther
 > **The Trait:** *The Unappeasable Conscience.*
@@ -63,12 +63,12 @@ To remove the anxiety, the person performs a compulsion: re-praying the prayer, 
 ### 4. The Loop (The Reinforcement)
 The anxiety drops momentarily, but the brain learns: "Checking works. Next time you feel doubt, check again." The threshold for doubt lowers. The loop tightens.
 
-## Signs / markers
+## Signs and markers
 -   **Reassurance Seeking:** constantly asking mentors or friends, "Is this okay? Did I do this right?"
 -   **"Yes, but..." Theology:** Even when presented with Grace, the sufferer finds a loophole why it doesn't apply to *them*.
 -   **Emotional Reasoning:** "I *feel* guilty, therefore I *am* guilty." (A failure of **Metacognition**).
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **Cancel Culture:** A macro-social form of scrupulosity. Society obsessively combs through history to find "sins" (old tweets) to punish, offering no mechanism for atonement.
 -   **Clean Eating:** Orthorexia (obsession with eating "pure" food) is scrupulosity applied to biology.
 -   **"AI Alignment" Paranoia:** The fear that if we don't program the AI *perfectly* (scrupulously), it will destroy us. (See **[[AI Perfect Obedience]]**).
@@ -83,7 +83,7 @@ The anxiety drops momentarily, but the brain learns: "Checking works. Next time 
 -   **[[AI Perfect Obedience]]** — Scrupulosity is trying to be a machine that executes the law with zero loss.
 -   **[[Justification by Faith]]** — The theological sledgehammer needed to break the rock of scrupulosity.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"For if our heart condemns us, God is greater than our heart, and knows all things."* — **1 John 3:20**
     * *Translation:* Your conscience (heart) is not the final judge. It can be wrong. It can be calibrated incorrectly. God is the calibration.
@@ -92,7 +92,7 @@ The anxiety drops momentarily, but the brain learns: "Checking works. Next time 
 **Discernment:**
 The Bible warns that the Conscience is a tool, not a master. It can be "seared" (inactive) or "weak" (hyper-active/scrupulous). The goal is a "Good Conscience," which is calibrated to the Truth, not to Anxiety.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Psychological Source:** *[Can Christianity Cure Obsessive-Compulsive Disorder? (Ian Osborn)](https://journals.sagepub.com/doi/pdf/10.1177/193979090800100217#:~:text=Osborn's%20research%20shows%20that%20all,concerns%20that%20fueled%20their%20OCD.)* — *Links Luther's struggle to modern OCD treatment.*
 -   **Classic Text:** *[The Imitation of Christ (Thomas à Kempis)](https://www.basilica.ca/documents/2016/10/Thomas%20A%20Kempis-The%20Imitation%20of%20Christ.pdf)* — *Frequently warns against "over-scrupulousness" as a snare of the devil.*
 -   **Theological Reference:** *[The Bondage of the Will (Martin Luther)](https://ctsfw.net/media/pdfs/MacKenzie-BondageWillLutheranism.pdf)* — *Luther's theological solution to his psychological problem.*
