@@ -1,6 +1,6 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
-import { assets } from "./garden/assets"
+import { assets, firstImage } from "./garden/assets"
 import { pathToRoot } from "../util/path"
 
 // Shows a book/film/article's details and, when it has a PDF, an embedded reader with download.
@@ -59,9 +59,14 @@ const SourceCard: QuartzComponent = ({ fileData, displayClass, ctx }: QuartzComp
     ["Author", asList(fm.author)],
     ["Year", asList(fm.year)],
     ["Format", asList(fm.format)],
+    ["Director", asList(fm.director)],
+    ["Field", asList(fm.domain)],
+    ["Also called", asList(fm.aliases).slice(0, 3)],
     ["Growth", asList(fm.status)],
   ]
   const shown = facts.filter(([, v]) => v.length > 0)
+  const leadRaw = firstImage(ctx.argv.directory, fileData.filePath, fm)
+  const lead = leadRaw && !/^https?:/.test(leadRaw) ? leadRaw : undefined
   const isResource = fm.type === "resource"
   const mode: "single" | "spread" =
     fm.reader === "spread" || fm.reader === "single" ? (fm.reader as any) : "single"
@@ -85,15 +90,19 @@ const SourceCard: QuartzComponent = ({ fileData, displayClass, ctx }: QuartzComp
           reproduce, or train on it without written permission.
         </aside>
       )}
-      {isResource && shown.length > 0 && (
-        <dl class="source-facts">
-          {shown.map(([k, v]) => (
-            <div>
-              <dt>{k}</dt>
-              <dd>{v.join(", ")}</dd>
-            </div>
-          ))}
-        </dl>
+      {(isResource || fm.type === "term") && shown.length > 0 && (
+        <aside class="infobox">
+          {lead && <img src={`${pathToRoot(fileData.slug!)}/${lead}`} alt="" />}
+          <p class="infobox-title">{title}</p>
+          <dl>
+            {shown.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd>{v.join(", ")}</dd>
+              </div>
+            ))}
+          </dl>
+        </aside>
       )}
       {scans.length > 0 && (
         <div class="scans">

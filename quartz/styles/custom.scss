@@ -947,3 +947,73 @@ body[data-slug="Map"] .center .graph > h3 {
     cursor: pointer;
   }
 }
+
+// ---------- Wikipedia-style infobox ----------
+.infobox {
+  float: right;
+  width: 260px;
+  margin: 0.4rem 0 1.2rem 1.8rem;
+  border: 1px solid #111;
+  background: #fff;
+  font-size: 0.8rem;
+  position: relative;
+  z-index: 1;
+  & img {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    filter: grayscale(1);
+    border-bottom: 1px solid #111;
+  }
+  & .infobox-title {
+    margin: 0;
+    padding: 0.6rem 0.8rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #111;
+  }
+  & dl {
+    margin: 0;
+    padding: 0.3rem 0.8rem 0.6rem;
+  }
+  & dl > div {
+    display: grid;
+    grid-template-columns: 82px 1fr;
+    gap: 0.5rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--soft);
+  }
+  & dt {
+    color: var(--mute);
+    text-transform: uppercase;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    padding-top: 0.1rem;
+  }
+  & dd {
+    margin: 0;
+  }
+  @media (max-width: 800px) {
+    float: none;
+    width: auto;
+    margin: 1rem 0;
+  }
+}
+.page-header .source-card-wrap {
+  max-width: none;
+}
+
+// ---------- hover previews as soft Apple-style cards ----------
+.popover > .popover-inner {
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  font-size: 0.85rem;
+  & img {
+    filter: grayscale(1);
+  }
+}
