@@ -2,6 +2,7 @@
 type: page
 domain: Home
 status: live
+draft: true
 ---
 
 # JORDAN SADIE HARRELL

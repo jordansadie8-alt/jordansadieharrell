@@ -31,10 +31,6 @@ priority: medium
 - **The Rejection of "Charm":** Waugh brutally dissects "charm" (embodied by Anthony Blanche and initially Sebastian). He argues that charm is a social mask that rots if it masks a lack of spiritual substance.
 - **The Aristocracy of Grace:** Waugh parallels the decline of the English aristocracy (Brideshead Castle) with the persistence of the Church. The house may fall, but the flame in the chapel remains lit.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Biblical Parallels
@@ -54,19 +50,19 @@ priority: medium
 - **Evelyn Waugh (The Satirist Converted):** Waugh was a brilliant satirist of the "Bright Young Things" (1920s socialites). *Brideshead* was his war-time novel. Written while he was a soldier in WWII, facing death and the collapse of Western civilization, he abandoned satire for a "rich, baroque" style to preserve the memory of a dying world.
 - **The Existential Stake:** The book asks: *What is the point of suffering?* In a secular worldview, the tragedy of the Flyte family (alcoholism, broken marriages, death) is meaningless waste. In the Catholic worldview (Teleology), it is the precise machinery required to save them. Sebastian *needs* to be a holy drunk to find God; Julia *needs* to lose Charles to find God.
 
-## Notes / takeaways
+## Notes and takeaways
 - **The "Avalanche":** Julia's monologue on sin is the turning point of the book. She realizes that sin is not just "naughty"; it is a "mummy" (a dead thing) that wraps her up and separates her from the living.
 - **The "Small Red Flame":** The book ends with Charles Ryder, now a solitary, homeless soldier, entering the chapel at Brideshead. The house is wrecked by the army, but the "small red flame" (the sanctuary lamp) is still burning. This is Waugh's answer to modernity: The Empire falls, the Aristocracy fades, but the Real Presence remains.
 - **Sebastian's Holiness:** Sebastian is a "Holy Fool." He fails at life but succeeds at sanctity. He ends up as a porter in a monastery in Tunisia. He is a "failure" by every worldly metric (Closed System), but a "saint" by the metric of suffering accepted (Divine Synergy).
 
-## Related dictionary terms
+## Related terms
 - **[[Prevenient Grace]]** — The grace that comes *before* we even look for God (Charles finding the family).
 - **[[Felix Culpa]]** — "Happy Fault." The idea that sin (Julia's affair, Sebastian's drinking) can be the occasion for a greater redemption.
 - **[[The Hound of Heaven]]** — The poem by Francis Thompson that themes the book (God pursuing the soul).
 - **[[Sacramental worldview]]** — Seeing physical things (wine, architecture) as vehicles of grace.
 - **[[Memento Mori]]** — The skull beneath the skin; the omnipresence of death in the novel (Lord Marchmain's deathbed).
 
-### Character Archetypes
+### Character archetypes
 - **Charles Ryder (The Observer):** The agnostic who thinks he is watching a tragedy, only to realize he is participating in a miracle. He represents the **Intellect** trying to understand **Mystery**.
 - **Sebastian Flyte (The Holy Failure):** The figure of **Charism** without **Discipline**. He carries the cross of addiction. He teaches us that you can be "good" without being "virtuous."
 - **Julia Flyte (The Modern Magdalene):** The woman torn between **Eros** (Charles) and **God**. Her "No" to Charles is the ultimate act of **Agency**—she chooses pain over a lie.

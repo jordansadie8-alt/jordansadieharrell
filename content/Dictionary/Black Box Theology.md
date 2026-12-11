@@ -5,7 +5,7 @@ domain:
   - AI Ethics
   - Epistemology
   - Sociology
-status: seed
+status: budding
 aliases:
   - Divine Mystery vs. Algorithmic Secrecy
   - The Hidden God
@@ -31,7 +31,7 @@ The central argument of **Black Box Theology** is that society is replacing the 
 ## Image
 ![[blackbox2-10a65df4364d4bf19fce709227f6822b.png]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Techno-Pagan (The Superstitious User)
 > **The Trait:** *Ritualistic Appeasement.*
@@ -48,13 +48,13 @@ The central argument of **Black Box Theology** is that society is replacing the 
 > **The Analysis:** A user finds their reach throttled or their account suspended with no explanation. They are subject to a judgment they cannot appeal because they cannot see the law by which they were judged.
 > **Lesson:** Power without transparency results in tyranny.
 
-## Signs / markers
+## Signs and markers
 
 * **Algorithmic Superstition:** The use of folk theories or rituals ("manifesting," specific audio trends) to influence digital outcomes, mimicking pagan appeasement strategies.
 * **The "Oracle" Effect:** The psychological tendency to trust a computer's decision (e.g., credit denial, hiring rejection) as more objective than a human's, simply because the process is hidden.
 * **Resignation:** The fatalistic acceptance of algorithmic decisions ("The algorithm hates me today") as if they were unchangeable acts of nature.
 
-## Examples (culture / tech / daily life)
+## Examples
 
 * **Uber Surge Pricing:** A driver and a rider may sit next to each other, yet the price of the ride is determined by a hidden calculation that neither can fully see or negotiate.
 * **Spotify Shuffle:** Users frequently develop theories that the "Shuffle" feature is sentient or trying to send them a message based on the song order, projecting meaning onto random (or commercially weighted) code.
@@ -72,7 +72,7 @@ The central argument of **Black Box Theology** is that society is replacing the 
 * **[[Explainable AI (XAI)]]** — The ethical movement demanding that AI decisions be retraceable and understandable by humans.
 * **[[Technopoly]]** — (Neil Postman) The surrender of culture to technology.
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -81,7 +81,7 @@ The central argument of **Black Box Theology** is that society is replacing the 
 **Discernment:**
 Theologically, there is a distinction between the *Creator* and the *King* (human authority). God conceals things to be found, fostering a relationship of discovery. Human "kings" (or corporations) are called to "search out" the matter—to bring truth to light. Black Box Theology argues that Big Tech conceals things to exploit, which is an inversion of the divine order. Christians are called to demand transparency from their tools, reserving "blind faith" only for God.
 
-## Sources / lineage
+## Sources and lineage
 
 * **Legal Theory:** *[The Black Box Society (Frank Pasquale)](https://tetrazolelover.at.ua/Frank_Pasquale-The_Black_Box_Society-The_Secret_Al.pdf)* — *The foundational text regarding the secret algorithms that control money, information, and reputation.*
 * **Theological Foundation:** *[Confessions (St. Augustine)](https://ccel.org/ccel/a/augustine/confess/cache/confess.pdf)* — *Explores the nature of Divine Mystery as something that invites the soul inward, contrasting with the opaque confusion of the world.*

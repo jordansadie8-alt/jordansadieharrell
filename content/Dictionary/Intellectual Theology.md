@@ -5,7 +5,7 @@ domain:
 - Philosophy
 - Psychology
 - Epistemology
-status: seed
+status: budding
 aliases:
 - Fides Quaerens Intellectum
 - Rational Faith
@@ -19,7 +19,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 The disciplined engagement of the mind with divine revelation, viewing the intellect not as an enemy to spirituality but as the necessary tool for perceiving the "architecture" of God. It is the refusal to bifurcate Faith and Reason, operating on the premise that God is *Logos* (Reason/Word) and therefore can be approached through rigorous thought, structure, and historical inquiry.
 
 **Intellectual Theology** posits that "feeling" is an insufficient interface for the Divine. Emotions fluctuate, but Truth (if it exists) remains constant. Therefore, one must build a "spiritual framework" made of stronger materials than sentiment—materials like logic, history, dogma, and law.
@@ -35,13 +35,13 @@ It treats religion not as a "painkiller" for the masses (as Marx might say) or a
 
 ![[st-jerome-caravaggio.jpg]]
 
-## Signs / markers
+## Signs and markers
 - **Precision of Language:** Rejection of vague "spiritual but not religious" terminology in favor of precise, often technical, theological terms (e.g., "Hypostatic Union" vs. "God is in everything").
 - **Structure over Sentiment:** A preference for Liturgy (which is scripted and objective) over spontaneous prayer (which is subjective and emotional).
 - **Historical Grounding:** An insistence on the physical, historical reality of religious events (the "wood of the cross") rather than treating them as mere metaphors.
 - **Integration of Suffering:** Viewing suffering not as a "failure of manifestation" but as a theological necessity (The Cross).
 
-## Examples  
+## Examples
 - **The "Trad" Revival:** Young intellectuals returning to the Latin Mass or Orthodox liturgies not out of nostalgia, but out of a hunger for a "User Interface" that feels ancient, heavy, and objective.
 - **System Architecture:** Viewing the *Summa Theologica* or *The Rule of St. Benedict* like a complex codebase—a system of rules designed to optimize human output and minimize "bugs" (sin).
 - **The "Detective" Approach:** Reading scripture with a highlighter and a Greek dictionary, rather than just reading for "inspiration."
@@ -56,7 +56,7 @@ It treats religion not as a "painkiller" for the masses (as Marx might say) or a
 - Interiority — The psychological space where this theology is processed.
 - Incarnational Theology — The belief that God entered physical reality (matter matters).
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Come now, and let us reason together, says the Lord."* — **Isaiah 1:18**
 * *"Jesus said to him, ‘You shall love the Lord your God with all your heart, with all your soul, and with all your **mind**.’"* — **Matthew 22:37**

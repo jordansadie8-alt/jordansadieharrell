@@ -6,7 +6,7 @@ domain:
   - Hermeneutics
   - Asceticism
   - Cognitive Psychology
-status: seed
+status: budding
 aliases:
   - Divine Reading
   - Sacred Reading
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 A traditional monastic practice of scriptural reading, meditation, and prayer intended to promote communion with God and to increase the knowledge of God's word. It treats reading not as the acquisition of information, but as a "feasting" on the text, involving four distinct movements: reading (*lectio*), meditation (*meditatio*), prayer (*oratio*), and contemplation (*contemplatio*).
 
 **Lectio Divina** (Divine Reading) is the "Slow Food" movement of the intellect. In an age of **Information Overload**, where we scan text for data points (skimming), Lectio Divina is a counter-cultural act of **Deep Literacy**.
@@ -33,12 +33,12 @@ A traditional monastic practice of scriptural reading, meditation, and prayer in
 
 ![[Lectio_Divina.svg]]
 
-## Signs / markers
+## Signs and markers
 -   **Slowness:** Reading one verse for 20 minutes rather than three chapters in 10 minutes.
 -   **Vocalization:** Often practiced by mumbling the text under the breath (sub-vocalization) to engage the body and the ear, not just the eye.
 -   **Repetition:** Returning to the same phrase ("The Lord is my Shepherd") over and over until it "breaks open."
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **The "Slow Read":** Reading a complex poem or a philosophical text (like *The Brothers Karamazov*) not to finish it, but to let it change you. You might read one paragraph and stare out the window for an hour.
 -   **Art Appreciation:** Standing in front of a single painting in a museum for 30 minutes, moving from looking (lectio) to noticing details (meditatio) to feeling moved (oratio) to simply being present with the art (contemplatio).
 -   **Code Review (Deep):** A programmer looking at a core algorithm not just to find bugs, but to understand the *elegance* and intent of the creator.
@@ -54,7 +54,7 @@ A traditional monastic practice of scriptural reading, meditation, and prayer in
 -   **[[Attention Economy]]** — Lectio is an act of resistance against the commodification of attention.
 -   **[[Deep Work]]** — Cal Newport's secular equivalent of the focus required for Lectio.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"But his delight is in the law of the Lord, And in His law he meditates day and night."* — **Psalm 1:2**
     * *Note:* The Hebrew word for "meditates" (*hagah*) implies a low growling or muttering sound—active engagement, not passive silence.
@@ -71,7 +71,7 @@ This lens warns against **Intellectual Gluttony**; hoarding theological knowledg
     3.  **Oratio (Prayer):** "What do I say to God in response?" (The Savor)
     4.  **Contemplatio (Contemplation):** "Resting in the truth." (The Digestion/Nutrition)
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[The Ladder of Monks (Guigo II)](https://www.umilta.net/ladder.html)* — *The 12th-century Carthusian monk who codified the four stages (Reading, Meditation, Prayer, Contemplation).*
 -   **Classic Text:** *[The Rule of St. Benedict](https://www.gutenberg.org/ebooks/50040)* — *Prescribes sacred reading as a daily necessity for the monk's sanity.*
 -   **Modern Adaptation:** *[Eat This Book (Eugene Peterson)](https://www.amazon.com/Eat-This-Book-Conversation-Spiritual/dp/0802829481)* — *A masterful translation of Lectio Divina into modern Protestant language.*

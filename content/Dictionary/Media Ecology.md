@@ -6,7 +6,7 @@ domain:
   - Philosophy of Technology
   - Theology
   - History
-status: seed
+status: budding
 aliases:
   - The Medium is the Message
   - Technological Environment
@@ -19,8 +19,8 @@ related:
   - "[[Suburban Banality]]"
 sources: []
 ---
- 
-## Definition  
+
+## Definition
 The study of media environments, the idea that technology and communication methods (print, radio, internet) are not just neutral tools but *environments* that shape human perception, social organization, and values. It asserts that "we shape our tools, and thereafter our tools shape us."
 
 **Media Ecology** treats media like a biological ecosystem. Just as introducing a new species into a pond changes the chemical balance of the water, introducing a new medium (e.g., the Smartphone) changes the "chemical balance" of the human soul.
@@ -32,12 +32,12 @@ The study of media environments, the idea that technology and communication meth
 * **The Theological Stake:** If media changes how we think, it changes how we pray. You cannot have a "Vibrant Interior Life" if your "Media Ecology" is designed to fragment attention. The environment must be curated to allow the soul to breathe.
 * **Invisible Environments:** The most powerful media are the ones we don't notice (like the clock or the alphabet). They become the "water" we swim in.
 
-## Signs / markers
+## Signs and markers
 -   **"The Medium Bias":** Recognizing that TV is *biased* toward entertainment (it's hard to do philosophy on TV), and Print is *biased* toward exposition.
 -   **Sensory Shift:** Noticing how a new app changes your physical senses (e.g., "Phantom Vibration Syndrome" or the inability to read long paragraphs).
 -   **Global Village:** The feeling of being "everywhere at once" but nowhere in particular.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **The stained Glass Window:** A medieval medium. It taught the illiterate the Gospel through light and story. It created a "Media Ecology" of wonder and visual narrative.
 -   **The Scroll vs. The Codex (Book):** The scroll required two hands and was hard to navigate. The Codex (book with pages) allowed for flipping, cross-referencing, and solitary study. This shift enabled the rise of complex theology.
 -   **TikTok:** A medium designed for "Hyper-Speed." It trains the brain to reject any content that doesn't deliver a dopamine hit in 3 seconds. It creates an ecology where "Patience" is an evolutionary disadvantage.
@@ -53,7 +53,7 @@ The study of media environments, the idea that technology and communication meth
 -   **[[Amusing Ourselves to Death]]** — Neil Postman's application of Media Ecology to TV.
 -   **[[Epistemic Closure]]** — How media silos create closed loops of truth.
 
-## Sources / lineage
+## Sources and lineage
 -   **The Prophet:** *[Understanding Media (Marshall McLuhan)](https://designopendata.wordpress.com/wp-content/uploads/2014/05/understanding-media-mcluhan.pdf)* — *The Bible of the field.*
 -   **The Critic:** *[Amusing Ourselves to Death (Neil Postman)](https://ia801705.us.archive.org/4/items/Various_PDFs/NeilPostman-AmusingOurselvesToDeath.pdf)* — *Argues that TV turned all public discourse (news, religion, politics) into entertainment.*
 -   **The Historian:** *[The Bias of Communication (Harold Innis)](https://nnty.fun/downloads/books/TAEL/HUMANITIES/POLITICS/SOCIAL%20ENGINEERING/CLASSIC%20WORKS/The%20Bias%20of%20Communication%20-%20University%20of%20Toronto%20Press.%20Harold%20Innis%20%282008%29.pdf)* — *How media builds (and destroys) empires.*

@@ -6,7 +6,7 @@ domain:
   - Liturgy
   - Recovery
   - Psychology
-status: seed
+status: budding
 aliases:
   - The Protocol of Surrender
   - The Handshake
@@ -28,7 +28,7 @@ The specific set of internal conditions, volitional acts, and postures required 
 * **The Protocol:** Grace respects Free Will. It acts like a polite guest (Revelation 3:20: "I stand at the door and knock"). It does not kick the door down. Therefore, the "User" must run a specific script to unlock the door.
 * **The Crash Requirement:** Often, this sequence is only run after a **System Failure** (Crisis/Burnout). When the Ego's "Brute Force" algorithm fails, the soul finally attempts the "Grace" algorithm.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Prodigal Son (Luke 15) 
 > **The Trait:** _The Reboot._ 
@@ -71,7 +71,7 @@ The specific act of calling out. "Lord, help." "Jesus, Son of David, have mercy.
 
 The connection is established. A sense of "Capability" returns; not because the subject is stronger, but because the **[[Divine Energy]]** is now flowing through the circuit.
 
-## Signs / markers
+## Signs and markers
 
 - **The "Exhale":** A physical drop in shoulder tension. The body realizes it doesn't have to hold up the sky anymore.
     
@@ -80,7 +80,7 @@ The connection is established. A sense of "Capability" returns; not because the 
 - **Clarity:** The panic fog lifts, replaced by a simple next step (**The Little Way**).
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **Morning Prayer:** A daily "Cold Boot" for the soul. You initialize the day with God before the world corrupts the RAM.
     
@@ -109,7 +109,7 @@ The connection is established. A sense of "Capability" returns; not because the 
 - **[[Closed System]]** — The state _before_ the sequence.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -122,7 +122,7 @@ The connection is established. A sense of "Capability" returns; not because the 
     - _Translation:_ The system requires Input (Ask/Seek/Knock) to generate Output. It is responsive, not automatic.
         
 
-## Sources / lineage
+## Sources and lineage
 
 - **Liturgical Source:** _[The Book of Common Prayer](https://www.bcponline.org/)_ — _The "Confession of Sin" is the standard initialization sequence for the Anglican/Episcopal tradition._
     

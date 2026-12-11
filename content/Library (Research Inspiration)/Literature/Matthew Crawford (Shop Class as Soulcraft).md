@@ -36,19 +36,19 @@ priority: medium
 - "The satisfactions of manifesting oneself concretely in the world through manual competence have been known to make a man quiet and easy."
 - "In the last twenty years or so, a new vision of the good life has been sold to us... in which we are liberated from the drudgery of making things."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Crawford frames "Freedom" differently than the modern liberal view. Modernity says freedom is *freedom from necessity* (not having to fix your toilet). Crawford says freedom is *mastery over necessity* (knowing *how* to fix your toilet).
 - **Psychological Insight:** He links the rise of "vague" mental health issues (anxiety/depression) to the loss of concrete work. When we cannot see the fruit of our labor, we lose our sense of self-efficacy.
 - **The Ethics of Maintenance:** Fixing things is not just a chore; it is a moral stance. It asserts that we are responsible for our environment, rather than just tourists in it.
 
-## Related dictionary terms
+## Related terms
 - **[[Agency]]** — The central capability Crawford is defending.
 - **[[The Cult of Invisibility]]** — The design philosophy he opposes.
 - **[[Technological Determinism]]** — He fights against the idea that we must accept whatever tech is given to us.
 - **[[Praxis]]** — The unity of theory and action.
 - **[[Alienation]]** — Marx’s concept, applied here to office work.
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this makes sense for my brand:**
 This text is the philosophical anchor for the "Strong Woman" who is **Capable**. It moves the brand beyond "aesthetic strength" to "functional strength."
 It aligns perfectly with your critique of **The Cult of Invisibility**. Crawford provides the "Why" behind your rejection of seamless tech.
@@ -57,3 +57,4 @@ It aligns perfectly with your critique of **The Cult of Invisibility**. Crawford
 - **Archetype:** *The Philosopher Mechanic.* The person who thinks deeply because they work with their hands.
 - **Real World:** *Simone Weil* (philosopher who worked in factories to understand the human condition).
 - **Fictional:** *Rosie the Riveter* (but with a PhD); *MacGyver* (ultimate agency via material competence).
+%%

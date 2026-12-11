@@ -5,7 +5,7 @@ domain:
   - Theology
   - Tech Ethics
   - Philosophical Anthropology
-status: seed
+status: budding
 aliases:
   - Redemptive Design
   - Liturgical Tech
@@ -85,7 +85,7 @@ graph TD
 
 _(Note: The diagram contrasts the trajectory of design when the user is viewed as a resource versus a soul)._
 
-## Sources / lineage
+## Sources and lineage
 
 - **Cultural Theology:** _[The Tech-Wise Family (Andy Crouch)](https://static1.squarespace.com/static/5ece64d146406a6fb2b8e143/t/62265a958d8faf0294ef1862/1646680731747/TechWise+Selected+Pages.pdf)_ — _Foundational concepts on how technology shapes the "household" and the need for spatial/temporal limits._
     
@@ -93,7 +93,7 @@ _(Note: The diagram contrasts the trajectory of design when the user is viewed a
     
 - **Design Theory:** _[Calm Technology (Amber Case)](https://www.calmtech.com/thesis/16256040-Cell-Phones-and-their-Technosocial-Sites-of-Engagement-Amber-Case-Thesis.pdf)_ — _Principles for designing tech that respects human attention._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Slot Machine (The Anti-Pattern) **The Trait:** _Variable Rewards._ 
 > **The Analysis:** The slot machine is the perfect example of "Unholy HCI." It is designed to induce a trance state (the "Machine Zone") by exploiting the brain's uncertainty about rewards. It isolates the user from their environment and drains their resources. Many social media feeds mimic this mechanics (pull-to-refresh). **Lesson:** Engagement at the cost of volition is exploitation.
@@ -114,7 +114,6 @@ _(Note: The diagram contrasts the trajectory of design when the user is viewed a
     
 4. **The Release (The Restoration):** The user puts the device away and returns to the physical world, their attention span intact rather than fragmented.
 
-
 ## Related terms
 
 - **[[Teleological Interface]]** — Interfaces designed with a specific "end" (telos) of human flourishing in mind.
@@ -131,7 +130,7 @@ _(Note: The diagram contrasts the trajectory of design when the user is viewed a
     
 - **Related-but-not-the-same:** **[[Digital Minimalism]]:** A user lifestyle choice; Holy HCI is the _designer's_ choice to build products that support that lifestyle.
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 

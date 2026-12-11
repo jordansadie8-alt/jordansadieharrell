@@ -5,7 +5,7 @@ domain:
   - Sociology
   - Tech Ethics
   - Cybernetics
-status: seed
+status: budding
 aliases:
   - Machine Governance
   - The Invisible Hand of Tech
@@ -30,7 +30,7 @@ In Christian theology, Providence is God working all things together for the goo
 * **The Inversion:** Unlike Divine Providence, which is infinite but personal, Algorithmic Providence is finite but impersonal. It does not care about the subject; it cares only about the *data exhaust* the subject produces.
 * **The Teleology:** The "destiny" it computes is not spiritual salvation, but **Retention**. It guides users not toward what is true, but toward what is most likely to keep them scrolling.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Gig Worker (The Uber Driver)
 > **The Trait:** *The Managed Subject.*
@@ -54,12 +54,12 @@ In Christian theology, Providence is God working all things together for the goo
 3.  **The Opacity (The Silence):** The algorithm shifts. Engagement drops, loans are denied, or posts are hidden ("Shadowbanning"). The user does not know why. There is no appeal process, only silence.
 4.  **The Ritual (The Submission):** To regain favor, the user conforms their behavior to the machine's implicit demands. They flatten their personality to become "legible" to the code.
 
-## Signs / markers
+## Signs and markers
 * **The "Shadowban" Anxiety:** The pervasive fear that one has displeased the invisible deity and has been cast out of the light without explanation or recourse.
 * **[[Serendipity Engineering]]:** When an app claims it "found" the perfect thing for you, masking the massive data surveillance required to make that prediction.
 * **[[Phantom Agency]]:** The feeling that you are choosing your content, when in reality your menu of choices was pre-selected by a predictive model.
 
-## Examples (culture / tech / daily life)
+## Examples
 * **Spotify Wrapped:** A yearly "liturgy" where the Algorithm reveals your own soul to you ("You listened to sad music 40% of the time"). We trust the machine's definition of us more than our own memory.
 * **Credit Scoring:** A hidden number that determines your future (housing, loans) based on behavior you often don't realize is being tracked.
 * **Youtube "Up Next":** A gentle nudge that, over years, shapes the political and cultural worldview of millions by deciding what video follows the current one.
@@ -74,7 +74,7 @@ In Christian theology, Providence is God working all things together for the goo
 * **[[Legibility]]** — The state of being easily read and categorized by a system.
 * **[[Predictive Policing]]** — Algorithmic Providence applied to law enforcement; punishing people for crimes the code says they *might* commit.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"And we know that all things work together for good to those who love God, to those who are called according to His purpose."* — **Romans 8:28**
 * *"You are of your father the devil, and the desires of your father you want to do."* — **John 8:44**
@@ -82,7 +82,7 @@ In Christian theology, Providence is God working all things together for the goo
 **Discernment:**
 God's providence has a "purpose" (Salvation/Sanctification). The Algorithm's providence has a purpose (Retention/Profit). We must not confuse the "blessings" of the algorithm (virality/success) with the favor of God. One leads to freedom, the other to behavioral modification.
 
-## Sources / lineage
+## Sources and lineage
 * **Foundational Text:** *[The Age of Surveillance Capitalism (Shoshana Zuboff)](https://raggeduniversity.co.uk/wp-content/uploads/2024/08/1_x_Shoshana-Zuboff-The-Age-of-Surveillance-Capitalism_-The-Fight-for-a-Human-Future-at-the-New-Frontier-of-Power-PublicAffairs-Books-2019.pdf)* — *The definitive text on how human experience is translated into behavioral data.*
 * **Legal Theory:** *[The Black Box Society (Frank Pasquale)](https://tetrazolelover.at.ua/Frank_Pasquale-The_Black_Box_Society-The_Secret_Al.pdf)* — *Analysis of how secret algorithms control money and information.*
 * **Theological Contrast:** *[The City of God (St. Augustine)](https://files.romanroadsstatic.com/materials/romans/nicene-christianity/City%20of%20God.pdf)* — *Classical understanding of Divine Providence vs. the City of Man.*

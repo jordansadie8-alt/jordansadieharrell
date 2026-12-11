@@ -5,7 +5,7 @@ domain:
   - Neuroscience
   - UX Strategy
   - Media Ecology
-status: seed
+status: budding
 aliases:
   - Techno-Wisdom
   - Signal Filtering
@@ -52,7 +52,7 @@ graph TD
 
 _(Note: The diagram illustrates the diversion of digital input from the reactive "Limbic Loop" to the reflective "Executive Loop")._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Editor (The Gatekeeper) **The Trait:** _Ruthless Selection._ 
 > **The Analysis:** Before the internet, editors curated what information reached the public eye based on standards of truth and relevance. In the digital age, the "Editor" is no longer a professional role but an internal faculty. The discerning user acts as their own Editor-in-Chief, rejecting 99% of the slush pile to focus on the 1% of value. **Lesson:** Without an internal editor, the mind becomes a junk drawer.
@@ -74,7 +74,7 @@ _(Note: The diagram illustrates the diversion of digital input from the reactive
 4. **The Decision (The Agency):** Based on the interrogation, the user either engages deeply (if valuable) or dismisses entirely (if noise). The algorithm's loop is broken.
     
 
-## Signs / markers
+## Signs and markers
 
 - **The "Pause" Protocol:** A deliberate habit of waiting (often 24 hours) before forming an opinion or sharing a "trending" topic.
     
@@ -83,7 +83,7 @@ _(Note: The diagram illustrates the diversion of digital input from the reactive
 - **Curated Friction:** The intentional addition of obstacles to app access (e.g., removing FaceID, hiding icons in folders, using complex passwords) to prevent mindless, muscle-memory scrolling.
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **"Dumb" Phone Mode:** Configuring a smartphone to act as a tool rather than an entertainment center (e.g., enabling grayscale, disabling all non-human notifications).
     
@@ -110,7 +110,7 @@ _(Note: The diagram illustrates the diversion of digital input from the reactive
 - **[[Trustworthy UX]]** — User experience design that encourages discernment rather than impulse.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -121,7 +121,7 @@ _(Note: The diagram illustrates the diversion of digital input from the reactive
 
 **Discernment:** The "world" (or _aion_, age) is structured by systems—today, algorithmic ones; designed to conform the human mind to patterns of consumption, anxiety, and comparison. "Renewing the mind" requires actively breaking that pattern to determine what is actually good (God's will) versus what is merely "engaging" (The Algorithm's will).
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Source:** _[Digital Minimalism (Cal Newport)](https://ia601802.us.archive.org/22/items/digital-minimalism-by-cal-newport/Digital%20Minimalism%20by%20Cal%20Newport%20.pdf)_ — _Provides the structural framework for high-agency technology use._
     

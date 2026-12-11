@@ -6,7 +6,7 @@ domain:
   - History
   - Sociology
   - Media Studies
-status: seed
+status: budding
 aliases:
   - Lives of the Saints
   - Sacred Biography
@@ -32,12 +32,12 @@ Hagiography is the enemy of **Interiority**. Hagiography presents a smooth, impe
 ## Note
 -   **Tech Connection:** "User Experience" (UX) design is often a form of hagiography; it smoothes out the friction of reality to create a "perfect" flow. Real life has friction.
 
-## Signs / markers
+## Signs and markers
 -   **The "Smooth" Narrative:** A life story with no jagged edges, no catastrophic failures that aren't immediately redeemed.
 -   **Projection of Archetype:** The subject ceases to be a human and becomes a symbol (e.g., "The Genius," "The Mother," "The Martyr").
 -   **Suppression of Shadow:** The systematic omission of the subject's bad habits, cruelty, or doubts.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **The "Founder Myth":** Silicon Valley biographies (e.g., early Steve Jobs lore) that paint the founder as a solitary genius, omitting the collaborators, the luck, and the ruthless business tactics.
 -   **Social Media Profiles:** The modern individual practices micro-hagiography daily—curating a feed that suggests a life of constant aesthetic peak experiences.
 -   **Angélique in *The Dream*:** In Zola's novel, Angélique tries to live inside a Hagiography (*The Golden Legend*). It kills her because biological reality cannot sustain the perfection of the hagiographic ideal.
@@ -57,7 +57,7 @@ Hagiography is the enemy of **Interiority**. Hagiography presents a smooth, impe
 -   **Propaganda** — Hagiography is the propaganda of the soul.
 -   **[[Persona]]** — The mask constructed by hagiography.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Elijah was a man with a nature like ours, and he prayed earnestly that it would not rain..."* — **James 5:17**
 * *(The Bible generally rejects hagiography. It shows Noah drunk, David committing adultery, Peter denying Christ, and Paul persecuting the church.)*
@@ -65,7 +65,7 @@ Hagiography is the enemy of **Interiority**. Hagiography presents a smooth, impe
 **Discernment:**
 The Bible uses **Realism**, not Hagiography. It argues that God works through *broken* vessels, not perfect ones. Hagiography suggests that you must be perfect to be used by God (which leads to despair/impostor syndrome). The Biblical lens suggests that your flaws are the very stage upon which Grace acts.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[The Golden Legend (Jacobus de Voragine)](https://sourcebooks.fordham.edu/basis/goldenlegend/)* — *The medieval collection that Angélique reads in Zola's The Dream.*
 -   **Critical Theory:** *[Lives of the Saints (Alban Butler)](https://www.bartleby.com/210/)* — *The standard reference, though often sanitized.*
 -   **Literary Contrast:** **Helena (Evelyn Waugh):** *Waugh explicitly writes an "anti-hagiography." Helena is not a misty saint; she is a brusque, practical woman who hates "spiritual nonsense."*

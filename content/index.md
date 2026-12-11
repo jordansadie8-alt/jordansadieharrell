@@ -1,67 +1,46 @@
 ---
+title: Home
 type: page
 domain: Home
-status: live
+status: evergreen
 ---
 
-# JORDAN SADIE HARRELL
+<div class="hero">
 
-### Research. Theology. Interface.
-*Status: Online / Brooklyn, NY*
+# Jordan Sadie Harrell
 
----
+<p class="lede">A living garden of the books, films, images, and ideas that formed me, and the theories I am growing from them. Nothing here is filed by date. Everything is linked to everything else, so wander.</p>
 
-### The Mission
-This site operates as a digital garden and research laboratory exploring the friction between ancient human teleology and modern algorithmic systems.
+<div class="pills"><a href="./Map">Open the map</a><a href="./Theories">Theories</a><a href="./Library">Library</a><a href="./Dictionary">Dictionary</a><a href="./Artifacts">Artifacts</a><a href="./Writing">Writing</a><a href="./Contact">Contact</a></div>
 
-I am mapping the transition from the **Industrial Stream** of the internet (ephemeral, extractive) to an **Edenic** information architecture (spatial, formative). My goal is to design systems that preserve human agency, spiritual formation, and biological time.
+</div>
 
-**Current Research Vectors:**
-* *[[Holy HCI]]* — Interface design for the soul.
-* *[[Digital Discernment]]* — Cognitive filtering in an age of noise.
-* *[[Techno-Pastoralism]]* — Returning to organic rhythms in digital spaces.
+## What grows here
 
----
+This garden explores the friction between ancient human teleology and modern algorithmic systems. I am mapping the move from the **Industrial Stream** of the internet (ephemeral, extractive) toward an **Edenic** information architecture (spatial, formative): systems that protect human agency, spiritual formation, and biological time.
 
-> [!abstract] Strategic Inquiries
-> **Status:** Open for Collaboration.
-> 
-> I am currently accepting inquiries regarding:
-> * **Full-Length Manuscripts:** Access to the *Teleological Interface* papers.
-> * **Research & Speaking:** Keynotes on AI Ethics, Theology of Tech, and Digital Dualism.
-> * **Consultancy:** Design ethics and "Seamful Design" implementation for startups.
-> 
-> [[Contact|Click here to open the Transmission Terminal →]]
+Current lines of inquiry:
 
----
+- [[Holy HCI]]: interface design for the soul.
+- [[Teleological Interface]]: technology built to serve a finite human end, then let you go.
+- [[Digital Discernment]]: filtering noise in an age of algorithmic persuasion.
+- [[Techno-Pastoralism]]: organic rhythms inside digital life.
 
-### Live Transmissions
-*Dispatches from the intersection of faith, design, and neuroscience.*
+## Start somewhere
 
-#### 01. The Newsletter (Substack)
-<iframe src="https://jordansadie.substack.com/embed" width="100%" height="150" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+<div class="blocks">
 
-#### 02. Visual Field Notes (TikTok)
-<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@jordansadieee" data-unique-id="jordansadieee" data-embed-type="creator" style="max-width: 780px; min-width: 288px;" > <section> <a target="_blank" href="https://www.tiktok.com/@jordansadieee?refer=embed">@jordansadieee</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
+- [[Theories]] <em>Original frameworks</em>
+- [[Library]] <em>Books, films, essays that changed me</em>
+- [[Dictionary]] <em>A lexicon of ideas, old and new</em>
+- [[Artifacts]] <em>Visual references, Are.na style</em>
+- [[Writing]] <em>My own essays, protected</em>
+- [[Map]] <em>Every link at once</em>
 
-#### 03. Professional Signal (LinkedIn)
-For professional history and network verification.
-[ **Connect on LinkedIn →** ](https://www.linkedin.com/in/jordan-sadie-harrell/)
+</div>
 
----
+## Dispatches
 
-### The Index
-**01. [[Theories]]**
-Original frameworks on AI ethics, digital dualism, and Seamful Design.
+<iframe src="https://jordansadie.substack.com/embed" width="100%" height="150" style="border:1px solid #ece4ec; border-radius:12px; background:white;" frameborder="0" scrolling="no"></iframe>
 
-**02. [[Artifacts]]**
-Photography, visual experiments, and material studies.
-
-**03. [[Library]]**
-A shadow library of open-access texts (Weil, Postman, Turkle).
-
-**04. [[Contact]]**
-Bio, contact protocols, and consulting inquiries.
-
----
-<center><i>“We are living through a collision of cathedrals and code.”</i></center>
+Visual notes live on [TikTok](https://www.tiktok.com/@jordansadieee), and professional history on [LinkedIn](https://www.linkedin.com/in/jordan-sadie-harrell/).

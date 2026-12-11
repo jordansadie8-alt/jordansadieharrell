@@ -5,7 +5,7 @@ domain:
   - Theology
   - Ethics
   - Philosophy of Technology
-status: seed
+status: budding
 aliases:
   - Purpose-Driven Design
   - End-Goal Architecture
@@ -43,7 +43,7 @@ The concept is derived from the Greek word *telos*, meaning "end," "goal," or "u
 ![[146_2025_2587_Fig2_HTML.png]]
 [Leveraging teleological explanation to support general-purpose AI assessment](https://www.google.com/url?sa=i&url=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs00146-025-02587-1&psig=AOvVaw0GsgyvUsKn5FiM2CwoRvEt&ust=1769299729996000&source=images&cd=vfe&opi=89978449&ved=0CBkQjhxqGAoTCOiJxqHxopIDFQAAAAAdAAAAABDJAw)
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Kindle (Amazon)
 > **The Trait:** *The Single-Purpose Device*
@@ -57,7 +57,7 @@ The concept is derived from the Greek word *telos*, meaning "end," "goal," or "u
 > **The Trait:** *Tool vs. Toy*
 > **The Analysis:** Devices like the Light Phone strip away "exploratory" features (browsers, feeds) to leave only "utility" features (calls, maps, alarms). This forces the device back into the category of "Tool" (used for a purpose) rather than "Environment" (lived inside of).
 
-## Signs & Markers
+## Signs and markers
 * **The "Well Done" State:** The interface clearly signals when a task is finished (e.g., "Inbox Zero," "You're all caught up," or a checkmark animation) and actively stops showing new content.
 * **Intent-Based Onboarding:** The first interaction asks, "What is your goal today?" and customizes the interface to remove extraneous options that do not serve that specific goal.
 * **Friction against Distraction:** The interface makes it *harder* to do things that contradict the user's stated goals (e.g., hiding the "Explore" tab or "Trending News" if the user is in "Creation" mode).
@@ -72,7 +72,7 @@ The concept is derived from the Greek word *telos*, meaning "end," "goal," or "u
 * **Opposite: [[Dark Patterns]]** — UX strategies that trick users into doing things they didn't intend (e.g., hidden unsubscribe buttons).
 * **Nuance: [[Minimalism]]** — Minimalism is an aesthetic style (how it looks); Teleology is a functional philosophy (how it works). A complex airplane cockpit can be teleological if every dial helps the pilot achieve the *telos* of flight.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"I have glorified You on the earth. I have finished the work which You have given Me to do."* — **John 17:4 (NKJV)**
 * *"So when Jesus had received the sour wine, He said, 'It is finished!' And bowing His head, He gave up His spirit."* — **John 19:30**
@@ -81,7 +81,7 @@ The concept is derived from the Greek word *telos*, meaning "end," "goal," or "u
 * **The Theology of Completion:** Jesus' life was defined by a specific, finished work. He knew the destination.
 * **Spiritual Implications:** A God-honoring tool helps the human "finish the work" God gave them. A tool of the enemy keeps the human in a state of perpetual, unfinished busyness (*acedia*). We should build and use software that allows us to eventually close the laptop and say, "It is finished."
 
-## Sources & Lineage
+## Sources and lineage
 * **Philosophical Foundation:** *[Nicomachean Ethics (Aristotle) - PDF](https://www.j-humansciences.com/ojs/index.php/IJHS/article/download/1737/759/5393#:~:text=In%20brief%2C%20Aristotle%20shows%20in,actions%E2%80%9D(Aristotle%2C%20350%20B.C.E.)* — The primary source for the concept of *Teleology* (that all things aim at some good).
 * **Sociological Critique:** *[The Burnout Society (Byung-Chul Han) - PDF Summary](https://cdn.oujdalibrary.com/books/1012/1012-the-burnout-society-(www.tawcer.com).pdf)* — Han argues that digital society creates a "hell of the same" where we are exhausted by excessive positivity and lack of completion/closure.
 * **Design Ethics:** *[Center for Humane Technology Ledger of Harms - PDF](https://assets.pewresearch.org/wp-content/uploads/sites/14/2018/04/14154552/PI_2018.04.17_Future-of-Well-Being_FINAL.pdf)* — Documents the psychological costs of the "Attention Economy" (Ateleological design).

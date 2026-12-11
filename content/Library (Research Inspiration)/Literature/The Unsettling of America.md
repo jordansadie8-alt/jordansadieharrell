@@ -38,20 +38,20 @@ priority: high
 - "If we corrupt agriculture we corrupt culture, for in nature and within certain invariable social necessities we are one body, and what afflicts the hand will afflict the brain."
 - "The care of the earth is our most ancient and most worthy and, after all, our most pleasing responsibility."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Berry reframes "farming" not as an industry, but as a **Culture**. Without the *culture* (songs, traditions, memory, reverence), the *agriculture* destroys the land. This is "Interface Framing"—changing the interface from "Factory" to "Household."
 - **Theology of the Body:** Berry explicitly links the Incarnation to agriculture. He argues that the modern "Gnostic" tendency to despise the body/matter leads directly to soil erosion. If matter doesn't matter, we strip-mine it.
 - **Agency:** He argues that the "Specialist System" is a conspiracy against agency. By delegating food production to agribusiness, health to doctors, and education to schools, the individual becomes helpless and anxious. The "Strong Woman/Man" must reclaim these competencies.
 - **Marriage as Farming:** Berry draws a parallel between marital fidelity and agricultural stewardship. Both require staying put, enduring difficulty, and nurturing a specific, imperfect reality rather than seeking a "perfect" fantasy elsewhere.
 
-## Related dictionary terms
+## Related terms
 - **[[Stewardship]]** — The theological term for the "Nurturer" archetype.
 - **[[Technological Determinism]]** — Berry fights against the idea that "progress" (bigger machines) is inevitable.
 - **[[The Cult of Invisibility]]** — Agribusiness hides the violence of food production; Berry demands we see it.
 - **[[Incarnational Theology]]** — The belief that God is involved in the physical world.
 - **[[Specialization]]** — The disease of the modern mind.
 
-### Analysis & Brand Fit
+%% private: Analysis & Brand Fit
 **Why this fits your brand:**
 Wendell Berry is the ultimate **"Intellectual Theologian of the Concrete."** He rejects abstract spirituality. For your brand, which deals with High Agency and Truth, Berry provides the "ground floor." He argues that you cannot be an intellectual leader if you don't know where your food comes from.
 
@@ -61,3 +61,4 @@ He offers a critique of the **"Vagrant Sovereign"**—the modern person who feel
 - **Archetype:** *The Yeoman Scholar.* The person who reads Homer and plows a field, refusing to separate culture from labor.
 - **Real World:** *Thomas Jefferson* (the agrarian intellectual); *The Amish* (whom Berry praises for limiting technology to preserve community).
 - **Fictional:** *Faramir* (Lord of the Rings) – a warrior who loves the city and the garden more than the battle; *Levin* (Anna Karenina) – the intellectual finding meaning in the harvest.
+%%

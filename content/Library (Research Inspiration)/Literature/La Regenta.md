@@ -30,10 +30,6 @@ priority: medium
 - **The "Digestive" Society:** The novel opens with Vetusta "digesting." The city is portrayed as a biological organism that eats individuality. The aristocracy is bored, and their only entertainment is destroying the reputation of the "Strong Woman" (La Regenta).
 - **The Failure of Sublimation:** Ana tries desperately to sublimate her romantic/sexual energy into mysticism. She wants to be a saint (like St. Teresa), but she lacks the proper guidance and the environmental support. Her energy, having nowhere to go, turns inward into **Nervous Illness**.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Philosophical Parallels
@@ -53,19 +49,19 @@ priority: medium
 - **Leopoldo Alas “Clarín” (The Liberal Moralist):** Clarín was a liberal intellectual who was deeply critical of the Restoration society in Spain. *La Regenta* is often compared to *Madame Bovary*, but it is deeper and darker. While Flaubert mocks Emma, Clarín has a complex sympathy for Ana. He critiques the Church not from atheism, but from a disdain for **Clericalism**—the use of the priesthood for worldly advancement.
 - **The Cathedral vs. The Casino:** The geography of the book defines the conflict. The Cathedral (ruled by Fermín) and the Casino (ruled by Álvaro) are the two poles of power. Ana is trapped between them, finding no "Third Place" (True Home).
 
-## Notes / takeaways
+## Notes and takeaways
 - **The Weaponized Confessional:** The book details how Fermín de Pas uses the information gained in confession to manipulate Ana, isolate her from her husband, and control her daily schedule. It is a study in **Spiritual Abuse**.
 - **The Ending (The Toad):** The final scene is one of the most devastating in literature. Ana, having been abandoned by her lover and rejected by her priest, faints in the cathedral. Celedonio, a perverted acolyte, kisses her on the lips. She feels the kiss as the "cold, slimy touch of a toad." It represents the total **contamination of the holy**. She sought God in the Cathedral and found only a reptile.
 - **The Mother-Son Dynamic:** Fermín de Pas is a giant of a man, but he is totally dominated by his mother, Doña Paula. She treats his priesthood as a family business for accumulating gold. This **Simony** (selling spiritual things) is the root of his corruption.
 
-## Related dictionary terms
+## Related terms
 - **[[Naturalism]]** — The literary style emphasizing environment and heredity.
 - **[[Clericalism]]** — The misuse of ecclesiastical power.
 - **[[Scrupulosity]]** — Ana’s obsessive concern with her own sinfulness.
 - **The [[Panopticon]]** — The surveillance state of the small town.
 - **[[Sublimation]]** — The failed psychological mechanism of the protagonist.
 
-### Character Archetypes
+### Character archetypes
 - **Ana Ozores (The Mystic Without a Map):** She represents **Potentiality** crushed by **Mediocrity**. She has the soul of a mystic but lives in a world that only understands gossip. She is the "Strong Woman" broken by a system designed for weak ones.
 - **Fermín de Pas (The Dark Priest):** One of literature’s greatest villains. He is intelligent, ambitious, and physically imposing. He represents **Perverted Spirit**. He wants to be Pope, but settles for being the tyrant of Vetusta.
 - **Don Álvaro Mesía (The Don Juan):** He represents **Banality**. He is not even a great lover; he is just a man who conquers women to maintain his political status. He is the "System" functioning as intended.

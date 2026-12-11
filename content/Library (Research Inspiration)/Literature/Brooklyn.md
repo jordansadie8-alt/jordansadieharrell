@@ -30,10 +30,6 @@ priority: medium
 - **The Ghost of the Life Unlived:** The central tension is between the "Real Life" (the hard slog in Brooklyn) and the "Ghost Life" (the comfortable, predetermined path in Enniscorthy). The tragedy is that choosing one requires murdering the other.
 - **Secrets as Boundaries:** The pivotal role of the "secret marriage" acts as the only sovereign territory Eilis possesses. It is the boundary line that prevents her Irish mother from re-absorbing her.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Biblical Parallels
@@ -53,19 +49,19 @@ priority: medium
 - **Colm Tóibín (The Master of Restraint):** Tóibín writes "quiet" books with loud emotional undercurrents. He rejects melodrama. He understands that in repressive cultures (1950s Ireland), the drama happens in the *white space* between sentences.
 - **The Sociology of the Parish:** The Church in this novel is not a place of mystical union (like in *Brideshead*) but a **Social Operating System**. Father Flood is the "System Administrator." He arranges the visa, the job, the housing. It shows how the Church provided the "infrastructure of care" for the diaspora.
 
-## Notes / takeaways
+## Notes and takeaways
 - **The "Dissociation of the Immigrant":** Eilis essentially develops two selves. "Brooklyn Eilis" is independent, married, and sexual. "Enniscorthy Eilis" is a dutiful daughter and virgin. The climax of the novel is the collision of these two selves.
 - **Duty vs. Desire:** The book reframes "Duty" not as oppression, but as a form of love. However, it also shows the *cannibalistic* nature of duty—specifically the Irish mother who (unconsciously) prepares to eat her daughter’s life to sustain her own. Eilis’s departure is an act of survival.
 - **The "Soft Power" of Women:** The characters who wield power in this book are all women (Mrs. Kehoe, the Mother, Rose, Eilis). They run the economy of reputation and permission.
 
-## Related dictionary terms
+## Related terms
 - **[[Liminality]]** — Eilis lives in the threshold between two nations.
 - **[[Diaspora]]** — The specific condition of the Irish scattered abroad.
 - **[[Stoicism]]** — The emotional regulator used by the characters.
 - **[[Social Mores]]** — The invisible laws governing the boarding house.
 - **[[The 2-Second Rule]]** — Eilis constantly pauses before speaking, filtering her "Irish" reactions to fit "American" expectations.
 
-### Character Archetypes
+### Character archetypes
 - **Eilis Lacey (The Silent Observer):** She represents **Passive Agency**. She allows things to happen to her (the move, the marriage) until the final moment where she must actively kill one version of herself.
 - **Father Flood (The Divine Architect):** He represents **Providence** in a cassock. He moves Eilis like a chess piece, benevolent but controlling.
 - **The Mother (The Gravity Well):** The force of history and biological obligation that threatens to pull Eilis back into the "Closed System" of the small town.

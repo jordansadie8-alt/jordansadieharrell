@@ -4,7 +4,7 @@ domain:
   - AI Ethics
   - Political Science
   - UX Design
-status: seed
+status: budding
 aliases:
   - Systemic Readability
   - Explainability
@@ -26,7 +26,7 @@ Derived from James C. Scott’s work, "Legibility" originally described how stat
 
 **Legibility as a Moral Minimum** argues that "transparency" (dumping raw code) is not enough. The system must be *comprehensible*. If an AI denies your loan, curates your news, or flags your account, and it cannot explain *why* in plain language, it is operating below the moral minimum of human dignity. You cannot consent to a system you cannot read.
 
-## Signs / markers
+## Signs and markers
 
 - **"Why am I seeing this?" Features:** Buttons on ads or feeds that reveal the specific data points targeting you.
     
@@ -35,7 +35,7 @@ Derived from James C. Scott’s work, "Legibility" originally described how stat
 - **Recourse Mechanisms:** The ability to not just _see_ the logic, but _challenge_ it (e.g., "This data point about me is wrong; correct it").
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **Credit Score Reports:** One of the few "Legible" algorithms. You are told exactly why your score went down (e.g., "High credit utilization"), allowing you to change your behavior.
     
@@ -60,13 +60,13 @@ Derived from James C. Scott’s work, "Legibility" originally described how stat
 - [[Algorithmic Formation]]
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:** > "This is the message which we have heard from Him and declare to you, that God is light and in Him is no darkness at all." (1 John 1:5, NKJV)
 
 **Discernment:** Darkness is the domain of confusion and hidden agendas. Light is the domain of truth and revelation. A "Godly" system brings things into the light—it reveals truth. A demonic system operates in obscurity, keeping people confused about their standing and their reality. We are called to be "Children of Light" (Ephesians 5:8), which implies we should build systems that do not hide their mechanisms.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Political Theory:** *[Seeing Like a State (James C. Scott)](http://kokolabs.org/Scott%20-%20Seeing%20Like%20a%20State%20(Intro,%20cp%201-3).pdf)* — *The origin of the term "legibility," analyzing how high-modernist states simplify complex societies to control them.*
 

@@ -6,7 +6,7 @@ domain:
   - Ethics
   - Military Science
   - Sociology
-status: seed
+status: budding
 aliases:
   - Soul Wound
   - Spiritual Trauma
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 A psychological and spiritual wound resulting from witnessing, perpetrating, or failing to prevent acts that transgress one's deeply held moral beliefs and expectations. Unlike PTSD, which is a physiological dysregulation based on *fear* and survival, Moral Injury is an ontological crisis based on *shame*, guilt, and the collapse of trust in authority or oneself.
 
 **Moral Injury** is the "brokenness of the soul" that occurs when the world stops making moral sense. It was originally identified in combat veterans (specifically by psychiatrist Jonathan Shay) who showed symptoms that medication couldn't touch.
@@ -35,7 +35,7 @@ For the **[[Intellectual Theology]]** brand, this is a critical concept because 
 
 ![[infographic-moral-injury.744x0-is.webp]]
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Achilles (The Iliad / Shay's Analysis)
 > **The Trait:** *The Betrayal by Authority.*
@@ -66,12 +66,12 @@ To survive the shame, the heart hardens. The person becomes cynical, numb, or ag
 ### 4. The Ritual (The Repair)
 Healing begins not with "therapy" (talking about feelings) but with "liturgy" (acts of communal restoration). The veteran returns to the site of trauma; the offender makes restitution; the community hears the confession without rejecting the sinner.
 
-## Signs / markers
+## Signs and markers
 -   **Guilt vs. Shame:** Guilt says, "I *did* something bad" (behavior). Shame says, "I *am* bad" (identity). Moral injury manifests as Shame.
 -   **Loss of Faith:** Not just religious faith, but faith in institutions, humanity, and the self.
 -   **Social Withdrawal:** The deep conviction that "if you knew what I did, you would hate me."
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **Healthcare Workers (COVID-19):** Doctors forced to ration ventilators suffered moral injury, not just burnout. They were forced to violate their oath ("First, do no harm") by systemic scarcity.
 -   **Whistleblowers:** The employee who sees corporate fraud and is punished for reporting it. The injury comes from the realization that the system rewards evil and punishes good.
 -   **"Cancel Culture" Targets:** Public shaming can induce moral injury—a sense that one has been permanently exiled from the "Moral Community" with no mechanism for return.
@@ -87,7 +87,7 @@ Healing begins not with "therapy" (talking about feelings) but with "liturgy" (a
 -   **[[Reintegration]]** — The process of bringing the "sinner" back into the tribe.
 -   **[[Sanctification]]** — The long process of becoming holy (healing moral injury is part of this).
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"The sacrifices of God are a broken spirit, A broken and a contrite heart—These, O God, You will not despise."* — **Psalm 51:17**
     * *Context:* David writes this after murdering Uriah and taking Bathsheba. It is the primal text of Moral Injury and recovery.
@@ -97,7 +97,7 @@ Healing begins not with "therapy" (talking about feelings) but with "liturgy" (a
 **Discernment:**
 The concept warns us against **Cheap Grace** (trying to "move on" without acknowledging the horror). It calls us toward **Lament**. The Bible provides a language for Moral Injury that modern psychiatry lacks—it allows us to say "I have sinned" rather than "I am sick," which paradoxically restores Agency.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Clinical Source:** *[Achilles in Vietnam: Combat Trauma and the Undoing of Character (Jonathan Shay)](https://scholars.wlu.ca/context/cmh/article/1174/viewcontent/22_Achillies_in_Vietnam_Combat_Trauma_and_the_Undoing_of_Character_Autumn_1994.pdf)* — *The foundational text linking Homeric epic to modern psychological trauma.*
 -   **Theological Source:** *[Soul Repair: Recovering from Moral Injury after War (Rita Nakashima Brock)](http://irbeacon.me/pdf/soulrepairdg.pdf)* — *Frames the recovery as a community duty, not an individual clinical task.*
 -   **Literature:** *[Crime and Punishment (Dostoevsky)](https://www.planetpublish.com/wp-content/uploads/2011/11/Crime_and_Punishment_T.pdf)* — *Raskolnikov does not have PTSD; he has Moral Injury. His healing is spiritual/relational.

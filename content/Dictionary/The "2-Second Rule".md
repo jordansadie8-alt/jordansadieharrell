@@ -6,7 +6,7 @@ domain:
   - Neuroscience
   - Spiritual Warfare
   - Habit Formation
-status: seed
+status: budding
 aliases:
   - The Window of Rejection
   - The Bounce
@@ -30,7 +30,7 @@ This rule describes the "Physics of Temptation" and the economy of willpower. It
 * **The Economic Argument:** In this 2-second window, the "cost" of dismissal is almost zero. It is a simple binary choice: Yes/No. Once the window closes and you begin to *entertain* the thought (the stage of *Sindiasmos*), the brain releases dopamine (anticipation) or cortisol (stress). Now, you are not fighting a thought; you are fighting your own biology. The energy cost to stop spikes 100x.
 * **The Theological Implication:** Sin does not occur in the first 2 seconds (the *Prosvoli*). Sin occurs when you miss the window and decide to invite the thought in for a conversation.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Samurai (The Cut)
 > **The Trait:** *Instantaneous Action*
@@ -50,7 +50,7 @@ This rule describes the "Physics of Temptation" and the economy of willpower. It
 3.  **The Hook (Coupling):** If the window is missed, the thought "hooks" into an emotional need (insecurity, hunger, loneliness). The brain begins to spin a narrative.
 4.  **The Slog (Resistance):** Now, to stop the thought, you have to fight the narrative. You have to argue with yourself. You are exhausted by the internal debate. You usually lose.
 
-## Signs & Markers
+## Signs and markers
 * **"Why am I thinking about this?":** The sudden realization that you have been daydreaming about an argument for 20 minutes. You missed the 2-second window 19 minutes and 58 seconds ago.
 * **Physical Tension:** The body reacts to the thought (clenched jaw, racing heart). This means *Coupling* has occurred; the thought has become biological.
 * **The Sigh:** The feeling of heaviness when you realize you have to do the heavy lifting of repenting for a thought you should have just ignored.
@@ -65,7 +65,7 @@ This rule describes the "Physics of Temptation" and the economy of willpower. It
 * **Opposite: [[Debate]]** — Trying to use logic to defeat a temptation. The 2-Second Rule says: *Don't debate the devil; he is a better debater than you.*
 * **Nuance: [[Repression]]** — Repression pushes the thought down into the subconscious *after* you've felt it (fear of the thought). The 2-Second Rule deflects the thought *before* it lands (indifference to the thought).
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"Submit to God. Resist the devil and he will flee from you."* — **James 4:7**
     * *Interpretation:* "Resist" implies an active, immediate stance. It does not say "Argue with the devil."
@@ -74,7 +74,7 @@ This rule describes the "Physics of Temptation" and the economy of willpower. It
 * *"But let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ For whatever is more than these is from the evil one."* — **Matthew 5:37**
     * *Interpretation:* Immediate binary decision making. Hesitation ("Maybe...") opens the door to evil.
 
-## Sources & Lineage
+## Sources and lineage
 * **Patristic Source:** *[The Philokalia (Vol. 1) - PDF](https://www.holybooks.com/wp-content/uploads/Philokalia.pdf)* — Repeatedly advises monks to "dash the infants against the stones" (Psalm 137:9)—interpreted allegorically as killing evil thoughts while they are still small (infants) before they grow into giants.
 * **Neuroscience:** *[The Willpower Instinct (Kelly McGonigal) - PDF Summary](https://experiencelife.lifetime.life/wp-content/uploads/2021/01/Willpower-Instinct-Summary.pdf)* — Explains the neuroscience of impulse control and the "I Won't" power.
 * **Habit Theory:** *[Atomic Habits (James Clear) - PDF Summary](https://srinathramakrishnan.wordpress.com/wp-content/uploads/2019/02/brief-summary-of-atomic-habits.pdf)* — The "Two-Minute Rule" (start a habit) is the inverse of this (stop a habit). Both rely on the threshold of initiation.

@@ -6,7 +6,7 @@ domain:
   - Ethics
   - Psychology
   - Cosmology
-status: seed
+status: budding
 aliases:
   - God-Centeredness
   - Theocentricity
@@ -22,10 +22,10 @@ sources: []
 
 # Theo-centric Spirituality
 
-## Definition (1–2 sentences)
+## Definition
 A spiritual orientation where God is recognized and lived as the center of reality, value, and agency, replacing the self (Ego) as the gravitational hub of existence. It is the shift from asking "How does God serve my life?" to "How does my life serve God?"
 
-## Meaning (expanded)
+## Meaning, expanded
 **Theo-centric Spirituality** represents the "[[Copernican Revolution]]" of the human soul. In the natural state (Ego-centricity), the individual unconsciously places themselves at the center of the universe. Even religion is bent to orbit the self: prayer becomes a tool for personal wellness, ethics a strategy for reputation, and God a dispenser of blessings.
 
 **Theo-centricity** displaces the Ego. It acknowledges that God is the *Subject* and we are the *Objects* of His love and will.
@@ -35,11 +35,7 @@ A spiritual orientation where God is recognized and lived as the center of reali
 
 For the **"Strong Woman,"** this is the antidote to the exhaustion of "Main Character Energy." She retires from the exhausting job of being the protagonist of the universe and accepts the dignified role of the servant of the King.
 
-## Images
-
-
-
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Abraham (The Knight of Faith)
 > **The Trait:** *Radical Displacement.*
@@ -75,12 +71,12 @@ The soul realizes that God does not exist for the soul; the soul exists for God.
 ### 4. The Union (Theo-Centric)
 The will aligns. Suffering is accepted as a vocation. Joy is accepted as a gift, not a right. The soul moves with the "gravity" of God, resulting in **[[Indefatigable Agency]]**.
 
-## Signs / markers
+## Signs and markers
 -   **[[Death of Complaint]]:** A marked decrease in complaining about circumstances. If God is the center, and God is sovereign, then circumstances are "assignments," not "inconveniences."
 -   **Indifference to Praise:** You don't need the applause of others because you aren't performing for them. You are performing for an [[Audience of One]].
 -   **[[Deep Realism]]:** A willingness to look at the world as it is (broken, painful) without despairing, because the hope is located outside the world system.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **The "Anonymous Donor":** Giving money without a plaque or a tax write-off. The act is purely for the good ([[God/Neighbor]]), with no ego-return.
 -   **[[Cathedral Builders]]:** Medieval artisans who carved intricate gargoyles on the *roofs* of cathedrals where no human eye would ever see them. They carved for the eye of God alone.
 -   **[[Servant Leadership]]:** A leader who takes the blame for failure and gives away the credit for success. This is only sustainable if the leader’s ego is not the point of the enterprise.
@@ -96,7 +92,7 @@ The will aligns. Suffering is accepted as a vocation. Joy is accepted as a gift,
 -   **[[Idolatry]]** — Placing anything (usually the self) in the center where God belongs.
 -   **[[Liturgy]]** — The practice of re-orienting the community toward God.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"He must increase, but I must decrease."* — **John 3:30**
 * *"Not unto us, O Lord, not unto us, But to Your name give glory..."* — **Psalm 115:1**
@@ -105,7 +101,7 @@ The will aligns. Suffering is accepted as a vocation. Joy is accepted as a gift,
 **Discernment:**
 The Bible ruthlessly exposes Ego-centric spirituality (e.g., the Pharisees who pray to be seen). It defines wisdom as "The Fear of the Lord"—placing God in the center of your cognitive map. It warns that a life built on Self is built on sand; a life built on God is built on rock.
 
-## Sources / lineage
+## Sources and lineage
 -   **Theological Masterpiece:** *[The Institutes of the Christian Religion (John Calvin)](https://www.ccel.org/ccel/calvin/institutes.html)* — *The definitive text on the sovereignty of God and the displacement of human merit.*
 -   **Mystical Source:** *[The Practice of the Presence of God (Brother Lawrence)](https://www.gutenberg.org/ebooks/5657)* — *A simple monk who made washing dishes a theo-centric act of worship.*
 -   **Philosophical Source:** *[Confessions (St. Augustine)](https://www.gutenberg.org/ebooks/3296)* — *The journey from "loving the creature" to "loving the Creator."*

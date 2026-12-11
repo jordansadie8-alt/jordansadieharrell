@@ -6,7 +6,7 @@ domain:
   - Theology
   - Will
   - Cognitive Psychology
-status: seed
+status: budding
 aliases:
   - Consent
   - Assent
@@ -30,7 +30,7 @@ From the Greek for "condescension" or "consent," **Sygkatathesis** is the decisi
 * **The Invisible Crime:** One can commit *Sygkatathesis* while sitting perfectly still. It is the structural turning point between "temptation" (which is external and blameless) and "sin" (which is internal and culpable).
 * **The "Peace" of Surrender:** Paradoxically, this stage often brings a feeling of relief. The tension of spiritual warfare vanishes because the battle is over—you have surrendered.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Adulterer (Matthew 5:28)
 > **The Trait:** *The Internal Act*
@@ -51,7 +51,7 @@ From the Greek for "condescension" or "consent," **Sygkatathesis** is the decisi
 4.  **Action:** The body performs the deed.
 5.  **Aichmalosia:** The repeated consent turns into captivity/addiction.
 
-## Signs & Markers
+## Signs and markers
 * **The Shift to Logistics:** The mind stops asking "Should I do this?" and starts asking "How will I do this?" (e.g., planning the route, checking the bank account, clearing the browser history).
 * **False Calm:** The anxiety of resistance disappears. You feel a sudden resolve or a fatalistic "might as well" sensation.
 * **Justification:** The intellect creates a narrative to protect the ego. "I've worked hard, I deserve this."
@@ -66,14 +66,14 @@ From the Greek for "condescension" or "consent," **Sygkatathesis** is the decisi
 * **Opposite: [[Constraint]]** — Being forced to do something against your will (no *Sygkatathesis*, therefore no sin).
 * **Nuance: [[Mens Rea]]** — In secular law, the "Guilty Mind." A crime generally requires both the act (*actus reus*) and the intent (*mens rea*). *Sygkatathesis* is the pure *mens rea*.
 
-## Biblical Lens
+## Biblical lens
 **Scripture:**
 * *"Then, when desire has conceived, it gives birth to sin; and sin, when it is full-grown, brings forth death."* — **James 1:15**
     * *Exegesis:* The "conception" is *Sygkatathesis*. The union of the Will (Male/Active) and the Passion (Female/Receptive) creates the offspring of Sin.
 * *"For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders..."* — **Mark 7:21**
     * *Exegesis:* Jesus locates the generator of evil in the internal consent, not the external environment.
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Source:** *[The Philokalia, Vol 1 (St. Hesychios) - PDF](https://cdn.subsplash.com/documents/9XTSHD/_source/a83abf6d-e08b-4f71-90e4-71bb9c2bc5f6/document.pdf)* — Defines assent as "the delighted yielding of the soul to the picture."
 * **Primary Source:** *[Summa Theologica (Aquinas) - PDF](https://www.documentacatholicaomnia.eu/03d/1225-1274,_Thomas_Aquinas,_Summa_Theologiae_%5B1%5D,_EN.pdf)* — See "Of Consent, Which is an Act of the Will." Aquinas distinguishes between the "choice" of the means and the "consent" to the end.
 * **Legal Parallel:** *[Model Penal Code (Mens Rea) - PDF](https://open.mitchellhamline.edu/cgi/viewcontent.cgi?article=1525&context=wmlr#:~:text=The%20MPC's%20most%20significant%20innovation,source%20of%20confusion%20for%20courts.)* — Explores the legal necessity of "purpose" and "knowledge" to constitute guilt, mirroring the theological necessity of *Sygkatathesis*.

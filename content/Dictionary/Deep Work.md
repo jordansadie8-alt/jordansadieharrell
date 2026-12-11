@@ -6,7 +6,7 @@ domain:
   - Asceticism
   - Economics
   - Cognitive Psychology
-status: seed
+status: budding
 aliases:
   - Cognitive Athletics
   - The Zone
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition 
+## Definition
 A term coined by Cal Newport referring to professional activities performed in a state of distraction-free concentration that push cognitive capabilities to their limit. Theologically, it is the consecration of the intellect to a single task, viewing attention as a limited resource that must be stewarded rather than squandered.
 
 **Deep Work** is the secular equivalent of **Contemplation**. In an economy that trades on attention, the ability to focus without distraction is the new "Superpower."
@@ -48,7 +48,7 @@ graph TD
     style D fill:#ffebee,stroke:#c62828
 ```
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Carl Jung (The Tower)
 > **The Trait:** *The Physical Cloister.*
@@ -78,12 +78,12 @@ Time dilates. You lose self-consciousness. The work becomes fluid. You are conne
 ### 4. The Resurfacing (The Fatigue)
 You emerge after 90–120 minutes. You are exhausted but satisfied. You have produced something of value. (Note: You can only do about 4 hours of this a day).
 
-## Signs / markers
+## Signs and markers
 -   **Inaccessibility:** You are hard to reach. Your phone is in another room.
 -   **Ritualization:** You have a specific cup, a specific playlist, or a specific time. The ritual triggers the brain state.
 -   **Output over Activity:** You judge the day not by "how many emails I sent" but by "how much *new value* I created."
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **"Monk Mode":** A trend among tech founders to disappear for 2 weeks to code the MVP.
 -   **The Writers' Room:** A protected space where no phones are allowed, and the only goal is to crack the story.
 -   **Shabbat:** A temporal form of Deep Work (or Deep Rest) where the distraction of commerce is legally forbidden so the soul can focus on God.
@@ -99,14 +99,14 @@ You emerge after 90–120 minutes. You are exhausted but satisfied. You have pro
 -   **[[Sublimation]]** — Channeling the energy of distraction into the work.
 -   **[[Vibrant Interior Life]]** — Deep Work feeds the interior life.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"And that you also aspire to lead a quiet life, to mind your own business, and to work with your own hands..."* — **1 Thessalonians 4:11**
     * *Translation:* Paul elevates "Quiet" and "Focus" as Christian virtues.
 * *"Redeeming the time, because the days are evil."* — **Ephesians 5:16**
     * *Translation:* Time is being stolen (by evil/distraction). You must "buy it back" (redeem it) through intentionality.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[Deep Work (Cal Newport)](https://reclaro.com/vistage-resources/deep-work.pdf)* — *The manifesto for this movement.*
 -   **Classic Psychology:** *[Flow: The Psychology of Optimal Experience (Mihaly Csikszentmihalyi)](https://files.blogs.baruch.cuny.edu/wp-content/blogs.dir/2418/files/2013/04/Mihaly-Csikszentmihalyi-Flow.pdf)* — *The science of being "in the zone."*
 -   **Theological Parallel:** *[The Practice of the Presence of God (Brother Lawrence)](https://www.basilica.ca/documents/2016/10/Brother%20Lawrence-The%20Practice%20of%20the%20Presence%20of%20God.pdf)* — *Deep Work applied to washing dishes.*

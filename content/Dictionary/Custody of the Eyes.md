@@ -6,7 +6,7 @@ domain:
   - Ethics
   - Media Ecology
   - Habit Formation
-status: seed
+status: budding
 aliases:
   - Visual Fasting
   - The Bounce
@@ -20,7 +20,7 @@ related:
 sources: []
 ---
 
-## Definition  
+## Definition
 A spiritual discipline involving the deliberate restriction of one's gaze to avoid taking in sensory data that provokes lust, envy, or distraction. It is the tactical refusal to look at things that do not concern one's vocation or soul, acting as a firewall against visual *Logismoi*.
 
 **Custody of the Eyes** is "Input Management" for the brain. In an **Attention Economy** designed to hijack the visual cortex with hyper-stimuli (ads, attractive bodies, outrage bait), this discipline is an act of **sovereignty**.
@@ -52,7 +52,7 @@ graph TD
 
 _(Note: The diagram illustrates the decision tree of "The Bounce," contrasting the reflexive gaze with the governed gaze.)_
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Job (Biblical) **The Trait:** _The Covenant._ 
 > **The Analysis:** "I have made a covenant with my eyes; Why then should I look upon a young woman?" (Job 31:1). Job understands that the gaze is a contract. If he looks, he has signed a deal with his lower nature. He breaks the deal by not looking. **Lesson:** The battle against lust is won at the eyelid, not the groin.
@@ -74,7 +74,7 @@ _(Note: The diagram illustrates the decision tree of "The Bounce," contrasting t
 4. **The Peace (The Reward):** Because the image was not "centered," the brain does not release the dopamine/cortisol spike. The interior atmosphere remains calm. The _Logismos_ dies of starvation.
     
 
-## Signs / markers
+## Signs and markers
 
 - **Looking Down/Away:** The instinct to avert gaze in high-risk environments (e.g., a beach, a mall, a chaotic internet sidebar).
     
@@ -83,7 +83,7 @@ _(Note: The diagram illustrates the decision tree of "The Bounce," contrasting t
 - **Deep Focus:** The ability to maintain eye contact with a human being because the mind isn't scanning the room for better options.
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **Digital Ad Blockers:** Automated "Custody of the Eyes" for a browser. It removes the visual clutter so the user can read the text.
     
@@ -112,7 +112,7 @@ _(Note: The diagram illustrates the decision tree of "The Bounce," contrasting t
 - **Prudence** — The virtue of seeing reality correctly; Custody ensures you see reality, not fantasy.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -123,7 +123,7 @@ _(Note: The diagram illustrates the decision tree of "The Bounce," contrasting t
 
 **Discernment:** The eye is the aperture of the soul. If the lens is dirty (lustful/greedy), the interior room is dark. The Psalmist prays for God to control his neck muscles, recognizing that "worthless things" (Vanity) drain the life out of the soul.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Patristic Source:** _[The Ladder of Divine Ascent (St. John Climacus)](http://www.prudencetrue.com/images/TheLadderofDivineAscent.pdf)_ — _Discusses how the eyes are the "thieves" of the heart._
     

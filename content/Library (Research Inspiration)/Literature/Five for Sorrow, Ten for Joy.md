@@ -29,10 +29,6 @@ priority: medium
 - **The Interface of Memory:** How Lise navigates the flashbacks of the *bordel* while chanting the Psalms. Godden portrays memory not as something to be deleted, but **sublimated**. The discipline of the convent does not cure the trauma; it sanctifies it.
 - **Servitude as Freedom:** The paradox that Lise finds "freedom" in the strict obedience of the vow, because she has experienced the terrifying "slavery" of the libertine world. It reframes "Agency" as the power to choose one's master.
 
-## Images
-
-
-
 ## Key quotes
 
 > [!abstract] Key Quotes & Biblical Parallels
@@ -52,19 +48,19 @@ priority: medium
 - **Rumer Godden (The Anglo-Catholic Realist):** Godden (like Waugh and Greene) belongs to the mid-century tradition of "unsentimental Catholicism." She spent time with the real Sisters of Bethany to research this book. She understands that the "Intellectual Theology" of the Dominicans (Truth/Veritas) is the only thing strong enough to handle the chaos of the streets.
 - **The Rosary Structure:** The book is structurally engineered around the Rosary. "Five for Sorrow" refers to the Sorrowful Mysteries (The Agony, Scourging, etc.), which mirror Lise's time in the brothel and prison. "Ten for Joy" refers to the decades of the Joyful/Glorious mysteries found in the convent. The *form* of the book mimics the *prayer* of the protagonist.
 
-## Notes / takeaways
+## Notes and takeaways
 - **The "Bordel" as Anti-Convent:** Godden brilliantly parallels the brothel and the convent. Both are closed communities of women, ruled by a "Mother," with strict hierarchies, uniforms, and rituals. One is a parody of the other. Lise moves from the dark mirror to the reality.
 - **Viviette vs. Lise:** The contrast between Lise (who falls, murders, but repents) and Viviette (who is "innocent" but shallow and judgmental). Godden argues that a hot-blooded sinner is closer to God than a cold-blooded Pharisee.
 - **The Prison Phase:** Lise's time in prison is her **Desert Fathers** phase. It is enforced **Kenosis**. She is stripped of agency so she can learn **Divine Reliance**.
 
-## Related dictionary terms
+## Related terms
 - **[[Felix Culpa]]** — The theological term for "Happy Fault."
 - **[[Metanoia]]** — Lise's shift from "La Balafree" (The Scarred One) to Soeur Marie-Lise.
 - **[[Redemptive Suffering]]** — The belief that pain can be currency.
 - **[[Restorative Justice]]** — The ethos of the Bethany order.
 - **[[Sublimation]]** — Lise channeling her fierce capacity for love from Patrice (the pimp) to Christ.
 
-### Character Archetypes
+### Character archetypes
 - **Lise / Soeur Marie-Lise (The Magdalene):** The archetype of the "Great Sinner" turned "Great Saint." She represents the **"Strong Woman"** who has survived the worst of the world and uses that strength to storm heaven.
 - **Patrice (The False God):** The pimp who demands total obedience and offers "protection." He is the demonic inversion of Christ. Lise must kill the false god to find the True One.
 - **Mère Sainte-Monique (The Gatekeeper):** The Nun who recognizes Lise's vocation when Lise feels worthless. She represents **Deep Discernment**—seeing the diamond in the rough.

@@ -27,19 +27,19 @@ priority: medium
 - "Silence is of different kinds, and breathes different meanings."
 - "No mockery in this world ever sounds to me so hollow as that of being told to cultivate happiness. What does such advice mean? Happiness is not a potato, to be planted in mould, and tilled with manure."
 
-## Notes / takeaways
+## Notes and takeaways
 - **Framing Connection:** Lucy frames herself as a "non-entity" or an "observer," allowing her to move ghost-like through the novel. This is a survival mechanism.
 - **Feminine Breakdown:** The famous "Confession" scene where Lucy, a staunch Protestant, is so crushed by loneliness she breaks into a Catholic church to confess. This illustrates the **collapse of the interface**—when the psychological pressure exceeds the structural containment of her creed.
 - **Sociology of the Outsider:** How a society (Villette) treats the "foreigner" and the "heretic."
 
-## Related dictionary terms
+## Related terms
 - [[Repression]]
 - [[Anti-Catholicism]]
 - [[Interiority]]
 - [[The Uncanny]]
 - [[Liminal Space]]
 
-### Write about it (Brand & Personal Fit)
+%% private: Write about it (Brand & Personal Fit)
 **Why this makes sense for my brand:**
 Lucy Snowe is the patron saint of **"Fierce Interiority."** She fits the brand of the "Intellectual Observer" who sees everything but reveals nothing. Use this text to discuss the **Psychology of Solitude**—how a woman constructs a "self" when the world offers her no reflection.
 
@@ -47,3 +47,4 @@ Lucy Snowe is the patron saint of **"Fierce Interiority."** She fits the brand o
 - **Archetype:** *The Shadow Observer.* The quietest person in the room who holds the most power because she knows everyone's secrets.
 - **Feminine Breakdown:** The "Nun" hallucination—the repression of sexual and emotional desire manifesting as a ghostly specter.
 - **Fictional:** *Jane Eyre* (her lighter sister); *Esther Greenwood* (The Bell Jar) – similar psychological spiral but without the Victorian restraint.
+%%

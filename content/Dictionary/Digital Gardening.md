@@ -5,7 +5,7 @@ domain:
   - Creativity
   - Web Ethics
   - Information Architecture
-status: seed
+status: budding
 aliases:
   - The Slow Web
   - Learning in Public
@@ -61,7 +61,7 @@ graph TD
 
 _(Note: The diagram contrasts the linear, decaying nature of The Stream with the networked, regenerative nature of The Garden)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Gardener (The Steward)
 > 
@@ -89,7 +89,7 @@ _(Note: The diagram contrasts the linear, decaying nature of The Stream with the
 
 - **The Asset Mindset:** Digital Gardening shifts the creator's mindset from "Audience Capture" (what will get likes today?) to "Asset Building" (what will be useful to me and others in five years?).
 
-## Signs / markers
+## Signs and markers
 
 - **Edited Timestamps:** A clear indicator of a garden is that "Last Updated" is more prominent than "Published Date." Notes are frequently revisited years later.
     
@@ -98,7 +98,7 @@ _(Note: The diagram contrasts the linear, decaying nature of The Stream with the
 - **Status Tags:** The explicit labeling of certainty levels (e.g., "Seed," "Draft," "Refined") so the reader understands the maturity of the idea.
     
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **Wikipedia:** The ultimate collaborative digital garden. It is never "finished," always subject to revision, and deeply interlinked.
     
@@ -125,7 +125,7 @@ _(Note: The diagram contrasts the linear, decaying nature of The Stream with the
 - **[[Long-termism]]** — The ethical stance of prioritizing the distant future over the immediate present.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -138,11 +138,10 @@ Discernment:
 
 The biblical metaphor for human flourishing is a Garden, not a Factory or a River. The "Stream" often attempts to force fruit out of season (demanding constant output leading to burnout). Digital Gardening aligns with the biblical rhythm of sowing, waiting, tending, and reaping in the proper season. It honors stewardship (caring for what you have) over performance (constantly generating more).
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Manifesto:** _[The Garden and the Stream: A Technopastoral Manifesto (Mike Caulfield)](https://things.from.pub/garden-slide.pdf)_ — _The seminal talk that defined the terms._
     
 - **Practical History:** _[A Brief History & Ethos of the Digital Garden (Maggie Appleton)](https://things.from.pub/garden-slide.pdf)_ — _Traces the lineage from Hypertext to modern tools._
     
 - **Historical Vision:** _[As We May Think (Vannevar Bush)](https://worrydream.com/refs/Bush%20-%20As%20We%20May%20Think%20(Life%20Magazine%209-10-1945).pdf)_ — _The 1945 essay predicting the associative indexing of human knowledge._
-

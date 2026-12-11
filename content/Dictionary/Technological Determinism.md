@@ -5,7 +5,7 @@ domain:
   - Media Ecology
   - Philosophy of Technology
   - History
-status: seed
+status: budding
 aliases:
   - Tech-Push Theory
   - The Autonomy of Technology
@@ -31,12 +31,12 @@ There are two main flavors:
 
 ![[technocomic.jpg]]
 
-## Signs / markers
+## Signs and markers
 - **Inevitability Language:** Phrases like "You can't stop progress," "The future is inevitable," or "Adapt or die."
 - **The "Impact" Metaphor:** Treating technology like a meteor hitting a planet—something that arrives from the outside to impact us, rather than something we create from the inside.
 - **Solutionism:** The belief that every social problem (loneliness, poverty, education) has a technical fix (e.g., "We don't need policy change; we need an app for that").
 
-## Examples (culture / tech / daily life)
+## Examples
 - **The Stirrup Thesis:** The historical theory that the invention of the stirrup *caused* Feudalism (by allowing heavy cavalry/knights to dominate the battlefield, thus requiring a land-based support system).
 - **The Printing Press:** Determinists argue the press *caused* the Protestant Reformation by structurally bypassing the Church hierarchy.
 - **Social Media & Polarization:** The argument that we hate each other not because we are angrier, but because the *algorithm* (the technology) is deterministic—it is designed to amplify conflict for engagement, so conflict is the inevitable social result.
@@ -52,7 +52,7 @@ There are two main flavors:
 - [[The Cyborg]] — The biological endpoint of determinism (merging with the tool).
 - [[Path Dependence]] — Once a tech standard is set (like the QWERTY keyboard), we are "determined" by it even if it’s inefficient.
 
-## Biblical Lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"Some trust in chariots, and some in horses; But we will remember the name of the Lord our God."* — **Psalm 20:7**
 * *"Woe to him who says to the wood, ‘Awake!’ To silent stone, ‘Arise!’ It shall teach! Behold, it is overlaid with gold and silver, Yet in it there is no breath at all."* — **Habakkuk 2:19**
@@ -60,7 +60,7 @@ There are two main flavors:
 **Discernment:**
 The Bible consistently warns against **Idolatry of the Tool** (trusting in chariots/tech). Technological Determinism is a form of idolatry because it attributes *sovereignty* to the machine. It says the machine guides history. A Biblical worldview asserts that **God** guides history and that humans are **Stewards** (masters) of creation, not slaves to it.
 
-## Sources / lineage
+## Sources and lineage
 - **Foundational Text:** [Understanding Media: The Extensions of Man (Marshall McLuhan)](https://designopendata.wordpress.com/wp-content/uploads/2014/05/understanding-media-mcluhan.pdf) — *The bible of media theory; argues "We shape our tools, and thereafter our tools shape us."*
 - **Critical Critique:** [Technopoly: The Surrender of Culture to Technology (Neil Postman)](https://interesi.wordpress.com/wp-content/uploads/2017/10/technopoly.pdf) — *Argues that we have stopped using technology as a tool and started worshipping it as a god.*
 - **Historical Analysis:** [https://maelstromlife.com/wp-content/uploads/2015/12/lynn-white__medieval-technology-and-social-change-1962.pdf) — *The classic "Stirrup Thesis" book.*

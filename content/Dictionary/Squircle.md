@@ -5,7 +5,7 @@ domain:
   - Metaphysics
   - Apple History
   - Geometry
-status: seed
+status: budding
 aliases:
   - Superellipse
   - The Apple Shape
@@ -32,7 +32,7 @@ The Squircle is not merely an aesthetic choice; it is a mathematical solution to
 
 ![[1_yCDsoCwhZBuBtqbwTmFb0w.avif]]
 
-## Sources & Lineage
+## Sources and lineage
 * **Primary Source (Mathematics):** *[Superellipse (Piet Hein) - Wolfram MathWorld](https://almedahls.se/wp-content/uploads/2024/06/Piet-Hein_Catalog_sept2022.pdf)* — The mathematical foundation of the curve.
 ![[hq720 (1).jpg]]
 ![[1659100163321.png]]
@@ -41,7 +41,7 @@ The Squircle is not merely an aesthetic choice; it is a mathematical solution to
 * **Biography:** *[Jony Ive: The Genius Behind Apple's Greatest Products (Leander Kahney) - PDF Excerpt](https://cdnc.heyzine.com/files/uploaded/v2/f7522bbe4b785f861ff1ac79032bdab315b479e7.pdf)* — Details the industrial design team's obsession with "inevitable" forms.
 * **Primary Source (Mathematics):** *[Superellipse (Piet Hein) - Wolfram MathWorld](https://almedahls.se/wp-content/uploads/2024/06/Piet-Hein_Catalog_sept2022.pdf)* — The mathematical foundation of the curve.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] Piet Hein (The Mathematician)
 > **The Trait:** *The Superellipse Table*
@@ -61,7 +61,7 @@ The Squircle is not merely an aesthetic choice; it is a mathematical solution to
 3.  **The Round Rect (The Compromise):** A square with edges filed off. A clumsy attempt to make the machine safe.
 4.  **The Squircle (The Synthesis):** A new geometry that claims to be both machine-perfect and biologically distinct. It represents the **Technological Sublime**—a world where the machine has become natural.
 
-## Signs & Markers
+## Signs and markers
 * **Highlight Reflection:** On a squircle, light reflections ("specular highlights") flow smoothly across the corner. On a rounded rectangle, the reflection often "breaks" or jumps at the joint.
 * **Hardware Design:** The chassis of the MacBook Pro and iPhone (modern generations) follows this curvature. The device invites touch but offers no "grip" (no sharp edges to hold onto).
 * **The "Uncanny" Smoothness:** Objects designed with squircles often feel futuristic because they lack the "scars" of traditional manufacturing (joints, welds, sharp cuts).
@@ -71,7 +71,7 @@ The Squircle is not merely an aesthetic choice; it is a mathematical solution to
 * **Opposite: [[Skeuomorphism]]** — While Skeuomorphism mimicked real-world textures (leather, felt), the Squircle mimics real-world *physics* (tension), which is a more subtle form of realism.
 * **Nuance: [[Minimalism]]** — Minimalism removes elements; Squircle geometry *refines* the edge. It is the specific geometry of **Techno-Minimalism**.
 
-## Biblical Lens (Theology)
+## Biblical lens
 **Scripture:**
 * *"You shall not make for yourself a carved image... of anything that is in heaven above, or that is in the earth beneath..."* — **Exodus 20:4**
 * *"The stone which the builders rejected has become the chief cornerstone."* — **Psalm 118:22**

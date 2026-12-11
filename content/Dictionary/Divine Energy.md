@@ -6,7 +6,7 @@ domain:
   - Eastern Orthodoxy
   - Mysticism
   - Physics (Metaphorical)
-status: seed
+status: budding
 aliases:
   - Uncreated Light
   - Energeia
@@ -28,17 +28,17 @@ A theological term (specifically from the Eastern Orthodox distinction between *
 * **The Practical Application:** For the "Strong Woman," Divine Energy is the fuel for **[[Indefatigable Agency]]**. When we say "Grace," we don't just mean "forgiveness"; we mean a literal injection of spiritual horsepower. It is the ontological "current" that runs through the "wire" of the human soul.
 * **The Distinction:** This protects against Pantheism (I am not God) and Deism (God is not absent). I participate in God's *energy*, just as iron in a fire participates in the fire's heat without becoming the fire itself.
 
-## Signs / markers
+## Signs and markers
 -   **Vitality beyond Biology:** The ability to love or work beyond what one's sleep schedule or calorie intake should allow (e.g., the "Strength of the Martyrs").
 -   **Luminosity:** A sense of "lightness" or clarity in the mind, opposed to the "heaviness" of the flesh.
 -   **Warmth:** A literal or metaphorical sensation of heat in the chest (the "burning heart" of the disciples at Emmaus).
 
-## Examples 
+## Examples
 -   **"The Vibe":** In secular terms, we feel when someone has "good energy." Theologically, this is a dim reflection of the reality that souls broadcast what they contain.
 -   **Nuclear Power:** A physical metaphor. A small amount of matter (the Eucharist/the Soul) releases massive energy when the atom (the Ego) is split/opened.
 -   **Resilience:** The single mother working three jobs who somehow maintains a sense of joy. She is tapping into a grid that the "rich and bored" cannot see.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Burning Bush (Moses)
 > **The Trait:** *Sustained Intensity.*
@@ -80,14 +80,14 @@ The energy spills out. Others feel "better" or "calmer" just by being near this 
 -   **Opposite:** **Created Grace:** The Western scholastic idea that grace is a created "commodity" God gives us. The Eastern view says Grace *is* God Himself (His Energy).
 -   **Related-but-not-the-same:** **Adrenaline:** Biological stress energy. It feels jagged and leaves you crashed. Divine Energy feels still and leaves you stable.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"To this end I also labor, striving according to His working which works in me mightily."* — **Colossians 1:29**
     * *Translation:* Paul labors (works hard), but the energy source is "His working" (*Energeia*) inside.
 * *"But you shall receive power when the Holy Spirit has come upon you..."* — **Acts 1:8**
     * *Translation:* The Greek word is *Dunamis* (Dynamite/Power). Not just authority, but force.
 
-## Sources / lineage
+## Sources and lineage
 -   **Primary Source:** *[The Triads (St. Gregory Palamas)](https://www.agape-biblia.org/orthodoxy/Gregory_Palamas_The_Triads_Classics_of_Western_Spirituality.pdf)* — *The foundational text distinguishing Essence and Energies.*
 -   **Modern Theology:** *[The Mystical Theology of the Eastern Church (Vladimir Lossky)](https://legiochristi.com/static/lit/The_Mystical_Theology_of_the_Eastern_Church.pdf)* — *Explains why this distinction matters for regular Christians.*
 -   **Scriptural Source:** *[2 Peter 1:4](https://www.biblegateway.com/passage/?search=2+Peter+1%3A4&version=NKJV)* — *"Partakers of the divine nature."*

@@ -6,7 +6,7 @@ domain:
   - Behavioral Economics
   - Organizational Theory
   - Law
-status: seed
+status: budding
 aliases:
   - Obedience to Authority
   - Conformity
@@ -34,12 +34,12 @@ When rules are **Vague** (e.g., "Be Professional" or "Community Standards"), the
 
 ![[milgram-study.webp]]
 
-## Signs / markers
+## Signs and markers
 -   **"Just following orders":** The deflection of moral agency to a higher structure.
 -   ** anticipatory Obedience:** Changing behavior *before* anyone even asks, just to avoid the possibility of conflict (see **[[Chilling Effect]]**).
 -   **The "Good Student" Syndrome:** A specific form of female compliance psychology—the deep desire to get an "A" from the system, even if the system is corrupt.
 
-## Examples (culture / tech / daily life)
+## Examples
 -   **TSA Checkpoints:** The "Security Theater" where millions obey arbitrary, shifting rules (shoes off, laptops out) without question, mostly due to the pressure of the line behind them (Social Proof) + the uniform (Authority).
 -   **Terms of Service (ToS):** The ultimate "Vague Rule." We click "I Agree" to a legal contract we haven't read because the design (UI) makes compliance the only path forward.
 -   **Milgram Experiment:** The famous study where participants shocked a stranger to near-death simply because a man in a lab coat said, "The experiment requires that you continue."
@@ -56,7 +56,7 @@ When rules are **Vague** (e.g., "Be Professional" or "Community Standards"), the
 -   **Learned Helplessness** — When repeated compliance in the face of negative stimuli leads to passivity.
 -   **Groupthink** — When the desire for harmony overrides the need for truth.
 
-## Biblical lens (NKJV)
+## Biblical lens
 **Scripture:**
 * *"We ought to obey God rather than men."* — **Acts 5:29**
 * *"Do not be conformed to this world, but be transformed by the renewing of your mind."* — **Romans 12:2**
@@ -66,7 +66,7 @@ The Bible presents a **[[Hierarchy of Compliance]]**. Obedience is a virtue *onl
 * **The Trap:** The world uses "Fear of Man" to force compliance.
 * **The Exit:** The "Renewing of the Mind" breaks the loop. A renewed mind questions the vague rules of the culture.
 
-## Sources / lineage
+## Sources and lineage
 -   **Foundational Study:** *[Obedience to Authority: An Experimental View (Stanley Milgram)](https://www.psicopolis.com/psicopedia/boxpdf/milgram2.pdf)* — *The terrifying proof of how far normal people will go to comply.*
 -   **Social Psychology:** *[Influence: The Psychology of Persuasion (Robert Cialdini)](https://ia800203.us.archive.org/33/items/ThePsychologyOfPersuasion/The%20Psychology%20of%20Persuasion.pdf)* — *The handbook on the 6 principles of influence (Reciprocity, Authority, Scarcity, etc.).*
 -   **Philosophy:** *[Eichmann in Jerusalem: A Report on the Banality of Evil (Hannah Arendt)](https://law.adelaide.edu.au/ua/media/584/ch10-alr-35-2-burdon.pdf)* — *Argues that the greatest evil is committed by "nobodies" who simply comply with the law without thinking.*

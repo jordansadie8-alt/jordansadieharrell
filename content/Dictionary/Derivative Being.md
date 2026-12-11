@@ -5,7 +5,7 @@ domain:
   - Theology
   - Anthropology
   - Metaphysics
-status: seed
+status: budding
 aliases:
   - Abaliety
   - Contingent Being
@@ -59,7 +59,7 @@ graph TD
 
 _(Note: The diagram illustrates that a Derivative Being has two potential states: Reflection (when aligned with the Source) or Darkness (when disconnected), but it never generates its own light)._
 
-## Examples (culture / tech / daily life)
+## Examples
 
 - **The Mirror:** A mirror does not "strive" to reflect. It simply _faces_ the object. Its work is "Facing," not "Creating."
     
@@ -67,7 +67,7 @@ _(Note: The diagram illustrates that a Derivative Being has two potential states
     
 - **The "Streamer":** In the digital economy, a streamer is dependent on the platform (Twitch/YouTube). If the platform ceases to host them, their digital existence ends. This mimics the relationship between the creature and the Creator.
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Moon (Cosmic Symbol) **The Trait:** _The Great Reflector._ 
 > **The Analysis:** The Moon possesses no internal luminescence; it is geologically a dark rock. Its "light" is entirely a function of its **Orientation** relative to the Sun. If the Moon were to attempt to generate its own light, it would fail. Its glory is derivative. **Lesson:** Position is more important than production.
@@ -89,7 +89,7 @@ _(Note: The diagram illustrates that a Derivative Being has two potential states
 4. **The Illumination (The Reflection):** They become bright again. However, they now recognize the light is not _theirs_—it is _borrowed_. This eliminates the anxiety of "running out," as the Source is infinite.
     
 
-## Signs / markers
+## Signs and markers
 
 - **Gratitude:** A "Source" being feels entitled ("I made this"). A "Derivative" being feels grateful ("I received this").
     
@@ -118,7 +118,7 @@ _(Note: The diagram illustrates that a Derivative Being has two potential states
 - **[[Divine Reliance]]** — The practical lifestyle of acknowledging one's derivative nature.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -129,11 +129,10 @@ _(Note: The diagram illustrates that a Derivative Being has two potential states
 
 **Discernment:** The New Testament consistently dismantles the human ego by pointing out the derivative nature of all gifts and existence. Paul argues that boasting is irrational because the subject is a receiver, not a generator, of their own virtues and life.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Theological Source:** _[Summa Theologica (Thomas Aquinas)](https://www.documentacatholicaomnia.eu/03d/1225-1274,_Thomas_Aquinas,_Summa_Theologiae_%5B1%5D,_EN.pdf)_ — _Detailed arguments on God as "Pure Act" and humans as "Contingent."_
     
 - **Literary Source:** _[Mere Christianity (C.S. Lewis)](https://preprostost.si/wp-content/uploads/2024/06/Mere-Christianity-C.-S.-Lewis.pdf)_ — _Lewis uses the "Mirror" analogy extensively: "We are like mirrors whose brightness, if we are bright, is wholly derived from the sun that shines upon us."_
     
 - **Philosophical Source:** _[Finite and Infinite (Austin Farrer)](https://repository.lsu.edu/cgi/viewcontent.cgi?article=1357&context=honors_etd)_ — _Explores the relation between the finite will and the infinite Will._
-    

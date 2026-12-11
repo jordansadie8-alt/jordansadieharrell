@@ -6,7 +6,7 @@ domain:
   - Ecclesiology
   - Ethics
   - Power Dynamics
-status: seed
+status: budding
 aliases:
   - The Caste System of the Church
   - Spiritual Elitism
@@ -48,7 +48,7 @@ graph TD
 
 _(Note: The diagram illustrates the "Bottleneck" of clericalism, where the clergy positions itself as the sole mediator between the Divine and the Laity, blocking direct access)._
 
-## Archetypal Figures & Case Studies
+## Archetypal figures and case studies
 
 > [!abstract] The Grand Inquisitor (Dostoevsky) **The Trait:** _The Burden Bearer._ 
 > **The Analysis:** In _The Brothers Karamazov_, the Inquisitor argues that ordinary people are too weak to handle the freedom Jesus offers. Therefore, the Church must rule over them with "miracle, mystery, and authority." He represents the ultimate clericalist belief: that the clergy must control the masses "for their own good." **Lesson:** Clericalism often disguises a lust for power as benevolent protection.
@@ -70,7 +70,7 @@ _(Note: The diagram illustrates the "Bottleneck" of clericalism, where the clerg
 4. **The Collapse (The Scandal):** The protected behavior eventually festers into abuse or major failure. The institution attempts to cover it up to "protect the ministry," confirming the clericalist priority.
     
 
-## Signs / markers
+## Signs and markers
 
 - **Secrecy / Impunity:** Major decisions regarding finance, direction, or discipline are made behind closed doors by the "ordained," with zero accountability to the people who fund and populate the church.
     
@@ -108,7 +108,7 @@ _(Note: The diagram illustrates the "Bottleneck" of clericalism, where the clerg
 - **[[Sacerdotalism]]** — The belief that priests are essential, indispensable mediators between God and man.
     
 
-## Biblical lens (NKJV)
+## Biblical lens
 
 **Scripture:**
 
@@ -119,7 +119,7 @@ _(Note: The diagram illustrates the "Bottleneck" of clericalism, where the clerg
 
 **Discernment:** Jesus was arguably the most anti-clerical figure in religious history. He reserved his harshest condemnation not for "sinners" (tax collectors, prostitutes), but for the religious elite (Pharisees/Sadducees) who "shut up the kingdom of heaven against men" (Matt 23:13). The tearing of the Temple Veil at the crucifixion symbolizes the destruction of the architectural separation between God and the people.
 
-## Sources / lineage
+## Sources and lineage
 
 - **Primary Literary Critique:** _[The Grand Inquisitor (Fyodor Dostoevsky)](https://www2.hawaii.edu/~freeman/courses/phil100/11.%20Dostoevsky.pdf)_ — _A profound critique of the church exchanging spiritual freedom for temporal power._
     
