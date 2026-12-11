@@ -1,4 +1,5 @@
 ---
+topic: Death and Culture
 type: resource
 format: essay
 status: to-read

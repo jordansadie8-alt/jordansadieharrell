@@ -228,7 +228,10 @@ async function setupExplorer(currentSlug: FullSlug) {
       // try to scroll to the active element if it exists
       const activeElement = explorerUl.querySelector(".active")
       if (activeElement) {
-        activeElement.scrollIntoView({ behavior: "smooth" })
+        // scroll only the left column, never the page itself
+        const col = explorerUl.closest(".sidebar") as HTMLElement | null
+        const el = activeElement as HTMLElement
+        if (col) col.scrollTop = Math.max(0, el.getBoundingClientRect().top - col.getBoundingClientRect().top - 120)
       }
     }
 

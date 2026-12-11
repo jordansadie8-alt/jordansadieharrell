@@ -1,28 +1,26 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
-// components shared across all pages
+// Wikipedia-like: a fixed left column for navigation, one scrolling middle.
+// No right column and no per-page graph: the mind map is the home page.
+const notIndex = (page: any) => page.fileData.slug !== "index"
+
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [Component.GardenScripts()],
+  afterBody: [
+    Component.ConditionalRender({ component: Component.Backlinks(), condition: notIndex }),
+    Component.GardenScripts(),
+  ],
   footer: Component.Footer({
     links: {
       Substack: "https://jordansadie.substack.com",
       TikTok: "https://www.tiktok.com/@jordansadieee",
+      Instagram: "https://instagram.com/jordansadiee",
       LinkedIn: "https://www.linkedin.com/in/jordan-sadie-harrell/",
     },
   }),
 }
-
-const explorer = Component.Explorer({
-  title: "Wander",
-  folderDefaultState: "collapsed",
-  filterFn: (node) =>
-    !["tags", "seeds", "98_public_assets", "98-public-assets"].includes(
-      node.slugSegment.toLowerCase(),
-    ),
-})
 
 const mapGraph = Component.ConditionalRender({
   component: Component.Graph({
@@ -41,51 +39,46 @@ const mapGraph = Component.ConditionalRender({
   condition: (page) => page.fileData.slug?.toLowerCase() === "map",
 })
 
-const graph = Component.Graph({
-  localGraph: { depth: 2, showTags: false, scale: 1.05 },
-  globalGraph: { showTags: false, enableRadial: true },
-})
-
-// components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    Component.ConditionalRender({
-      component: Component.Breadcrumbs({ rootName: "Home" }),
-      condition: (page) => page.fileData.slug !== "index",
-    }),
-    Component.ConditionalRender({
-      component: Component.ArticleTitle(),
-      condition: (page) => page.fileData.slug !== "index",
-    }),
+    Component.ConditionalRender({ component: Component.Landing(), condition: (p) => !notIndex(p) }),
+    Component.ConditionalRender({ component: Component.ArticleTitle(), condition: notIndex }),
     Component.ConditionalRender({
       component: Component.ContentMeta({ showReadingTime: true }),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: notIndex,
     }),
     Component.TagList(),
     Component.SourceCard(),
+    Component.ConditionalRender({
+      component: Component.LibraryHub(),
+      condition: (p) => p.fileData.slug === "Library",
+    }),
     mapGraph,
   ],
   left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
+    Component.SideNav(),
     Component.Search(),
-    explorer,
+    Component.Explorer({
+      title: "Everything",
+      folderDefaultState: "collapsed",
+      filterFn: (node) =>
+        !["tags", "Seeds", "98_Public_Assets", "templates", "Map", "index"].includes(node.slugSegment),
+    }),
   ],
-  right: [graph, Component.DesktopOnly(Component.TableOfContents()), Component.Backlinks()],
+  right: [],
 }
 
-// components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [
-    Component.Breadcrumbs({ rootName: "Home" }),
-    Component.ArticleTitle(),
-    Component.ContentMeta(),
-  ],
+  beforeBody: [Component.ArticleTitle(), Component.ContentMeta()],
   left: [
-    Component.PageTitle(),
-    Component.MobileOnly(Component.Spacer()),
+    Component.SideNav(),
     Component.Search(),
-    explorer,
+    Component.Explorer({
+      title: "Everything",
+      folderDefaultState: "collapsed",
+      filterFn: (node) =>
+        !["tags", "Seeds", "98_Public_Assets", "templates", "Map", "index"].includes(node.slugSegment),
+    }),
   ],
-  right: [graph],
+  right: [],
 }
