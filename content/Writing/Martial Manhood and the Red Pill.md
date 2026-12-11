@@ -1,4 +1,5 @@
 ---
+topic: Gender and Culture
 title: Martial Manhood and the Red Pill
 type: writing
 status: evergreen

@@ -1,4 +1,5 @@
 ---
+topic: Art and Criticism
 type: resource
 format: book
 status: to-read

@@ -1,4 +1,6 @@
 ---
+pdf: The Exception that Founds the Law.pdf
+topic: Psychoanalysis and Theology
 protected: true
 status: evergreen
 title: The Exception that Founds the Law
