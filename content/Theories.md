@@ -29,6 +29,16 @@ The frameworks I am building at the meeting point of theology, psychology, and h
 
 </div>
 
+## Signature frameworks
+
+<div class="blocks">
+
+- [[Optimization vs. Formation]] <em>two competing growth logics</em>
+- [[The Anatomy of Synthetic Communion]] <em>organic soul vs synthetic mind</em>
+- [[AI Perfect Obedience]] <em>the alignment problem, theologically</em>
+
+</div>
+
 ## Long form
 
 Finished essays live in [[Writing]].

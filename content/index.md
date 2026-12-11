@@ -11,7 +11,7 @@ status: evergreen
 
 <p class="lede">A living garden of the books, films, images, and ideas that formed me, and the theories I am growing from them. Nothing here is filed by date. Everything is linked to everything else, so wander.</p>
 
-<div class="pills"><a href="./Map">Open the map</a><a href="./Theories">Theories</a><a href="./Library">Library</a><a href="./Dictionary">Dictionary</a><a href="./Artifacts">Artifacts</a><a href="./Writing">Writing</a><a href="./Contact">Contact</a></div>
+<div class="pills"><a href="./Map">Open the map</a><a href="./Theories">Theories</a><a href="./Library">Library</a><a href="./Dictionary">Dictionary</a><a href="./Artifacts">Artifacts</a><a href="./Visual-Art">Visual Art</a><a href="./Writing">Writing</a><a href="./Contact">Contact</a></div>
 
 </div>
 
@@ -34,6 +34,7 @@ Current lines of inquiry:
 - [[Library]] <em>Books, films, essays that changed me</em>
 - [[Dictionary]] <em>A lexicon of ideas, old and new</em>
 - [[Artifacts]] <em>Visual references, Are.na style</em>
+- [[Visual Art]] <em>My photography and art</em>
 - [[Writing]] <em>My own essays, protected</em>
 - [[Map]] <em>Every link at once</em>
 
