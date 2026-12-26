@@ -28,6 +28,7 @@ import GardenScripts from "./GardenScripts"
 import SideNav from "./SideNav"
 import Landing from "./Landing"
 import LibraryHub from "./LibraryHub"
+import { WikiTagline, WikiFoot } from "./WikiFurniture"
 
 export {
   ArticleTitle,
@@ -60,4 +61,6 @@ export {
   SideNav,
   Landing,
   LibraryHub,
+  WikiTagline,
+  WikiFoot,
 }

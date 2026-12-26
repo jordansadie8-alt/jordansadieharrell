@@ -4,7 +4,8 @@ type N = d3.SimulationNodeDatum & {
   id: string
   label: string
   href: string
-  kind: "hub" | "img" | "dot"
+  kind: "hub" | "img" | "dot" | "seed"
+  sub?: boolean
   img?: string
   hub?: string
   loose?: boolean
@@ -24,12 +25,30 @@ function render(section: HTMLElement) {
   const W = stage.clientWidth
   const H = stage.clientHeight
   const small = W < 700
-  const nodes: N[] = data.nodes.map((n: any) => ({
-    ...n,
-    r: n.kind === "hub" ? (small ? 30 : 46) : n.kind === "img" ? (n.loose ? 13 : 17) : 3.5,
-  }))
+  const ids = new Set(data.nodes.map((n: any) => n.id))
+  const links = data.links.filter((l: any) => ids.has(l.source) && ids.has(l.target))
+  // a dot grows with the number of pages it touches, as in Obsidian
+  const degree = new Map<string, number>()
+  for (const l of links) {
+    if (l.hub) continue
+    degree.set(l.source, (degree.get(l.source) ?? 0) + 1)
+    degree.set(l.target, (degree.get(l.target) ?? 0) + 1)
+  }
+  const nodes: N[] = data.nodes.map((n: any) => {
+    const deg = degree.get(n.id) ?? 0
+    const r =
+      n.kind === "hub"
+        ? (n.sub ? 0.74 : 1) * (small ? 62 : 54)
+        : n.kind === "img"
+          ? n.loose
+            ? 12
+            : 15
+          : n.kind === "seed"
+            ? 1.8 + Math.min(2.2, Math.sqrt(deg) * 0.7)
+            : 3 + Math.min(4, Math.sqrt(deg) * 0.8)
+    return { ...n, r }
+  })
   const byId = new Map(nodes.map((n) => [n.id, n]))
-  const links = data.links.filter((l: any) => byId.has(l.source) && byId.has(l.target))
 
   // hubs start on a ring so the map opens out like a flower
   const hubs = nodes.filter((n) => n.kind === "hub")
@@ -38,12 +57,26 @@ function render(section: HTMLElement) {
     h.x = W / 2 + Math.cos(a) * W * 0.3
     h.y = H / 2 + Math.sin(a) * H * 0.3
   })
+  // seeds start beside the first page that names them
+  const seedHome = new Map<string, N>()
+  for (const l of links) {
+    if (!l.seed) continue
+    const s = byId.get(l.source)!
+    const t = byId.get(l.target)!
+    const [seed, home] = t.kind === "seed" ? [t, s] : [s, t]
+    if (!seedHome.has(seed.id)) seedHome.set(seed.id, home)
+  }
   nodes.forEach((n) => {
-    if (n.kind !== "hub") {
-      const h = byId.get(n.hub!)
-      n.x = (h?.x ?? W / 2) + (Math.random() - 0.5) * 80
-      n.y = (h?.y ?? H / 2) + (Math.random() - 0.5) * 80
-    }
+    if (n.kind === "hub" || n.kind === "seed") return
+    const h = byId.get(n.hub!)
+    n.x = (h?.x ?? W / 2) + (Math.random() - 0.5) * 80
+    n.y = (h?.y ?? H / 2) + (Math.random() - 0.5) * 80
+  })
+  nodes.forEach((n) => {
+    if (n.kind !== "seed") return
+    const h = seedHome.get(n.id)
+    n.x = (h?.x ?? W / 2) + (Math.random() - 0.5) * 120
+    n.y = (h?.y ?? H / 2) + (Math.random() - 0.5) * 120
   })
 
   const svg = d3
@@ -61,7 +94,7 @@ function render(section: HTMLElement) {
     .selectAll("line")
     .data(links)
     .join("line")
-    .attr("class", (l: any) => (l.hub ? "hub-link" : "note-link"))
+    .attr("class", (l: any) => (l.trunk ? "trunk-link" : l.hub ? "hub-link" : "note-link"))
 
   const node = world
     .append("g")
@@ -88,7 +121,7 @@ function render(section: HTMLElement) {
       d3.select(this).append("circle").attr("class", "ring").attr("r", d.r)
     })
   node
-    .filter((d) => d.kind === "dot")
+    .filter((d) => d.kind === "dot" || d.kind === "seed")
     .append("circle")
     .attr("r", (d) => d.r)
   node
@@ -100,8 +133,15 @@ function render(section: HTMLElement) {
     .append("text")
     .attr("text-anchor", "middle")
     .attr("dy", "0.35em")
-    .style("font-size", small ? "8px" : "11px")
+    .style("font-size", (d) => (small ? 20 : 14) * (d.sub ? 0.86 : 1) + "px")
     .text((d) => d.label)
+  // names appear under the dots once you zoom in, as in Obsidian
+  const label = node
+    .filter((d) => d.kind !== "hub" && !d.loose)
+    .append("text")
+    .attr("class", "lm-label")
+    .attr("text-anchor", "middle")
+    .text((d) => (d.label.length > 34 ? d.label.slice(0, 32) + "…" : d.label))
 
   const tip = d3.select(stage).append("div").attr("class", "lm-tip")
 
@@ -112,12 +152,18 @@ function render(section: HTMLElement) {
       d3
         .forceLink(links)
         .id((d: any) => d.id)
-        .distance((l: any) => (l.hub ? (small ? 55 : 85) : 60))
-        .strength((l: any) => (l.hub ? 0.5 : 0.04)),
+        .distance((l: any) =>
+          l.trunk ? (small ? 190 : 170) : l.hub ? (small ? 105 : 85) : l.seed ? 34 : 60,
+        )
+        .strength((l: any) => (l.trunk ? 0.6 : l.hub ? 0.5 : l.seed ? 0.12 : 0.04)),
     )
     .force(
       "charge",
-      d3.forceManyBody().strength((d: any) => (d.kind === "hub" ? (small ? -500 : -900) : -22)),
+      d3
+        .forceManyBody()
+        .strength((d: any) =>
+          d.kind === "hub" ? (small ? -500 : -900) : d.kind === "seed" ? -9 : -22,
+        ),
     )
     .force(
       "collide",
@@ -155,8 +201,15 @@ function render(section: HTMLElement) {
 
   const zoom = d3
     .zoom<SVGSVGElement, unknown>()
-    .scaleExtent([0.4, 4])
-    .on("zoom", (e) => world.attr("transform", e.transform))
+    .scaleExtent([0.2, 7])
+    .on("zoom", (e) => {
+      world.attr("transform", e.transform)
+      const k = e.transform.k
+      // labels keep one size on screen and only show once there is room for them
+      world.classed("show-labels", k >= 1.7)
+      world.classed("show-all-labels", k >= 3)
+      if (k >= 1.7) label.attr("font-size", 10 / k).attr("dy", (d) => d.r + 11 / k)
+    })
   svg.call(zoom as any)
   svg.on("mousemove", (e) => {
     const t = d3.zoomTransform(svg.node()!)
@@ -224,14 +277,17 @@ function render(section: HTMLElement) {
   const fit = () => {
     const xs = nodes.map((n) => n.x!),
       ys = nodes.map((n) => n.y!)
-    const pad = 70
+    const pad = 95
     const x0 = Math.min(...xs) - pad,
       x1 = Math.max(...xs) + pad
     const y0 = Math.min(...ys) - pad,
       y1 = Math.max(...ys) + pad
-    const k = Math.min(1.2, W / (x1 - x0), (H - 120) / (y1 - y0))
+    // keep clear of the title at the top and the link at the bottom
+    const top = small ? 118 : 30
+    const bottom = small ? 78 : 70
+    const k = Math.min(1.2, W / (x1 - x0), (H - top - bottom) / (y1 - y0))
     const t = d3.zoomIdentity
-      .translate(W / 2, H / 2 - 20)
+      .translate(W / 2, top + (H - top - bottom) / 2)
       .scale(k)
       .translate(-(x0 + x1) / 2, -(y0 + y1) / 2)
     svg

@@ -73,15 +73,15 @@ export default {
     folderContent: {
       folder: "Folder",
       itemsUnderFolder: ({ count }) =>
-        count === 1 ? "1 item under this folder." : `${count} items under this folder.`,
+        count === 1 ? "1 page in this section." : `${count} pages in this section.`,
     },
     tagContent: {
-      tag: "Tag",
-      tagIndex: "Tag Index",
+      tag: "Category",
+      tagIndex: "Categories",
       itemsUnderTag: ({ count }) =>
-        count === 1 ? "1 item with this tag." : `${count} items with this tag.`,
-      showingFirst: ({ count }) => `Showing first ${count} tags.`,
-      totalTags: ({ count }) => `Found ${count} total tags.`,
+        count === 1 ? "1 page in this category." : `${count} pages in this category.`,
+      showingFirst: ({ count }) => `Showing first ${count} categories.`,
+      totalTags: ({ count }) => `${count} categories in all.`,
     },
   },
 } as const satisfies Translation

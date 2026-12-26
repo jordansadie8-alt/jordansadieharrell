@@ -82,13 +82,26 @@ const LibraryHub: QuartzComponent = ({ allFiles, ctx, fileData }: QuartzComponen
     })
   const topics = [...new Set(essays.map((e) => e.topic))].sort()
 
-  const films = files
-    .filter((f) => f.slug!.startsWith("Library-(Research-Inspiration)/Film/"))
-    .map((f) => ({
-      title: String(f.frontmatter?.title),
-      cover: firstImage(dir, f.filePath, f.frontmatter),
-      href: url(f.slug!),
-    }))
+  const media = (folder: string) =>
+    files
+      .filter(
+        (f) =>
+          f.slug!.startsWith(`Library-(Research-Inspiration)/${folder}/`) &&
+          !f.slug!.endsWith("/index"),
+      )
+      .map((f) => {
+        const fm: any = f.frontmatter ?? {}
+        return {
+          title: String(fm.title),
+          by: asList(fm.director ?? fm.artist ?? fm.composer ?? fm.author).join(", "),
+          year: asList(fm.year).join(""),
+          cover: firstImage(dir, f.filePath, fm),
+          href: url(f.slug!),
+        }
+      })
+      .sort((a, b) => a.title.localeCompare(b.title))
+  const films = media("Film")
+  const music = media("Music")
   const artFile = files.find((f) => f.slug === "Visual-Art")
   const artImages = artFile ? [firstImage(dir, artFile.filePath, {})].filter(Boolean) : []
   const artifacts = imageList(dir, "98_Public_Assets/").map(url)
@@ -97,13 +110,19 @@ const LibraryHub: QuartzComponent = ({ allFiles, ctx, fileData }: QuartzComponen
     <div class="library">
       <nav class="lib-tabs" role="tablist">
         <a href="#books" data-tab="books" class="active">
-          Book library <span>{books.length}</span>
+          Books <span>{books.length}</span>
         </a>
         <a href="#essays" data-tab="essays">
-          Essay library <span>{essays.length}</span>
+          Essays <span>{essays.length}</span>
+        </a>
+        <a href="#film" data-tab="film">
+          Film <span>{films.length}</span>
+        </a>
+        <a href="#music" data-tab="music">
+          Music <span>{music.length}</span>
         </a>
         <a href="#art" data-tab="art">
-          Art library <span>{films.length + artifacts.length + 1}</span>
+          Art <span>{artifacts.length + 1}</span>
         </a>
       </nav>
 
@@ -159,21 +178,39 @@ const LibraryHub: QuartzComponent = ({ allFiles, ctx, fileData }: QuartzComponen
         ))}
       </section>
 
+      {(
+        [
+          ["film", films, "No films here yet. Each film that taught me something gets a page."],
+          ["music", music, "No music here yet. Albums, songs, and scores will be shelved here."],
+        ] as [string, typeof films, string][]
+      ).map(([name, list, empty]) => (
+        <section class="lib-panel" data-panel={name} hidden>
+          {list.length === 0 ? (
+            <p class="lib-note">{empty}</p>
+          ) : (
+            <div class={`posters ${name}`}>
+              {list.map((f) => (
+                <a href={f.href} class="poster">
+                  {f.cover ? (
+                    <img src={url(f.cover)} alt="" loading="lazy" />
+                  ) : (
+                    <span class="poster-blank">{f.title}</span>
+                  )}
+                  <span class="poster-title">{f.title}</span>
+                  <span class="poster-meta">{[f.by, f.year].filter(Boolean).join(", ")}</span>
+                </a>
+              ))}
+            </div>
+          )}
+        </section>
+      ))}
+
       <section class="lib-panel" data-panel="art" hidden>
         <h3 class="lib-h">My work</h3>
         <a class="art-feature" href={url("Visual-Art")}>
           {artImages[0] && <img src={url(artImages[0]!)} alt="" />}
           <span>Visual Art: photography, sculpture, and mixed media</span>
         </a>
-        {films.length > 0 && <h3 class="lib-h">Film</h3>}
-        <div class="posters">
-          {films.map((f) => (
-            <a href={f.href} class="poster">
-              {f.cover && <img src={url(f.cover)} alt="" loading="lazy" />}
-              <span>{f.title}</span>
-            </a>
-          ))}
-        </div>
         <h3 class="lib-h">Visual references</h3>
         <div class="art-wall" data-images={JSON.stringify(artifacts)}>
           {artifacts.map((src, i) => (
