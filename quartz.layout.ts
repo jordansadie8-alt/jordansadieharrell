@@ -9,6 +9,7 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [
+    Component.ConditionalRender({ component: Component.WikiFoot(), condition: notIndex }),
     Component.ConditionalRender({ component: Component.Backlinks(), condition: notIndex }),
     Component.GardenScripts(),
   ],
@@ -43,11 +44,7 @@ export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ConditionalRender({ component: Component.Landing(), condition: (p) => !notIndex(p) }),
     Component.ConditionalRender({ component: Component.ArticleTitle(), condition: notIndex }),
-    Component.ConditionalRender({
-      component: Component.ContentMeta({ showReadingTime: true }),
-      condition: notIndex,
-    }),
-    Component.TagList(),
+    Component.ConditionalRender({ component: Component.WikiTagline(), condition: notIndex }),
     Component.SourceCard(),
     Component.ConditionalRender({
       component: Component.LibraryHub(),
@@ -69,7 +66,7 @@ export const defaultContentPageLayout: PageLayout = {
 }
 
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.ArticleTitle(), Component.ContentMeta()],
+  beforeBody: [Component.ArticleTitle(), Component.WikiTagline()],
   left: [
     Component.SideNav(),
     Component.Search(),

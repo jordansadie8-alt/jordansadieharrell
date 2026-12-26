@@ -44,13 +44,18 @@ export function firstImage(
   }
   if (!filePath || !fs.existsSync(filePath)) return undefined
   const src = fs.readFileSync(filePath, "utf8")
+  // prefer a picture kept in the vault; a hot-linked one can vanish
+  let remote: string | undefined
   for (const m of src.matchAll(/!\[\[([^\]]+)\]\]|!\[[^\]]*\]\(([^)]+)\)/g)) {
     const raw = m[1] ?? decodeURI(m[2] ?? "")
-    if (/^https?:/.test(raw) && IMG.test(raw)) return raw
+    if (/^https?:/.test(raw)) {
+      if (!remote && IMG.test(raw)) remote = raw
+      continue
+    }
     const hit = pick(raw)
     if (hit) return hit
   }
-  return undefined
+  return remote
 }
 
 export function imageList(contentDir: string, folder: string): string[] {

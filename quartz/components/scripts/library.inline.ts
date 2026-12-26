@@ -26,8 +26,21 @@ function setupTabs(lib: HTMLElement) {
   }
   const fromHash = () => {
     const h = location.hash.replace("#", "")
-    if (["books", "essays", "art"].includes(h)) show(h)
+    if (["books", "essays", "film", "music", "art"].includes(h)) show(h)
   }
+  window.addEventListener("hashchange", fromHash)
+  window.addCleanup(() => window.removeEventListener("hashchange", fromHash))
+  // links elsewhere on the page (the left column) that point at a shelf
+  const onShelfLink = (e: Event) => {
+    const a = (e.target as HTMLElement).closest?.("a[href*='#']") as HTMLAnchorElement | null
+    if (!a || a.closest(".lib-tabs")) return
+    const url = new URL(a.href, location.href)
+    if (url.pathname !== location.pathname) return
+    const h = url.hash.replace("#", "")
+    if (["books", "essays", "film", "music", "art"].includes(h)) window.setTimeout(() => show(h), 0)
+  }
+  document.addEventListener("click", onShelfLink)
+  window.addCleanup(() => document.removeEventListener("click", onShelfLink))
   tabs.forEach((t) => {
     const onClick = (e: Event) => {
       e.preventDefault()

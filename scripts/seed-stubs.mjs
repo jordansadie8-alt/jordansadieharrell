@@ -16,7 +16,9 @@ const walk = (dir) =>
   })
 
 const files = walk(CONTENT)
-const notes = files.filter((f) => f.endsWith(".md"))
+// templates and private notes are never published, so their links plant no seeds
+const SKIP = [path.join(CONTENT, "templates") + path.sep, path.join(CONTENT, "private") + path.sep]
+const notes = files.filter((f) => f.endsWith(".md") && !SKIP.some((d) => f.startsWith(d)))
 // keep in step with quartz/plugins/transformers/dashes.ts
 const stripDashes = (t) =>
   t
