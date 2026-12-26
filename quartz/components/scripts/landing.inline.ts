@@ -10,6 +10,7 @@ type N = d3.SimulationNodeDatum & {
   hub?: string
   loose?: boolean
   r: number
+  pad: number
 }
 
 function go(href: string) {
@@ -22,6 +23,10 @@ function render(section: HTMLElement) {
   const stage = section.querySelector(".landing-stage") as HTMLElement
   stage.innerHTML = ""
   const data = JSON.parse(section.dataset.graph!)
+  // the map is drawn with small dots only, as in Obsidian: no pictures, no loose images
+  data.nodes = data.nodes
+    .filter((n: any) => !n.loose)
+    .map((n: any) => (n.kind === "img" ? { ...n, kind: "dot" } : n))
   const W = stage.clientWidth
   const H = stage.clientHeight
   const small = W < 700
@@ -38,15 +43,15 @@ function render(section: HTMLElement) {
     const deg = degree.get(n.id) ?? 0
     const r =
       n.kind === "hub"
-        ? (n.sub ? 0.74 : 1) * (small ? 62 : 54)
-        : n.kind === "img"
-          ? n.loose
-            ? 12
-            : 15
-          : n.kind === "seed"
-            ? 1.8 + Math.min(2.2, Math.sqrt(deg) * 0.7)
-            : 3 + Math.min(4, Math.sqrt(deg) * 0.8)
-    return { ...n, r }
+        ? n.sub
+          ? 4.5
+          : 6
+        : n.kind === "seed"
+          ? 1.5 + Math.min(1.5, Math.sqrt(deg) * 0.5)
+          : 2.3 + Math.min(2.7, Math.sqrt(deg) * 0.55)
+    // sections keep a little clear space around them for their names
+    const pad = n.kind === "hub" ? (n.sub ? 20 : 26) : 2
+    return { ...n, r, pad }
   })
   const byId = new Map(nodes.map((n) => [n.id, n]))
 
@@ -103,6 +108,11 @@ function render(section: HTMLElement) {
     .join("g")
     .attr("class", (d) => `lm-node ${d.kind}`)
     .style("cursor", "pointer")
+  // an invisible target, so little dots are still easy to click and tap
+  node
+    .append("circle")
+    .attr("class", "hit")
+    .attr("r", (d) => Math.max(d.r + 3, 7))
 
   node
     .filter((d) => d.kind === "img")
@@ -128,12 +138,13 @@ function render(section: HTMLElement) {
     .filter((d) => d.kind === "hub")
     .append("circle")
     .attr("r", (d) => d.r)
-  node
+  const hubLabel = node
     .filter((d) => d.kind === "hub")
     .append("text")
+    .attr("class", "lm-hub-label")
     .attr("text-anchor", "middle")
-    .attr("dy", "0.35em")
-    .style("font-size", (d) => (small ? 20 : 14) * (d.sub ? 0.86 : 1) + "px")
+    .style("font-size", "13px")
+    .attr("dy", (d) => d.r + 15)
     .text((d) => d.label)
   // names appear under the dots once you zoom in, as in Obsidian
   const label = node
@@ -143,6 +154,7 @@ function render(section: HTMLElement) {
     .attr("text-anchor", "middle")
     .text((d) => (d.label.length > 34 ? d.label.slice(0, 32) + "…" : d.label))
 
+  const dots = node.selectAll<SVGCircleElement, N>("circle:not(.hit)")
   const tip = d3.select(stage).append("div").attr("class", "lm-tip")
 
   const sim = d3
@@ -153,7 +165,7 @@ function render(section: HTMLElement) {
         .forceLink(links)
         .id((d: any) => d.id)
         .distance((l: any) =>
-          l.trunk ? (small ? 190 : 170) : l.hub ? (small ? 105 : 85) : l.seed ? 34 : 60,
+          l.trunk ? (small ? 140 : 150) : l.hub ? (small ? 60 : 80) : l.seed ? 30 : 55,
         )
         .strength((l: any) => (l.trunk ? 0.6 : l.hub ? 0.5 : l.seed ? 0.12 : 0.04)),
     )
@@ -162,15 +174,15 @@ function render(section: HTMLElement) {
       d3
         .forceManyBody()
         .strength((d: any) =>
-          d.kind === "hub" ? (small ? -500 : -900) : d.kind === "seed" ? -9 : -22,
+          d.kind === "hub" ? (small ? -1100 : -900) : d.kind === "seed" ? -9 : -22,
         ),
     )
     .force(
       "collide",
-      d3.forceCollide().radius((d: any) => d.r + 2),
+      d3.forceCollide().radius((d: any) => d.r + d.pad),
     )
-    .force("x", d3.forceX(W / 2).strength(small ? 0.14 : 0.03))
-    .force("y", d3.forceY(H / 2).strength(small ? 0.015 : 0.04))
+    .force("x", d3.forceX(W / 2).strength(small ? 0.075 : 0.03))
+    .force("y", d3.forceY(H / 2).strength(small ? 0.02 : 0.04))
     .alphaDecay(0.02)
 
   // the cursor gently pushes dots away, so the map feels alive
@@ -205,10 +217,15 @@ function render(section: HTMLElement) {
     .on("zoom", (e) => {
       world.attr("transform", e.transform)
       const k = e.transform.k
+      // section names keep one size on screen at every zoom
+      // dots stay little on screen however far in you go
+      const shrink = k > 1 ? Math.pow(k, 0.75) : 1
+      dots.attr("r", (d) => d.r / shrink)
+      hubLabel.style("font-size", 13 / k + "px").attr("dy", (d) => d.r / shrink + 15 / k)
       // labels keep one size on screen and only show once there is room for them
       world.classed("show-labels", k >= 1.7)
       world.classed("show-all-labels", k >= 3)
-      if (k >= 1.7) label.attr("font-size", 10 / k).attr("dy", (d) => d.r + 11 / k)
+      if (k >= 1.7) label.attr("font-size", 10 / k).attr("dy", (d) => d.r / shrink + 11 / k)
     })
   svg.call(zoom as any)
   svg.on("mousemove", (e) => {

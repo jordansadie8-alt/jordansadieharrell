@@ -1919,3 +1919,73 @@ li.section-li > .section {
 .popover .infobox:not(:has(.infobox-image)) {
   display: none;
 }
+
+// ---------- wordmark: plain, mixed case, no capitals ----------
+.side-nav .brand {
+  text-align: left;
+  padding: 0.1rem 0 0.7rem;
+  & .brand-name {
+    font-family: inherit;
+    font-variant: normal;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.25;
+    color: var(--wp-text);
+  }
+  & .brand-sub {
+    font-family: inherit;
+    font-size: 0.76rem;
+    margin-top: 0.1rem;
+  }
+}
+.landing .landing-head h1 {
+  font-family: inherit;
+  font-variant: normal;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--wp-text);
+}
+
+// ---------- the map: little dots, as in Obsidian ----------
+.landing {
+  & .lm-node circle.hit {
+    fill: transparent !important;
+    stroke: none;
+  }
+  & .lm-node.hub text {
+    fill: #202122;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 600;
+    paint-order: stroke;
+    stroke: #fff;
+    stroke-width: 0.3em;
+    stroke-linejoin: round;
+  }
+  & .lm-node.hub.hover text {
+    fill: var(--wp-link);
+  }
+  & .lm-node.dot circle {
+    fill: #54595d;
+  }
+  & .lm-node.seed circle {
+    fill: #b4b9bf;
+  }
+  & .lm-node.hub circle {
+    fill: #202122;
+  }
+  & .lm-node.dot.hover circle,
+  & .lm-node.seed.hover circle,
+  & .lm-node.hub.hover circle {
+    fill: var(--wp-link);
+  }
+  & .hub-link {
+    stroke-opacity: 0.1;
+  }
+  & .trunk-link {
+    stroke-opacity: 0.28;
+  }
+}
